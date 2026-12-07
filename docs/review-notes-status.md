@@ -9,34 +9,19 @@ teacher credits, existing source assignments, and pending verification items.
 ## Deployment prevention
 
 Before branch creation, the authenticated Vercel project API confirmed that
-`shaul` is connected to `jhonnyisaacc/shaul`, uses the repository root, tracks
+`shaul` is connected to `jesuisjony/shaul`, uses the repository root, tracks
 `main` for production, and has no deploy hooks. No deployment workflow exists
 in the current repository tree. GitHub still lists a historical
 `preview-on-ready.yml` workflow, whose file is absent on `main`.
 
-The root `vercel.json` now sets:
-
-```json
-{
-  "git": {
-    "deploymentEnabled": {
-      "feat/review-notes": false
-    }
-  }
-}
-```
-
-This is Vercel's currently supported [branch-scoped Git configuration](https://vercel.com/docs/project-configuration/git-configuration#gitdeploymentenabled).
-It prevents automatic Git deployments for this branch before a build starts.
-Unspecified branches retain their normal behavior. The existing ignore command
-for two other editorial branches is preserved; it is not the quota protection
-used for this branch. No project-wide setting was changed.
-
-To restore automatic deployments for this branch, remove only
-`git.deploymentEnabled["feat/review-notes"]` or set it to `true`, then push the
-restoration after review when deployments are authorized. Manual deployment
-commands remain outside this task. Preserve this setting in every editorial
-batch and do not add a matching `true` wildcard rule.
+During review, the root `vercel.json` temporarily set
+`git.deploymentEnabled["feat/review-notes"]` to `false` using Vercel's
+[branch-scoped Git configuration](https://vercel.com/docs/project-configuration/git-configuration#gitdeploymentenabled),
+so this branch would not create automatic Git deployments. That key was
+removed before merge so it would not land on `main`. Unspecified branches
+retained their normal behavior. The existing ignore command for two other
+editorial branches was left unchanged; it is not the quota protection used
+for this branch. No project-wide setting was changed.
 
 The pre-push baseline contained six Vercel deployments, none for
 `feat/review-notes`. The latest was the production deployment of `8c94b0f`.
@@ -78,10 +63,11 @@ dossiers. Scope is the existing notes, not every chapter of either book.
   from public metadata without changing public lesson credits.
 - Fixed the display-name normalizer so literal local corpus filenames remain
   intact; a regression test protects that behavior.
-- Added non-deployment CI in `.github/workflows/editorial-validation.yml` for
-  frontmatter, verse conventions, YouTube metadata, changed transcript notes,
-  local Scripture, verse lookup, and verse-index tests and generation. It
-  contains no site build or deployment command.
+- Editorial validation for frontmatter, verse conventions, YouTube metadata,
+  changed transcript notes, local Scripture, verse lookup, and verse-index
+  tests and generation now runs from `scripts/verify.sh` under the repository
+  `gate` workflow. The separate `.github/workflows/editorial-validation.yml`
+  workflow was removed so only that gate remains.
 
 ## Remaining work
 
@@ -128,11 +114,11 @@ The repository-wide transcript baseline (214 failures) is recorded above,
 not presented as a passing global quality check.
 
 Batch 11 (`aea513f3`) passed both
-[push CI](https://github.com/jhonnyisaacc/shaul/actions/runs/37209552307) and
-[PR CI](https://github.com/jhonnyisaacc/shaul/actions/runs/37209555612).
+[push CI](https://github.com/jesuisjony/shaul/actions/runs/37209552307) and
+[PR CI](https://github.com/jesuisjony/shaul/actions/runs/37209555612).
 Through that push, the Vercel API still showed exactly six baseline deployments
 and zero for `feat/review-notes`. The final commit's CI and Vercel verification
-are recorded in the [draft PR description](https://github.com/jhonnyisaacc/shaul/pull/38)
+are recorded in the [draft PR description](https://github.com/jesuisjony/shaul/pull/38)
 after its push, so the evidence corresponds to the actual remote head.
 
 ## Execution correction

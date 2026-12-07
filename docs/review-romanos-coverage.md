@@ -61,7 +61,7 @@ Scope: **43 existing notes**: 14 Eric chapter studies, 28 Somos pericope studies
 
 Local validation: ten transcript-quality checks, zero failures; 684 YouTube notes, zero failures; Bun frontmatter, verse conventions, local corpus readiness and full index generation passed. Comparison audit: **64 supported cells, zero mismatch candidates**; 31 unparsed lexical/map/mixed rows received complementary passage review. All original source-ID assignments and internal note destinations are preserved.
 
-Vercel branch protection remains in `vercel.json`. Remote editorial CI and the post-push deployment inventory are checked after each batch; no merge or deployment is authorized.
+The temporary Vercel deploy-disable was removed before merge so it would not land on `main`. Remote editorial CI and the post-push deployment inventory were checked after each batch.
 
 Batch 26 passed push/PR editorial CI (37234387464, 37234390764); Vercel remained at the six baseline deployments, with zero branch, review-SHA or new deployments.
 

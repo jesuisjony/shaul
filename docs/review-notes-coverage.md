@@ -4,7 +4,7 @@ All **81 existing notes** were substantively reviewed: **49 Yojanan** and
 **32 Revelation**. This inventory covers the files that existed at the start of
 review, including the nine integrated dossiers in the chapter-12 Yojanan study.
 No new book or missing chapter coverage is implied. All revisions are in
-[draft PR #38](https://github.com/jhonnyisaacc/shaul/pull/38).
+[draft PR #38](https://github.com/jesuisjony/shaul/pull/38).
 
 The review checked lesson attribution, textual sequence, comparison quotations,
 lexical claims, historical qualifications, and cross-links. All 66 studies with

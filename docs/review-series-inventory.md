@@ -2,7 +2,7 @@
 
 Scope: existing notes in Shaul associated with the two registered channel inventories, plus the already reviewed raw/linked notes. Source snapshots: Eric **2026-07-27**; Somos **2026-08-04**. This is the complete list in those snapshots, not a claim to include uploads made afterward. Playlist titles remain as registered. Channel membership identifies the source; speaker and guest attribution must be checked per lesson.
 
-All batches use [`feat/review-notes`, draft PR #38](https://github.com/jhonnyisaacc/shaul/pull/38). Review one group at a time, finishing its existing notes before moving to the next. Existing completed reviews are preserved. Missing notes require separate source ingestion and are not counted as edited.
+All batches use [`feat/review-notes`, draft PR #38](https://github.com/jesuisjony/shaul/pull/38). Review one group at a time, finishing its existing notes before moving to the next. Existing completed reviews are preserved. Missing notes require separate source ingestion and are not counted as edited.
 
 Columns below count unique registered videos, videos represented in at least one existing note, existing note files linked to that group, and files already reviewed. A file/video can appear in several playlist rows; **do not sum rows**. Editorial completion does not imply that every external historical or lexical source has been located.
 
@@ -150,4 +150,4 @@ Already complete: [Yojanan/Revelation — 81 notes](review-notes-coverage.md) an
 
 ## Deployment protection and validation
 
-`vercel.json` keeps `git.deploymentEnabled["feat/review-notes"] = false`, suppressing Git-triggered Vercel deployment creation for this branch. Other branches and editorial GitHub Actions remain enabled. Restore later by removing that exact key or setting it to `true`, in a separately authorized change. [Original protection verification and execution correction](review-notes-status.md). Each pushed editorial batch checks CI and the Vercel deployment inventory. No merge or deployment is authorized.
+The temporary `vercel.json` `git.deploymentEnabled["feat/review-notes"] = false` setting used during this review was removed before merge so it would not land on `main`. [Original protection verification and execution correction](review-notes-status.md). Each pushed editorial batch checked CI and the Vercel deployment inventory.

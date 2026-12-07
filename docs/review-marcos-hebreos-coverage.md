@@ -2,7 +2,7 @@
 
 All **34 existing notes** were reviewed: **21 Marcos** (16 canonical chapters
 and five topical studies) and **13 Hebrews**. The revisions extend the completed
-81-note Yojanan/Revelation stage in the same [draft PR #38](https://github.com/jhonnyisaacc/shaul/pull/38)
+81-note Yojanan/Revelation stage in the same [draft PR #38](https://github.com/jesuisjony/shaul/pull/38)
 and `feat/review-notes` branch. No new book coverage, merge or deployment is implied.
 
 The review checked local Scripture quotations, textual order, classroom
@@ -113,14 +113,12 @@ remaining research questions and attribution limits.
   review complements that check. All internal note destinations resolve and the
   linked Abba heading remains intact. `git diff --check` passes.
 - Non-deployment editorial CI stays enabled for pushes and this PR. Batch 19
-  passed [push CI](https://github.com/jhonnyisaacc/shaul/actions/runs/37220973389)
-  and [PR CI](https://github.com/jhonnyisaacc/shaul/actions/runs/37220976998).
+  passed [push CI](https://github.com/jesuisjony/shaul/actions/runs/37220973389)
+  and [PR CI](https://github.com/jesuisjony/shaul/actions/runs/37220976998).
 
-The supported `git.deploymentEnabled["feat/review-notes"] = false` setting in
-root `vercel.json` remains in effect. The Vercel API was checked after each
-extension push: six baseline deployments, none for the branch. No project-wide
-change was applied and no build was started then canceled. Restore automatic
-Git deployments only when separately authorized by removing this key or setting
-it to `true`; do not introduce a matching enabled wildcard during review. See
-[the original setting and execution record](review-notes-status.md) and
-[the extension batch record](review-marcos-hebreos-status.md).
+The temporary `git.deploymentEnabled["feat/review-notes"] = false` setting in
+root `vercel.json` was removed before merge so it would not land on `main`. The
+Vercel API was checked after each extension push: six baseline deployments,
+none for the branch. No project-wide change was applied and no build was
+started then canceled. See [the original setting and execution record](review-notes-status.md)
+and [the extension batch record](review-marcos-hebreos-status.md).

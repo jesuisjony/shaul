@@ -20,4 +20,4 @@ Located the cloud/donkey allusion in b. Sanhedrin 98a:13 and the 310-worlds allu
 
 Validation: **five transcript checks, zero failures; 36 supported quotation cells, zero mismatch candidates**. Five map/mixed rows have complementary passage review. All 14 original IDs remain represented, links resolve and there are no duplicate headings. Repository YouTube hygiene, verse conventions, Bun frontmatter validation, index generation and `git diff --check` passed. From the repository root: `bun run content:check-frontmatter`.
 
-Branch-scoped Vercel protection remains `git.deploymentEnabled["feat/review-notes"] = false`; restoration removes that exact key or sets it to true in a separately authorized change. Push/PR CI and post-push deployment verification are recorded in the same draft PR. No merge or deployment is authorized.
+The temporary branch-scoped Vercel deploy-disable was removed before merge so it would not land on `main`. Push/PR CI and post-push deployment verification are recorded in the same PR.

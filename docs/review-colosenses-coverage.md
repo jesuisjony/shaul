@@ -17,4 +17,4 @@ Research follow-ups remain explicit: broad lexical and loanword claims, ancient 
 
 Local validation: **4 transcript studies, zero failures**; **38 supported comparison cells, zero mismatch candidates**. Five mixed/map rows received complementary passage review. A final complete-cell audit also checked the multi-reference quotation: **39 complete cells, zero mismatches**. All 18 original IDs are preserved, note links resolve and no duplicate headings remain. Repository YouTube hygiene, verse conventions, Bun frontmatter validation, verse-index generation and `git diff --check` passed. From the repository root: `bun run content:check-frontmatter`.
 
-The same branch-scoped `git.deploymentEnabled["feat/review-notes"] = false` remains in `vercel.json`; restoration removes this exact key or sets it to true in a separately authorized change. No merge or deployment is authorized. Push/PR CI and post-push deployment verification are recorded in the PR description.
+The temporary branch-scoped Vercel deploy-disable was removed before merge so it would not land on `main`. Push/PR CI and post-push deployment verification are recorded in the PR description.

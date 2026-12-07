@@ -1,10 +1,10 @@
 # Marcos and Hebrews editorial review
 
 This extends the completed 81-note Yojanan/Revelation review in the same
-[draft PR #38](https://github.com/jhonnyisaacc/shaul/pull/38) and branch
+[draft PR #38](https://github.com/jesuisjony/shaul/pull/38) and branch
 `feat/review-notes`, against `main`. No additional PR, merge or deployment is
-part of this review. The existing branch-scoped Vercel protection remains in
-`vercel.json`; the restoration procedure and earlier execution correction remain
+part of this review. The temporary branch-scoped Vercel deploy-disable was removed before
+merge so it would not land on `main`. The earlier execution correction remains
 in [the original status record](review-notes-status.md).
 
 ## Scope and baseline
