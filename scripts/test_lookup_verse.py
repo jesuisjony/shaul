@@ -23,6 +23,17 @@ class LookupVerseTests(unittest.TestCase):
     def test_qohelet_raw_oe_fallback_returns_none_for_missing_verse(self) -> None:
         self.assertIsNone(lookup_verse.lookup_oe("qohelet", 7, 999))
 
+    def test_tth_resolves_every_local_tth_book(self) -> None:
+        for tag, text in {
+            "#salmos_23_1": "יהוה",
+            "#cantares_1_1": "Shelomóh",
+            "#proverbios_1_1": "Shelomóh",
+            "#marcos_1_1": "Mesías",
+            "#juan_1_1": "Palabra",
+        }.items():
+            with self.subTest(tag=tag):
+                self.assertIn(text, lookup_verse.lookup(tag)["tth"] or "")
+
 
 if __name__ == "__main__":
     unittest.main()

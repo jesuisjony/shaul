@@ -157,32 +157,16 @@ def strip_nikud(text: str) -> str:
     return re.sub(r"[\u0591-\u05C7]", "", text)
 
 
+def tth_book_paths() -> dict[str, Path]:
+    return {
+        canonical_book_slug(path.stem) or path.stem: path
+        for path in (SCRIPTURES / "tth" / "json").glob("*.json")
+    }
+
+
 def lookup_tth(book: str, chapter: int, verse: int) -> str | None:
-    tth_book = {
-        "genesis": "bereshit",
-        "exodo": "shemot",
-        "levitico": "vaikra",
-        "numeros": "bamidbar",
-        "deuteronomio": "devarim",
-        "josue": "iehoshua",
-        "jueces": "shoftim",
-        "isaias": "ieshaiahu",
-        "jeremias": "irmeiahu",
-        "ezequiel": "iejezkel",
-        "oseas": "hoshea",
-        "joel": "ioel",
-        "juan": "iojanan",
-        "hechos": "maasei_hashlijim",
-        "romanos": "romanos",
-        "galatas": "galatim",
-        "efesios": "efesim",
-        "colosenses": "qolasim",
-        "santiago": "yaakov",
-        "judas": "yehudah",
-        "apocalipsis": "sodot",
-    }.get(book, book)
-    path = SCRIPTURES / "tth" / "json" / f"{tth_book}.json"
-    if not path.exists():
+    path = tth_book_paths().get(book)
+    if path is None:
         return None
     data = json.loads(path.read_text(encoding="utf-8"))
     for ch in data.get("chapters", []):
