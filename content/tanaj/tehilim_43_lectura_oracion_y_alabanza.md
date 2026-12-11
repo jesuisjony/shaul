@@ -1,6 +1,6 @@
 ---
 title: "Tehilim 43: defensa, luz y esperanza"
-description: "Estudio canónico de Tehilim 43 sobre la súplica urgente, el pleito del justo, la luz y la verdad que conducen al santuario, y la esperanza que vence al abatimiento."
+description: "Estudio canónico de Tehilim 43 sobre la súplica judicial contra el goy no jasid, la luz y la verdad que conducen al altar, y la esperanza que vuelve a confesar."
 date: 2026-07-29
 tags:
   - tehilim
@@ -10,82 +10,123 @@ tags:
   - esperanza
 references:
   - "#tehilim_43_1"
-  - "#tehilim_43_2-4"
+  - "#tehilim_43_2"
+  - "#tehilim_43_3"
+  - "#tehilim_43_4"
   - "#tehilim_43_5"
+  - "#tehilim_50_5"
+  - "#juan_7_49"
+  - "#juan_8_39"
+  - "#juan_14_2"
+  - "#romanos_11_33"
+  - "#mateo_12_30"
+  - "#1_juan_2_23"
 sources:
   - "https://www.youtube.com/watch?v=1dRi2Qnjyl4"
   - "docs/scriptures/oe/json/psalms/43.json"
+  - "docs/scriptures/tth/json/tehilim.json"
 source_ids:
   - "youtube:1dRi2Qnjyl4"
-translation: "[OE]"
+translation: "[OE, TTH]"
 ---
 
 # Tesis
 
-Tehilim 43 es una súplica urgente que pide a Elohim defender al hablante en un pleito, conducirlo por su luz y verdad al santuario, y devolverle una esperanza que el abatimiento no logra apagar. Eric observa que el salmo no ofrece autor, título ni contexto histórico claro; su forma misma comienza como petición apremiante. La exposición lee el lenguaje judicial como una apelación al juez que defiende el debido proceso y la vida, y advierte que las personificaciones de amor y justicia son recursos literarios, no personas divinas separadas. El texto local confirma la progresión: defensa, expulsión de la oscuridad, llegada al altar y espera renovada.
+Tehilim 43 es una súplica urgente que pide a Elohim tomar una causa judicial, conducir al orante con su luz y su verdad hasta el altar y devolverle una esperanza que el abatimiento no apaga. La clase del hermano Eric de Jesús Rodríguez Mendoza lee el adversario de 43:1 desde sus tres rasgos, un **גוי לא חסיד** y un hombre de engaño y de **עולה**, y propone, siguiendo una tradición, la figura de Yaakov frente a Esav. El texto sostiene la progresión que Eric recorre: defensa, pregunta ante el rechazo, petición de luz y verdad, llegada al altar y estribillo de espera.
 
-## Alcance y método
+## Alcance de la nota
 
-El expositor acreditado es el hermano Eric de Jesús Rodríguez Mendoza. Esta nota resume sus observaciones concretas sobre la forma de súplica, el vocabulario del pleito, la luz y la verdad, y las contrasta con el texto hebreo local en orden textual. No presenta una transcripción automática como cita literal. La tradición que propone a Jacob como posible trasfondo se conserva como posibilidad atribuida, no como autoría demostrada por el salmo.
+La nota organiza la clase pública sobre Tehilim 43 y la contrasta con el hebreo OE y la TTH locales. Tehilim 43 no tiene encabezado, de modo que la numeración OE y la TTH coinciden. La atribución tradicional a Yaakov se conserva como propuesta atribuida; el salmo no nombra a ningún personaje. Las referencias rabínicas que la clase menciona sin cita exacta quedan en «Pendiente de verificar». La transcripción automática no se presenta como cita literal.
 
 ## Hoja de comparación
 
-| Perícopa | Texto hebreo local normalizado                                                                                                                                               | Observación de Eric y prueba textual                                                                                                                                                 |
-| -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 43:1     | שפטני אלהים וריבה ריבי מגוי לא חסיד מאיש מרמה ועולה תפלטני                                                                                                                   | Eric destaca la urgencia de una persona que pide al juez defender su causa frente a una nación infiel y a un hombre engañoso; los verbos del pleito y de la liberación lo sostienen. |
-| 43:2-4   | כי אתה אלהי מעוזי למה זנחתני למה קדר אתהלך בלחץ אויב; שלח אורך ואמתך המה ינחוני יביאוני אל הר קדשך ואל משכנותיך; ואבואה אל מזבח אלהים אל אל שמחת גילי ואודך בכנור אלהים אלהי | La defensa esperada se vuelve guía: luz y verdad conducen al monte santo, a las moradas y al altar de la alegría.                                                                    |
-| 43:5     | מה תשתוחחי נפשי ומה תהמי עלי הוחילי לאלהים כי עוד אודנו ישועת פני ואלהי                                                                                                      | El estribillo no niega el abatimiento; ordena a la נפש esperar y anticipa otra alabanza.                                                                                             |
-
-## 43:1: una súplica judicial y urgente #tehilim_43_1
-
-Eric comienza señalando que el salmo carece de autor, título y contexto claro, pero tiene la estructura de una súplica urgente. El texto abre con **שפטני אלהים**, «júzgame, Elohim», y continúa con **וריבה ריבי**, «pleitea mi pleito». No es una petición vaga de bienestar: el hablante presenta una causa y pide que el juez la examine frente a una nación no fiel y a una persona de engaño e injusticia.
-
-**שפט**, _shafat_, significa juzgar, gobernar o decidir un caso. Aquí su fuerza contextual es pedir una decisión justa, no pedir condena caprichosa. **ריב**, _riv_, significa pleito, disputa o causa legal; «defiende mi causa» es una paráfrasis aproximada que conserva la escena judicial. Eric relaciona esta imagen con defender la inocencia y el debido proceso. Esa aplicación explica el movimiento del verso, aunque «debido proceso» es lenguaje pedagógico moderno y no una expresión hebrea del salmo.
-
-La exposición también advierte que, cuando el salmo habla poéticamente de amor, justicia o misericordia, no está introduciendo personas divinas separadas. En 43:1 el sujeto es Elohim; las cualidades de juez y defensor describen su acción mediante personificación literaria. Esa cautela evita que una imagen retórica sustituya al texto.
-
-## 43:2-4: del abandono aparente al altar de la alegría #tehilim_43_2-4
-
-El verso 2 llama a Elohim «mi Dios de fortaleza» y pregunta por qué el hablante ha sido abandonado y camina sombrío bajo la opresión del enemigo. **מעוז**, _maoz_, significa fortaleza, refugio o lugar fuerte; su relación con «defensa» es contextual y aproximada. La súplica judicial no elimina la experiencia de abandono: el hablante puede llamar a Elohim su fortaleza mientras pregunta por qué no ve todavía su intervención.
-
-La petición decisiva llega en 43:3: «envía tu luz y tu verdad; ellas me guiarán». **אור**, _or_, significa luz; **אמת**, _emet_, significa verdad, firmeza o fidelidad. Eric lee estos términos como agentes poéticos de conducción. La forma plural «ellas» concuerda con la personificación literaria: luz y verdad no son deidades autónomas, sino la manera poética de describir la guía fiel que procede de Elohim. «Iluminación interior» sería una aplicación posible, pero el verso especifica un destino: el monte santo y las moradas de Elohim.
-
-La guía termina en el altar: «entraré al altar de Elohim, al Dios de la alegría de mi júbilo». **מזבח**, _mizbeaj_, significa altar; **שמחה**, _simjah_, significa alegría o gozo. Eric conserva el movimiento material del salmo: quien pidió defensa no termina celebrando su propia victoria, sino llegando al lugar de adoración y dando gracias con arpa. La alegría es recibida de Elohim y conduce a alabanza.
-
-## 43:5: hablarle al alma sin negar el dolor #tehilim_43_5
-
-El cierre repite la pregunta: «¿por qué te abates, alma mía, y por qué gimes sobre mí?». **נפש**, _nefesh_, significa vida, persona, garganta o alma según el contexto; aquí designa al propio ser del hablante en diálogo consigo mismo. «Alma» es una traducción tradicional y válida, pero no debe convertirse en una teoría que divida a la persona en dos sustancias.
-
-**הוחילי לאלהים**, _hojili leElohim_, significa «espera en Elohim» o «pon tu esperanza en Elohim». El imperativo no es una negación del abatimiento: reconoce la agitación y le responde con esperanza. **ישועה**, _yeshuah_, significa salvación, liberación o victoria; «salvación de mi rostro» conserva la imagen hebrea, mientras «Dios que me salva» es una paráfrasis contextual. Eric termina en el futuro de la alabanza: «todavía le daré gracias». La esperanza se apoya en la intervención esperada de Elohim, no en la autosugestión del hablante.
-
-## Mapa de la enseñanza de Eric
-
-| Unidad | Observación concreta de la clase                                                                                                  | Prueba en el texto local                                                                                                |
-| ------ | --------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| 43:1   | El himno sin autor ni contexto claro empieza como súplica urgente; Elohim es invocado como juez que defiende el pleito y la vida. | **שפט** y **ריב** abren una escena de juicio; «defender el debido proceso» es aplicación pedagógica del campo judicial. |
-| 43:2-4 | La defensa no se separa de la luz y la verdad: ambas guían al monte santo, a las moradas y al altar de la alegría.                | **אור**, **אמת** y **מזבח** forman la secuencia de guía, destino y alabanza.                                            |
-| 43:5   | El diálogo con el alma reconoce la angustia y la ordena esperar en Elohim, anticipando otra alabanza.                             | **נפש**, **הוחילי** y **אודנו** sostienen abatimiento, esperanza y gratitud futura.                                     |
+| Referencia    | OE (hebreo sin nikud)                                                       | TTH (ES)                                                                                                                                          | Observación                                                   |
+| ------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------- |
+| #tehilim_43_1 | **שפטני אלהים וריבה ריבי מגוי לא חסיד מאיש מרמה ועולה תפלטני**              | «del gentil no bondadoso, del hombre engañoso e injusto rescátame.»                                                                               | Vocabulario forense: juzgar, pleitear, rescatar.              |
+| #tehilim_43_2 | **כי אתה אלהי מעוזי למה זנחתני למה קדר אתהלך בלחץ אויב**                    | «Porque Tú eres el Elohim de mi fortaleza, ¿por qué me has rechazado? ¿Por qué andaré sombrío, en la opresión del enemigo?»                       | Casi idéntico a 42:10, con **זנחתני** en lugar de **שכחתני**. |
+| #tehilim_43_3 | **שלח אורך ואמתך המה ינחוני יביאוני אל הר קדשך ואל משכנותיך**               | «Envía tu luz y tu verdad; ellas me guiarán, me harán entrar al monte de tu santidad, y a tus moradas.»                                           | Luz y verdad son sujeto plural de «guiar» y «hacer entrar».   |
+| #tehilim_43_4 | **ואבואה אל מזבח אלהים אל אל שמחת גילי ואודך בכנור אלהים אלהי**             | «Y entraré al altar de Elohim, a El, la alegría de mi gozo; y te alabaré con el arpa, Elohim, mi Elohim.»                                         | El destino final es el altar.                                 |
+| #tehilim_43_5 | **מה תשתוחחי נפשי ומה תהמי עלי הוחילי לאלהים כי עוד אודנו ישועת פני ואלהי** | «¿Por qué te abates, garganta mía, y por qué ruges sobre mí? Espera a Elohim, porque aún lo alabaré, ¡es la salvación de mi rostro, y mi Elohim!» | **ישועת** es plural escrito sin vav: «salvaciones».           |
 
 ## Léxico clave
 
-| Forma fuente | Transliteración | Sentido normal             | Fuerza contextual y relación                                                            |
-| ------------ | --------------- | -------------------------- | --------------------------------------------------------------------------------------- |
-| **שפט**      | _shafat_        | juzgar, decidir, gobernar  | Directa en la petición de una decisión justa; «defender» expresa el efecto pedido.      |
-| **ריב**      | _riv_           | pleito, disputa, causa     | Directa; «mi pleito» conserva la imagen legal, mientras «debido proceso» es pedagógico. |
-| **מעוז**     | _maoz_          | fortaleza, refugio         | Aproximada a «defensor»; el verso llama a Elohim lugar fuerte del hablante.             |
-| **אור**      | _or_            | luz                        | Directa; su personificación describe guía desde Elohim hacia el santuario.              |
-| **אמת**      | _emet_          | verdad, firmeza, fidelidad | Directa en el campo semántico; aquí funciona junto con luz como guía confiable.         |
-| **הוחל**     | _yajal_         | esperar, aguardar          | Directa en el imperativo; «confiar» es una aplicación contextual.                       |
+| Forma            | Transliteración | Sentido normal                 | Fuerza en el pasaje                                                                                              | Equivalencia                                                                    |
+| ---------------- | --------------- | ------------------------------ | ---------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| **(שפטני)**      | shofténi        | júzgame, hazme justicia        | Eric lo explica como «defiéndeme»: el juez defiende la inocencia y el debido proceso.                            | Aproximada: «júzgame» es literal; «defiéndeme» expresa el efecto pedido.        |
+| **(וריבה ריבי)** | verivá rivi     | y pleitea mi pleito            | Verbo y sustantivo de la misma raíz: el lenguaje de una causa legal.                                             | Exacta en la figura; «abogado» es analogía de la clase.                         |
+| **(גוי)**        | goy             | nación, pueblo                 | La clase lo define como alguien sin identidad de pueblo ni arraigo; aquí con carga negativa.                     | Pedagógica: el uso ordinario es «nación»; la definición es de la clase.         |
+| **(חסיד)**       | jasid           | leal, fiel, piadoso            | Eric lo traduce «solidario» en el sentido de la Torá y sostiene que esa medida se aprende al lado de un maestro. | Aproximada: TTH «bondadoso»; «solidario» es la paráfrasis de la clase.          |
+| **(מרמה)**       | mirmá           | engaño, fraude                 | La clase lo explica como amor fingido, motivado por el propio ego.                                               | Pedagógica: el sentido léxico es «engaño».                                      |
+| **(ועולה)**      | veavlá          | e injusticia, perversidad      | Eric lo describe como torcer la Escritura y buscarle vacíos.                                                     | Aproximada: injusticia; la torcedura de la Escritura es aplicación.             |
+| **(זנחתני)**     | zenajtáni       | me has rechazado, desechado    | La clase lee la pregunta **למה** como súplica, «no me deseches», más que como constatación del abandono.         | Pedagógica: el perfecto con **למה** es interrogativo; la súplica es inferencia. |
+| **(משכנותיך)**   | mishkenoteja    | tus moradas                    | Eric las aplica a las moradas que Elohim hace en su pueblo.                                                      | Aproximada: el sentido inmediato es el santuario.                               |
+| **(שמחת גילי)**  | simjat gilí     | alegría de mi gozo             | La clase distingue **שמחה**, contentamiento, de **גיל**, la sorpresa gozosa de ver algo por primera vez.         | Pedagógica: ambos términos son sinónimos cercanos de alegría.                   |
+| **(ישועת)**      | yeshuot         | salvaciones (plural defectivo) | Eric insiste en el plural y lee **פני** como manifestaciones de Elohim.                                          | Exacta en el número; «manifestaciones» es paráfrasis de **פנים**.               |
 
-## Conexiones y límites
+## El pleito contra el goy que no es jasid (43:1) #tehilim_43_1
 
-- [[tehilim_42_lectura_oracion_y_alabanza|Tehilim 42]] comparte el estribillo del alma abatida y la esperanza en Elohim; 43 conserva su propia escena judicial y su llegada al altar.
-- [[tehilim_27_luz_salvacion_y_refugio|Tehilim 27]] también une luz, refugio y búsqueda del santuario, pero no autoriza a borrar la urgencia del pleito de 43.
-- La sugerencia tradicional de Jacob como trasfondo puede iluminar la experiencia de alguien perseguido o sin identidad estable, pero el texto no nombra a Jacob ni permite convertir la propuesta en autoría exacta.
+Eric observa que el salmo no tiene autor, título ni dedicatoria: comienza directamente con una súplica, y esa falta de preámbulo denota urgencia. **שפטני** procede del verbo de los jueces de Israel; la clase lo traduce «defiéndeme», porque el juez existe para defender la inocencia y el debido proceso. Luego **וריבה ריבי**, «pleitea mi pleito», usa el lenguaje de una causa legal, como el pleito que יהוה tiene contra su pueblo en los profetas. La clase menciona aquí el Paráclito de la Besorah como figura de defensor; es una analogía, no una palabra del salmo.
+
+Eric también advierte contra leer las cualidades de Elohim como personas separadas. Cuando el orante apela a Elohim, apela a la esencia divina; la personificación de amor, justicia o misericordia es un recurso literario. En el verso, el sujeto de los imperativos es Elohim.
+
+El adversario es un **גוי לא חסיד**. La clase define al _goy_ como alguien sin identidad de pueblo ni arraigo y recuerda que en Sinaí Israel mismo es llamado _goy_ en sentido positivo; aquí el término es negativo. Para **חסיד** Eric trae una frase que atribuye al Talmud: «no hay _am haaretz_ que sea _jasid_». Explica que en el siglo I _am haaretz_ designaba al ignorante de la Torá y lo ilustra con #juan_7_49, «esta gente que no conoce la Torá». La TTH local de ese verso dice «esta multitud», y el Delitzsch local usa **ההמון הזה**, no _am haaretz_; la identificación es lectura de la clase. Su punto principal es pedagógico: la medida del _jasid_ no se alcanza como autodidacta, sino al lado de un maestro. Por eso insiste en el discipulado presencial y en el ejemplo del Mesías, que vivió años con sus discípulos.
+
+Eric ilustra la relación entre lo escrito y lo que se aprende al lado de otro con una imagen que atribuye al Talmud y enlaza con Pablo: la Torá es como la llama visible de una vela en una habitación llena de oxígeno invisible. Conecta la imagen con #romanos_11_33, la profundidad insondable de la sabiduría de Elohim. La imagen y su fuente quedan pendientes.
+
+El segundo rasgo es **איש מרמה ועולה**. Eric explica que **איש** puede designar a una persona de cierta influencia; **מרמה** como amor fingido que espera algo a cambio, opuesto a Elohim; y **עולה** como torcer la Escritura buscando vacíos y excusas. Estas explicaciones son aplicaciones de la clase; el léxico dice «engaño» e «injusticia».
+
+## Yaakov frente a Esav: una lectura tradicional
+
+La clase menciona una tradición según la cual Yaakov compuso este himno, y la encuentra coherente: Esav, que tuvo a Abraham y Yitzjak como maestros, no aprendió nada de ellos; es el _goy_ que no es _jasid_. Eric conecta esa idea con #juan_8_39: los hijos de Abraham harían las obras de Abraham, porque «hijo» implica discípulo. Añade que el verbo hebreo de aprender significaba originalmente habituarse, no estudiar en libros.
+
+Eric extiende la lectura al propio Yaakov: el engaño de la bendición enseñó a Yaakov que evitar la verdad es **עולה**. Sostiene que la bendición no fue robada, porque Elohim no puede ser burlado, y que cayó sobre las pieles del cabrito, que lee como símbolo del Mesías. Esa reconstrucción narrativa es una lectura de la clase sobre Bereshit 27 y no forma parte de Tehilim 43. El salmo no nombra a Yaakov ni a Esav; la nota conserva la atribución como tradición mencionada en clase.
+
+## Rechazo aparente y enemigo (43:2) #tehilim_43_2
+
+#tehilim_43_2 llama a Elohim **אלהי מעוזי**, «Elohim de mi fortaleza». Eric lo lee como la fuente del poder del orante: Yaakov no tenía fuerza propia frente a Esav ni frente a Laván. Sobre **למה זנחתני**, la clase propone que la pregunta funciona como súplica, «no me deseches», y no como constatación de que Elohim ya abandonó al orante; remite a su explicación de Tehilim 22. El verbo está en perfecto y la TTH traduce «¿por qué me has rechazado?»; la lectura de súplica es una inferencia sobre el tono de la pregunta, no una traducción distinta.
+
+El **אויב** es, para Eric, quien no está contigo; cita #mateo_12_30, «el que no está conmigo, contra mí está». En el contexto del salmo, el enemigo reúne los rasgos del v. 1. La aplicación de que se aprende la conducta de aquel con quien se anda es exhortación de la clase.
+
+## Luz, verdad y moradas (43:3) #tehilim_43_3
+
+En #tehilim_43_3 el orante pide **שלח אורך ואמתך**. Eric propone que luz y verdad no son dos cosas distintas: la luz es la llama visible de una verdad insondable. Luego lee la petición como súplica para que venga el Mesías, la sabiduría visible, y cita #1_juan_2_23: quien niega al Hijo no tiene al Padre. El texto da dos sustantivos y un pronombre plural, **המה**, como sujeto de **ינחוני** y **יביאוני**: luz y verdad guían juntas. La unidad que Eric propone es lectura teológica; la identificación mesiánica es canónica, no léxica.
+
+El destino es **הר קדשך** y **משכנותיך**. La clase lee el monte como la doctrina correcta y las moradas como las habitaciones que Elohim hace en su pueblo, conectando #juan_14_2. En el salmo, monte y moradas son el lugar del santuario; la aplicación interior queda como propuesta. Eric también observa que el orante se va calmando mientras ora: deja de mirar al enemigo y mira quién es Elohim.
+
+## Altar, alegría y confesión (43:4-5) #tehilim_43_4-5
+
+#tehilim_43_4 llega a **מזבח אלהים**. Eric explica el altar como el lugar de reconciliación y comunión por medio del sacrificio, y cita #tehilim_50_5: **אספו לי חסידי כרתי בריתי עלי זבח**, «reúnanme a mis jasidim, los que cortaron mi pacto sobre sacrificio». La conexión es léxica, porque **חסיד** vuelve a aparecer y une el v. 1 con el pacto sacrificial. **אל שמחת גילי** es «a El, la alegría de mi gozo»; la clase distingue el contentamiento de **שמחה** de la sorpresa de **גיל**. Sobre **בכנור** propone que las cuerdas representan los fundamentos de la verdad; es una lectura simbólica de la clase.
+
+El estribillo de #tehilim_43_5 coincide con 42:12. Eric insiste en **אודנו** como «lo confesaré», no «le daré gracias», y en el plural **ישועת**: la forma está escrita sin vav, pero la vocalización OE es plural. Lee **פני** como manifestaciones de Elohim: cada vez que Elohim se hace visible hay salvación. La gramática sostiene el plural; «manifestaciones» es paráfrasis de «rostro». La clase termina orando por la segunda manifestación del Mesías.
+
+## Mapa de la enseñanza de Eric
+
+| Unidad textual  | Observación concreta de la clase                                                                                                                                                              | Tratamiento en esta nota                                                                                                                                          |
+| --------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| #tehilim_43_1   | Sin título, el salmo empieza con urgencia; **שפטני** y **וריבה ריבי** son lenguaje judicial; el **מגוי לא חסיד** apunta a quien no aprendió de un maestro, con una frase atribuida al Talmud. | **Apoyo textual y pendiente de verificar**: el vocabulario judicial y el adversario están en el verso; la frase rabínica y su fuente quedan pendientes.           |
+| #tehilim_43_1   | Tradición de Yaakov como autor; Esav es el _goy_ no _jasid_; la bendición cayó sobre las pieles del cabrito.                                                                                  | **Inferencia cualificada**: el salmo no nombra personajes; la tradición y la reconstrucción de Bereshit 27 son de la clase.                                       |
+| #tehilim_43_2   | **למה זנחתני** es súplica, «no me deseches»; el **אויב** es quien no está contigo.                                                                                                            | **Clarificación léxica cualificada**: el verbo es interrogativo en perfecto; el tono de súplica es inferencia.                                                    |
+| #tehilim_43_3   | Luz y verdad son una sola realidad, la llama visible de lo insondable; el monte es la doctrina y las moradas son Elohim en su pueblo.                                                         | **Inferencia cualificada**: el plural **המה** une ambos sustantivos; la identificación mesiánica y las aplicaciones son lectura canónica.                         |
+| #tehilim_43_4-5 | El altar es comunión por sacrificio, con #tehilim_50_5; **שמחת** y **גילי** se distinguen; **ישועת** es plural y **פני** son manifestaciones.                                                 | **Apoyo textual y clarificación léxica**: el altar, el eco de **חסיד** y el plural son textuales; la distinción de sinónimos y el arpa simbólica son pedagógicas. |
+
+## Conexiones principales
+
+- [[tehilim_42_lectura_oracion_y_alabanza|Tehilim 42]] comparte la pregunta de 42:10 y el estribillo; 43 añade la escena judicial y la llegada al altar.
+- [[tehilim_27_lectura_oracion_y_alabanza|Tehilim 27]] también une luz, refugio y búsqueda del santuario.
+- [[tehilim_50_lectura_oracion_y_alabanza|Tehilim 50]] contiene el verso de los _jasidim_ y el pacto sobre sacrificio que la clase conecta con el altar.
+
+## Pendiente de verificar
+
+- [ ] Localizar la frase «no hay _am haaretz_ que sea _jasid_» que la clase atribuye al Talmud; comprobar si procede de la Mishná (Pirkei Avot) y fijar capítulo y mishná.
+- [ ] Localizar la tradición que atribuye Tehilim 43 a Yaakov.
+- [ ] Localizar la afirmación atribuida al Talmud de Babilonia de que Esav no aprendió nada de Abraham y Yitzjak.
+- [ ] Verificar la fuente talmúdica que la clase da a la imagen de la Torá como llama visible del oxígeno invisible.
+- [ ] Verificar el sentido histórico de _am haaretz_ en el siglo I antes de equipararlo con la multitud de Yojanán 7:49.
+- [ ] Cotejar en gramáticas la lectura de **למה** con perfecto como súplica en lugar de pregunta.
 
 ## Conclusión
 
-Tehilim 43 lleva una causa urgente ante Elohim: pide juicio justo, atraviesa la sensación de abandono y espera que luz y verdad conduzcan al altar. Eric acierta al conservar el carácter judicial y al distinguir la personificación poética de una doctrina sobre personas divinas separadas. El último verso no borra el abatimiento; lo enfrenta con una orden de esperar y con la certeza de que todavía habrá alabanza. La defensa esperada desemboca en adoración y esperanza.
+Tehilim 43 lleva una causa urgente ante Elohim: pide juicio contra un adversario sin lealtad, pregunta por el rechazo aparente y pide que la luz y la verdad lo conduzcan al altar. La clase de Eric da contenido concreto a cada término: el _goy_ sin arraigo, el _jasid_ formado al lado de un maestro, el engaño y la torcedura, el altar como comunión y las salvaciones como manifestaciones de Elohim. El estribillo final no borra el abatimiento; lo enfrenta con la orden de esperar y la certeza de que todavía habrá confesión.
 
 ## Créditos
 

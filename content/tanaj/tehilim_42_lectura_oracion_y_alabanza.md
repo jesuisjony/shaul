@@ -1,6 +1,6 @@
 ---
 title: "Tehilim 42: sed, presencia y esperanza en el desierto"
-description: "Estudio canónico de Tehilim 42 sobre la sed de Elohim, las lágrimas, los abismos y la esperanza que vuelve a confesar la salvación."
+description: "Estudio canónico de Tehilim 42 sobre la sed de la garganta por Elohim, el rostro que se deja ver, las lágrimas, los abismos y la esperanza que vuelve a confesar."
 date: 2026-07-29
 tags:
   - tehilim
@@ -11,118 +11,146 @@ tags:
 references:
   - "#tehilim_42_1"
   - "#tehilim_42_2"
+  - "#tehilim_42_3"
   - "#tehilim_42_4"
+  - "#tehilim_42_5"
   - "#tehilim_42_6"
+  - "#tehilim_42_7"
   - "#tehilim_42_8"
+  - "#tehilim_42_9"
+  - "#tehilim_42_10"
+  - "#tehilim_42_11"
   - "#tehilim_42_12"
+  - "#yeshayahu_53_10"
+  - "#yeshayahu_53_11"
+  - "#shemot_15_11"
+  - "#shemot_33_14"
+  - "#romanos_1_20"
+  - "#2_corintios_4_6"
 sources:
   - "https://www.youtube.com/watch?v=YHmY5aAU46Q"
   - "docs/scriptures/oe/json/psalms/42.json"
+  - "docs/scriptures/tth/json/tehilim.json"
 source_ids:
   - "youtube:YHmY5aAU46Q"
-translation: "[OE]"
+translation: "[OE, TTH]"
 ---
 
 # Tesis
 
-Tehilim 42 transforma la sed física del ciervo en una oración por la presencia de Elohim. Eric sigue la imagen en su materialidad: un animal busca canales de agua porque necesita sobrevivir, y esa necesidad ilumina una sed más profunda por el Elohim vivo. El salmo no niega la sequedad, las lágrimas, la burla del enemigo ni la memoria del lugar de adoración; hace que el propio ser repita una pregunta y una respuesta: “¿por qué te abates?” y “espera por Elohim”. La esperanza no es evasión del desierto, sino perseverancia que vuelve a confesar la salvación de su rostro.
+Tehilim 42 convierte la sed física de un animal del desierto en una oración por la presencia de Elohim. La clase del hermano Eric de Jesús Rodríguez Mendoza sigue la imagen en su materialidad: la garganta seca busca canales de agua porque sin ellos muere, y esa necesidad ilumina la sed por el El vivo y el deseo de ser visto ante su rostro. El salmo no niega las lágrimas, la burla ni la sensación de olvido; hace que el propio ser repita una pregunta y una respuesta, «¿por qué te abates?» y «espera a Elohim», hasta volver a confesar que la salvación está en su rostro.
 
 ## Alcance de la nota
 
-Esta nota desarrolla la clase pública del hermano Eric de Jesús Rodríguez Mendoza y la contrasta con el texto local de Tehilim 42. La fuente de la clase contiene observaciones sobre el encabezado _maskil_, la vocalización y traducción de **למנצח**, la imagen del ciervo, los canales de agua, las lágrimas, el agua viva y la esperanza. La transcripción automática no se presenta como cita literal. Las reconstrucciones arqueológicas y las conexiones con otros pasajes se marcan como aproximadas o pedagógicas.
+Esta nota desarrolla la clase pública sobre Tehilim 42 y la contrasta con el hebreo OE y la TTH locales. La TTH local no tiene el encabezado del salmo y numera los versos uno menos que OE: el v. 2 de OE es TTH 42:1, y así hasta el v. 12 de OE, que es TTH 42:11. La hoja de comparación usa la numeración OE en las etiquetas y nombra el número TTH en cada celda. La transcripción automática no se presenta como cita literal; las reconstrucciones arqueológicas, las propuestas de vocalización y las conexiones mesiánicas se marcan como propuestas de la clase.
 
 ## Hoja de comparación
 
-| Unidad           | Texto local OE, hebreo normalizado                                                 | Función en el argumento                                                                                                 |
-| ---------------- | ---------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| Tehilim 42:1-3   | **למנצח משכיל לבני קרח ... כאיל תערג על אפיקי מים ... צמאה נפשי לאלהים לאל חי**    | El encabezado y la sed del ciervo presentan el deseo de la vida ante Elohim vivo.                                       |
-| Tehilim 42:4-6   | **היתה לי דמעתי לחם יומם ולילה ... אלה אזכרה ואשפכה עלי נפשי ... מה תשתוחחי נפשי** | Lágrimas, burla y memoria del culto llevan al diálogo con la propia vida abatida.                                       |
-| Tehilim 42:7-9   | **אלהי עלי נפשי תשתוחח ... תהום אל תהום קורא ... יומם יצוה יהוה חסדו**             | La geografía de Jordán, Hermón y los abismos expresa distancia y quebranto, pero también misericordia y canto nocturno. |
-| Tehilim 42:10-12 | **אומרה לאל סלעי למה שכחתני ... בחרף בעצמותי ... הוחילי לאלהים**                   | La presión del enemigo no elimina la esperanza repetida ni la futura confesión de salvación.                            |
-
-## Lectura corrida en orden
-
-### 42:1-3: el _maskil_ de los hijos de Koraj y la sed del Elohim vivo
-
-El encabezado dice: **למנצח משכיל לבני קרח**. Eric examina **למנצח** y advierte que “para el director del coro” es una interpretación tradicional, no una certeza que la forma aislada obligue a aceptar. **מנצח** (_menatzeaj_) se relaciona normalmente con vencer, dirigir o llevar a la permanencia según la forma y el contexto; **למנצח** en los encabezados de los salmos tiene una función técnica discutida. La lectura de Eric, “para el victorioso” o “por el victorioso”, es una propuesta **aproximada y pedagógica**, no una traducción definitiva del encabezado.
-
-**משכיל** (_maskil_) pertenece al campo de comprensión, prudencia o instrucción. Eric lo presenta como un “concientizador”: algo que lleva a hacer conciencia. Esa relación es **pedagógica pero coherente** con el campo de discernimiento; el encabezado no dice explícitamente “conciencia” en sentido psicológico moderno. La mención de los hijos de Koraj sitúa el canto en una tradición levítica; Eric recuerda que la familia sobrevivió al juicio de Koraj y propone una memoria de supervivencia que puede iluminar la voz del salmo, aunque la fecha exacta de composición no se decide por el título.
-
-El v. 2 es la imagen central: **כאיל תערג על אפיקי מים כן נפשי תערג אליך אלהים**. “Como el ciervo brama por canales de agua, así mi vida brama por ti, Elohim”. Eric no trata la comparación como decoración sentimental. Explica que un animal en territorio seco busca canales porque necesita agua para sobrevivir; de la misma manera, la sed por Elohim es una necesidad vital y no un gusto religioso secundario.
-
-**איל** (_ayal_) significa ciervo o venado; **תערג** (_taarog_) significa bramar, anhelar intensamente o clamar, según la comprensión léxica del verbo. La relación con “sed” es **contextual y aproximada**: el verbo describe el clamor del animal y el verso interpreta ese clamor como deseo de Elohim. **אפיקי מים** (_afikei mayim_) significa canales, cauces o corrientes de agua. Eric conecta la imagen con sistemas antiguos de conducción y recolección de lluvia en regiones secas; esa explicación material es **pedagógica e histórica**, no información proporcionada por el verso.
-
-El v. 3 intensifica la comparación: **צמאה נפשי לאלהים לאל חי מתי אבוא ואראה פני אלהים**. “Mi vida tiene sed de Elohim, del Elohim vivo; ¿cuándo vendré y veré el rostro de Elohim?” La forma **צמאה** (_tsameah_) significa tener sed; su fuerza contextual es una necesidad que reclama presencia. Eric insiste en que el salmista no pide solo una idea sobre Elohim, sino el encuentro con el “Elohim vivo”. **פנים** (_panim_) significa rostro o presencia; “ver el rostro” es una relación **directa** con el lenguaje del verso, aunque asociarlo automáticamente con una manifestación específica del Mesías es una conexión canónica y no una traducción del sustantivo.
-
-### 42:4-6: lágrimas, memoria y diálogo con la propia vida
-
-El v. 4 describe la presión externa: **היתה לי דמעתי לחם יומם ולילה באמר אלי כל היום איה אלהיך**. Las lágrimas se vuelven pan de día y de noche mientras otros preguntan: “¿Dónde está tu Elohim?”. Eric observa que, en el desierto de la experiencia, el orante no tiene agua y su propio llanto se convierte en alimento. La imagen es poética y no debe convertirse en una afirmación fisiológica; **דמעה** (_dimah_) significa lágrima, y “mi alimento” traduce directamente **לחם** (_lejem_) dentro de la metáfora.
-
-La pregunta del enemigo no es una duda abstracta: presiona al orante sobre la ausencia visible de Elohim. Eric la conecta con la prueba de quienes observan el sufrimiento y exigen una demostración inmediata. La aplicación pastoral es **cualificada**: el verso sí pone la pregunta en boca de otros, pero no identifica cada dificultad moderna con el mismo enemigo.
-
-En el v. 5 la memoria se desborda: **אלה אזכרה ואשפכה עלי נפשי כי אעבר בסך אדדם עד בית אלהים בקול רנה ותודה המון חוגג**. El salmista recuerda el paso entre la multitud hacia la casa de Elohim, con voz de canto, agradecimiento y celebración. **זכר** (_zakar_) significa recordar; aquí recordar no es nostalgia vacía, sino una acción que permite al orante interpretar su presente desde la adoración que conoció. Eric vincula la memoria del culto con la necesidad de agua: la vida recuerda la fuente que ahora no alcanza.
-
-Entonces aparece el estribillo del v. 6: **מה תשתוחחי נפשי ומה תהמי עלי הוחילי לאלהים כי עוד אודנו ישועות פניו**. “¿Por qué te abates, vida mía, y por qué gimes sobre mí? Espera por Elohim, porque todavía lo alabaré: las salvaciones de su rostro”. **תשתוחחי** (_tishtojaji_) expresa abatirse, inclinarse o estar encorvado; **הוחילי** (_hojili_) significa esperar, aguardar o tener esperanza. Eric convierte el estribillo en una exhortación dirigida al propio ser: no niega el abatimiento, pero no le entrega la última palabra.
-
-### 42:7-9: tierra lejana, abismos y misericordia nocturna
-
-El v. 7 nombra la geografía: **אלהי עלי נפשי תשתוחח על כן אזכרך מארץ ירדן וחרמונים מהר מצער**. La vida está abatida y recuerda a Elohim desde la tierra del Jordán, los Hermones y el monte pequeño. Eric interpreta el recuerdo desde un territorio de agua y montaña que queda distante del centro de adoración. Esa lectura espacial es **contextual**, pero la localización exacta del orante no puede fijarse solo por el poema.
-
-El v. 8 dice: **תהום אל תהום קורא לקול צנוריך כל משבריך וגליך עלי עברו**. “Abismo llama al abismo a la voz de tus canales; todos tus quebrantos y tus olas pasaron sobre mí”. Eric relaciona **תהום** (_tehom_) con canales o conducciones de agua subterráneas y habla de excavaciones en la montaña. La propuesta arqueológica puede hacer visible la imagen, pero la forma significa abismo o profundidad; su fuerza inmediata es que el quebranto se percibe como aguas que llaman y pasan sobre el orante. “Canales subterráneos” es por tanto una ilustración **pedagógica**, no la traducción obligatoria.
-
-El verso no queda en el caos. **משבר** (_mishbar_) puede significar rompiente o quebranto; **גל** (_gal_) significa ola. El lenguaje comunica aflicción desbordante, pero es dirigido por “tus” canales, “tus” quebrantos y “tus” olas. Eric usa esa relación para decir que aun el desierto de la prueba permanece bajo la soberanía de Elohim. La afirmación teológica es **inferencial**, mientras la atribución de las aguas a יהוה es textual.
-
-El v. 9 introduce una contracorriente: **יומם יצוה יהוה חסדו ובלילה שירו עמי תפלה לאל חיי**. De día יהוה ordena su misericordia y de noche está con el orante un canto, una oración al Elohim de su vida. **חסד** (_jesed_) significa misericordia, fidelidad leal o amor constante; “misericordia” es una traducción **directa**, mientras describirla como una orden que canaliza agua interior es una aplicación **pedagógica**. El día y la noche abrazan todo el ciclo de la angustia: la sed no cancela la oración nocturna.
-
-### 42:10-12: la pregunta del abandono y la esperanza repetida
-
-El orante vuelve a hablar: **אומרה לאל סלעי למה שכחתני למה קדר אלך בלחץ אויב**. Llama a Elohim “mi roca” y pregunta por qué parece olvidarlo y por qué anda sombrío bajo la presión del enemigo. **סלע** (_sela_) significa roca o peñasco; su fuerza contextual es estabilidad y refugio. Eric no suaviza la pregunta: el material de la clase conserva el choque entre conocer a Elohim como roca y sentirse abandonado.
-
-El v. 11 vuelve al cuerpo: **ברצח בעצמותי חרפוני צוררי באמרם אלי כל היום איה אלהיך**. Los adversarios insultan y la afrenta penetra “en mis huesos”. El texto mantiene la burla del v. 4, pero ahora la presión ya es interna y corporal. **חרף** (_jaraf_) significa reprochar, insultar o afrentar; la relación con la hostilidad del enemigo es **directa**. No es preciso convertir el “enemigo” en una entidad espiritual específica sin otros argumentos.
-
-El v. 12 repite y modifica el estribillo: **מה תשתוחחי נפשי ומה תהמי עלי הוחילי לאלהים כי עוד אודנו ישועת פני ואלהי**. “Espera por Elohim; todavía lo alabaré: la salvación de mi rostro y mi Elohim”. Eric destaca que la esperanza no dice “ya no sufro”, sino “todavía lo alabaré”. **ישועה** (_yeshuah_) significa salvación, liberación o victoria; la forma plural en el v. 6 y singular en el v. 12 permiten hablar de salvaciones o salvación, pero no fijan por sí solas una doctrina técnica. “La salvación de su rostro” comunica que la presencia de Elohim es la fuente de la restauración; la relación es **directa en la imagen y aproximada en la aplicación mesiánica**.
-
-## Mapa de la enseñanza de Eric
-
-| Tramo                                            | Observación concreta de Eric                                                                                                                      | Prueba y calificación                                                                                                                                                   |
-| ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Encabezado, #tehilim_42_1; `youtube:YHmY5aAU46Q` | Eric cuestiona dar por segura la lectura “director del coro”, explora “victorioso” y presenta _maskil_ como un concientizador.                    | El valor técnico del encabezado queda **pendiente**; la relación de _maskil_ con comprensión y conciencia es **aproximada y pedagógica**.                               |
-| #tehilim_42_2-3; `youtube:YHmY5aAU46Q`           | El ciervo busca canales de agua para sobrevivir; esa necesidad material ilumina la sed de la vida por el Elohim vivo y el deseo de ver su rostro. | Apoyo textual **directo** en la comparación y en “Elohim vivo”; los datos sobre canales antiguos son contexto histórico **aproximado**.                                 |
-| #tehilim_42_4-6; `youtube:YHmY5aAU46Q`           | Eric lee las lágrimas como el alimento del orante en un desierto sin agua y usa el estribillo para ordenar a la propia vida que espere a Elohim.  | Apoyo textual **directo y cualificado**: lágrimas, burla, memoria y estribillo están en orden; el desierto psicológico es aplicación.                                   |
-| #tehilim_42_7-9; `youtube:YHmY5aAU46Q`           | Los abismos y canales evocan conducciones de agua y quebrantos que pasan sobre el orante; aun así, de día hay misericordia y de noche oración.    | La imagen de aguas y quebrantos es **directa**; la reconstrucción arqueológica de canales subterráneos es **pedagógica**, y el contraste día/noche sostiene la lectura. |
-| #tehilim_42_10-12; `youtube:YHmY5aAU46Q`         | La presión del enemigo no cancela la esperanza: la vida abatida debe esperar porque todavía confesará las salvaciones de Elohim y su rostro.      | Apoyo textual **directo** en la repetición; explicar la salvación como cumplimiento mesiánico es **canónico y aproximado**.                                             |
+| Referencia     | OE (hebreo sin nikud)                                                                | TTH (ES)                                                                                                                                                | Observación                                                                               |
+| -------------- | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| #tehilim_42_1  | **למנצח משכיל לבני קרח**                                                             | —                                                                                                                                                       | Encabezado sin equivalente en la TTH local: _lamenatzeaj_, _maskil_ y los hijos de Koraj. |
+| #tehilim_42_2  | **כאיל תערג על אפיקי מים כן נפשי תערג אליך אלהים**                                   | TTH 42:1: «Como el ciervo anhela por los canales de aguas, así mi garganta anhela por ti, Elohim.»                                                      | El sustantivo es de género común y el verbo está en femenino.                             |
+| #tehilim_42_3  | **צמאה נפשי לאלהים לאל חי מתי אבוא ואראה פני אלהים**                                 | TTH 42:2: «Mi garganta tiene sed de Elohim, del El vivo; ¿cuándo vendré y me apareceré ante el rostro de Elohim?»                                       | **ואראה** es pasivo-reflexivo: «seré visto», «me apareceré».                              |
+| #tehilim_42_4  | **היתה לי דמעתי לחם יומם ולילה באמר אלי כל היום איה אלהיך**                          | TTH 42:3: «Han sido mis lágrimas para mí un pan de día y de noche, cuando me dicen todo el día: ¿Dónde está tu Elohim?»                                 | Las lágrimas sustituyen el alimento; la pregunta viene de otros.                          |
+| #tehilim_42_5  | **אלה אזכרה ואשפכה עלי נפשי כי אעבר בסך אדדם עד בית אלהים בקול רנה ותודה המון חוגג** | TTH 42:4: «Estas cosas recordaré y derramaré sobre mí mi ser, porque pasaré con la multitud, guiándolos hasta la casa de Elohim»                        | Memoria de la procesión festiva hacia la casa de Elohim.                                  |
+| #tehilim_42_6  | **מה תשתוחחי נפשי ותהמי עלי הוחילי לאלהים כי עוד אודנו ישועות פניו**                 | TTH 42:5: «¿Por qué te abates, ser mío, y ruges sobre mí? Espera a Elohim, porque aún lo alabaré, ¡es la salvación de mi rostro»                        | OE dice **ישועות פניו**, «salvaciones de su rostro»; la TTH armoniza con el v. 12.        |
+| #tehilim_42_7  | **אלהי עלי נפשי תשתוחח על כן אזכרך מארץ ירדן וחרמונים מהר מצער**                     | TTH 42:6: «Elohim mío, sobre mí mi ser se abate; por eso te recordaré desde la tierra del … desde el monte Mitzar»                                      | Geografía de agua: Jordán, Hermón y el monte Mitzar.                                      |
+| #tehilim_42_8  | **תהום אל תהום קורא לקול צנוריך כל משבריך וגליך עלי עברו**                           | TTH 42:7: «Un abismo llama a otro abismo a la voz de tus cascadas, todos tus oleajes rompedores y tus olas sobre mí pasaron.»                           | Las aguas que pasan sobre el orante son «tuyas».                                          |
+| #tehilim_42_9  | **יומם יצוה יהוה חסדו ובלילה שירה שירו עמי תפלה לאל חיי**                            | TTH 42:8: «De día comandará יהוה su bondad, y en la noche su cántico estará conmigo; haré oración al … de mi vida»                                      | OE da el ketiv **שירה** y el qere **שירו**; ambos leen «su cántico».                      |
+| #tehilim_42_10 | **אומרה לאל סלעי למה שכחתני למה קדר אלך בלחץ אויב**                                  | TTH 42:9: «Diré a El, mi peña: ¿Por qué me has olvidado? ¿Por qué andaré sombrío, en la opresión del enemigo?»                                          | La pregunta del olvido se dirige a la roca misma.                                         |
+| #tehilim_42_11 | **ברצח בעצמותי חרפוני צוררי באמרם אלי כל היום איה אלהיך**                            | TTH 42:10: «Como con una matanza en mis huesos, me insultan mis opresores, cuando me dicen todo el día: ¿Dónde está tu Elohim?»                         | **ברצח** es «con matanza», no una forma de **חרף**.                                       |
+| #tehilim_42_12 | **מה תשתוחחי נפשי ומה תהמי עלי הוחילי לאלהים כי עוד אודנו ישועת פני ואלהי**          | TTH 42:11: «¿Por qué te abates, ser mío, y por qué ruges sobre mí? Espera a Elohim, porque aún lo alabaré, ¡es la salvación de mi rostro, y mi Elohim!» | El estribillo vuelve con «mi rostro» y «mi Elohim».                                       |
 
 ## Léxico clave
 
-| Forma fuente  | Transliteración | Sentido normal                                       | Fuerza contextual y relación                                                                                |
-| ------------- | --------------- | ---------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
-| **משכיל**     | _maskil_        | instrucción, comprensión, actuar prudentemente       | En el encabezado identifica una composición de enseñanza; “concientizador” es una aplicación pedagógica.    |
-| **למנצח**     | _lamenatzeaj_   | encabezado técnico; relacionado con dirigir o vencer | “Para el director” y “para el victorioso” son opciones interpretativas; la relación exacta queda pendiente. |
-| **תערג**      | _taarog_        | bramar, clamar, anhelar intensamente                 | En 42:2 hace que el clamor del ciervo sea imagen de la sed de la vida por Elohim.                           |
-| **אפיקי מים** | _afikei mayim_  | canales, cauces o corrientes de agua                 | La necesidad vital del agua es directa; los sistemas antiguos concretos son contexto aproximado.            |
-| **צמאה**      | _tsameah_       | tener sed                                            | En 42:3 expresa una necesidad intensa dirigida al Elohim vivo.                                              |
-| **פנים**      | _panim_         | rostro, presencia                                    | “Ver el rostro de Elohim” sostiene la búsqueda de presencia; una identificación mesiánica es canónica.      |
-| **דמעה**      | _dimah_         | lágrima                                              | En 42:4 se vuelve “pan” como metáfora de una angustia continua, no alimento literal.                        |
-| **הוחילי**    | _hojili_        | espera, aguarda, espera con esperanza                | En el estribillo ordena perseverar sin negar el abatimiento.                                                |
-| **תהום**      | _tehom_         | abismo, profundidad                                  | En 42:8 intensifica el desbordamiento de los quebrantos; “canal subterráneo” es ilustrativo.                |
-| **חסד**       | _jesed_         | misericordia, fidelidad leal                         | En 42:9 contrapone la misericordia diurna a la presión que atraviesa la noche.                              |
-| **ישועה**     | _yeshuah_       | salvación, liberación, victoria                      | En 42:6 y 12 es la esperanza que todavía será confesada; no decide por sí sola una cronología escatológica. |
+| Forma             | Transliteración | Sentido normal                                   | Fuerza en el pasaje                                                                                                        | Equivalencia                                                                  |
+| ----------------- | --------------- | ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| **(למנצח)**       | lamenatzeaj     | participio de **נצח**: dirigir, vencer, durar    | Encabezado técnico; la clase lo lee «para el victorioso» y, junto con _maskil_, «el victorioso que hace tomar conciencia». | Pedagógica: «director del coro» y «victorioso» son interpretaciones.          |
+| **(משכיל)**       | maskil          | instrucción, entendimiento, actuar con prudencia | Eric lo traduce «concientizador»: una composición que hace tomar conciencia.                                               | Aproximada: «conciencia» no es el término técnico del encabezado.             |
+| **(כאיל)**        | keayal          | como un ciervo (**איל**, género común)           | El verbo **תערג** está en femenino; la clase concluye que se trata de la hembra y la llama «ayala».                        | Exacta en la morfología; «carnero» es imprecisión de la clase, véase abajo.   |
+| **(תערג)**        | taarog          | anhelar, clamar con ansia                        | Describe el clamor del animal sediento junto a los cauces.                                                                 | Aproximada: TTH «anhela»; la clase «brama».                                   |
+| **(נפשי)**        | nafshí          | mi garganta, mi vida, mi ser                     | Eric insiste en «pescuezo» o garganta, no «alma»: el órgano que siente la sed. La TTH dice «garganta» en 42:1-2.           | Aproximada: el sentido corporal está atestiguado; el abstracto también.       |
+| **(לאל חי)**      | leel jai        | al El vivo                                       | La clase distingue **אל**, «el Poderoso», de **אלהים**, que explica como plenitud de los atributos de la deidad.           | Pedagógica: la distinción es de la clase, no una regla del verso.             |
+| **(ואראה)**       | veeraé          | y seré visto, me presentaré                      | Forma nifal; Eric lee «cuándo seré visto por el rostro de Elohim».                                                         | Exacta en la voz verbal; «por el rostro» es una lectura de la clase.          |
+| **(ישועות פניו)** | yeshuot panav   | salvaciones de su rostro                         | Plural en 42:6; Eric lo parafrasea «las salvaciones son su rostro»: todo refugio posible está en su presencia.             | Aproximada: la sintaxis más usual es un genitivo, «salvaciones de su rostro». |
+| **(אודנו)**       | odenu           | lo confesaré, lo reconoceré                      | La clase lo prefiere a «le daré gracias»: confesar es reconocer la propia necesidad ante Él.                               | Aproximada: TTH «lo alabaré»; la raíz **ידה** sostiene «confesar».            |
+| **(מארץ)**        | meéretz         | desde la tierra (con **מן**)                     | Eric propone que **מן** puede ser comparativo: «te recordaré más que a la tierra del Jordán».                              | Pedagógica: la gramática lo permite, el contexto favorece «desde».            |
+| **(ברצח)**        | beretzaj        | con matanza, con quebranto mortal                | «Con muerte en mis huesos»: el insulto llega a la médula.                                                                  | Exacta con TTH «como con una matanza».                                        |
+
+## El victorioso que hace tomar conciencia (42:1) #tehilim_42_1
+
+La clase empieza por el encabezado **למנצח משכיל לבני קרח**. Eric explica que **למנצח** es un participio de la raíz **נצח**, que se relaciona con triunfar y con la perpetuidad, y que «para el director del coro» es una conjetura tradicional que se volvió habitual en las traducciones porque no había otra forma clara de encajar la palabra. Propone leer «para el victorioso» o «por el victorioso». Luego observa que **משכיל** significa algo que lleva a hacer conciencia, y que leídas juntas las dos palabras dirían «el victorioso es el que produce conciencia».
+
+Desde ahí conecta #yeshayahu_53_10 y #yeshayahu_53_11: el siervo que sufre, triunfa y por su conocimiento justifica a muchos. Esta nota conserva la conexión como lectura mesiánica de la clase. El encabezado, por sí solo, no nombra al siervo; la relación entre **מנצח** y **משכיל** es una lectura posible del orden de las palabras, no una sintaxis obligatoria.
+
+Eric recuerda también que los hijos de Koraj no murieron en la rebelión de su padre. Propone que la experiencia de supervivencia en el desierto ilumina la voz del salmo y que el material pertenece a una tradición anterior al rey David. El encabezado confirma la atribución a los hijos de Koraj, pero no fecha el poema; la datación queda como propuesta.
+
+## La garganta sedienta y el rostro que deja ver (42:2-4) #tehilim_42_2-4
+
+En #tehilim_42_2 la clase se detiene en **כאיל**. Eric observa que el sustantivo designa al animal sin distinguir macho o hembra, y que el verbo **תערג** está en femenino; por eso propone «como una ayala» y añade que la hembra emite más sonidos con la garganta. La morfología local confirma ambos datos: **איל** aparece con género común y **תערג** como tercera femenina singular. La clase usa la palabra «carnero» para el animal; el texto vocalizado tiene _ayal_, «ciervo», no _ayil_, «carnero», así que la nota conserva «ciervo» y deja la identificación zoológica como pendiente.
+
+Los **אפיקי מים** son cauces o canales de agua. Eric los ilustra con sistemas antiguos de recolección de lluvia en la península arábiga: piscinas colectoras, pendientes y compuertas que se abrían para abrevar al ganado. El verso sólo dice que el animal clama junto a los cauces; la reconstrucción técnica es contexto de la clase y queda pendiente de verificar. Lo que el texto sí sostiene es la tesis de Eric: el agua no es un gusto, es supervivencia.
+
+Eric traduce **נפשי** como «mi pescuezo» o garganta, no como «alma». La TTH local coincide con «mi garganta» en TTH 42:1 y TTH 42:2. La imagen es corporal: la garganta seca del animal se vuelve la garganta del orante. En #tehilim_42_3 el objeto de la sed es **לאלהים לאל חי**. La clase distingue aquí **אלהים**, que explica como la plenitud de los atributos de la deidad o «amor entrañable», de **אל**, «el Poderoso», y lee **אל חי** como «el Poderoso viviente». La diferencia léxica entre **אל** y **אלהים** es real en el verso; las definiciones concretas de cada término son propuestas pedagógicas de la clase, apoyadas en usos como #shemot_15_11, donde Eric prefiere «entre los poderosos» en lugar de «entre los dioses».
+
+La pregunta del v. 3 tiene una forma verbal precisa. **ואראה** es nifal: no «veré», sino «seré visto» o «me presentaré». Eric lo lee «¿cuándo entraré y seré visto por el rostro de Elohim?» y recorre el rostro como presencia visible: la columna de nube y de fuego, el tabernáculo, la menorá y el pan del rostro. Cita #shemot_33_14, «mi rostro irá contigo», y #romanos_1_20 sobre lo invisible que se hace visible. Luego cierra con #2_corintios_4_6, la gloria de Elohim en el rostro del Mesías, y propone que el salmo contiene dos alusiones mesiánicas: el El vivo como fuente de aguas y el rostro de Elohim. La forma nifal es apoyo textual; la identificación del rostro con Yehoshua es lectura canónica de la clase.
+
+En #tehilim_42_4 las lágrimas son pan de día y de noche. Eric lee la escena desde la sed: sin agua, lo único que el orante puede beber es su propio llanto. Añade una aplicación sobre quien, en el extremo, bebe agua contaminada y empeora: para él, nada de lo que el mundo ofrece es alternativa a la presencia de Elohim. La aplicación pastoral es de la clase; el texto ofrece la imagen del llanto como alimento y la pregunta ajena: «¿dónde está tu Elohim?».
+
+## Memoria derramada y salvaciones de su rostro (42:5-6) #tehilim_42_5-6
+
+En #tehilim_42_5 el orante recuerda y «derrama» su **נפש**. Eric, coherente con su lectura de la garganta, lo describe como el animal exhausto que saca la lengua y jadea, y compara el lenguaje con las muertes narradas como «salirse la nefesh». La comparación muestra el peso corporal del término; no obliga a leer el verso como una agonía literal. Sobre **בסך**, la clase sugiere una posible alusión a la fiesta de Sucot. El sustantivo designa ordinariamente una multitud o un cortejo; la conexión con Sucot queda pendiente. El verso sí recuerda una procesión hacia la casa de Elohim con **רנה** y **תודה**.
+
+El estribillo de #tehilim_42_6 no dice «ומה תהמי» como el v. 12, sino **ותהמי**: «¿por qué te abates, ser mío, y ruges sobre mí?». Eric observa que el salmista se habla en tercera persona a través de un órgano de su cuerpo: es un recurso hebreo para no decir «yo» a cada paso. La orden es **הוחילי לאלהים**, «espera a Elohim». Después viene **כי עוד אודנו**: Eric rechaza traducir «le daré gracias» y explica que la raíz **ידה** apunta a confesar, a reconocer que Él es soberano y que uno está necesitado.
+
+La frase final del verso es **ישועות פניו**, en plural. La clase la parafrasea «las salvaciones son su rostro» y explica **ישועה** como la provisión de un refugio: todo refugio posible para sobrevivir está en el rostro de Elohim. La paráfrasis convierte un genitivo en predicado; la lectura más directa es «salvaciones de su rostro». Ambas mantienen el punto que la clase extrae: el orante no ve otra salvación fuera de esa presencia. La TTH local traduce aquí «la salvación de mi rostro», armonizando con el v. 12; el hebreo OE de 42:6 dice «su rostro».
+
+## Jordán, Hermón y los abismos que llaman (42:7-9) #tehilim_42_7-9
+
+En #tehilim_42_7 la nefesh se abate y el orante dice **על כן אזכרך**, «por eso te recordaré». Eric subraya que la lógica es inversa a la esperada: lo natural sería renegar de Elohim en la sequía, y el salmista lo recuerda. Sobre **מארץ ירדן** propone que **מן** sea comparativo, «te recordaré más que a la tierra del Jordán», porque el Jordán y el Hermón nevado eran las fuentes de agua dulce más cercanas a la memoria del sediento. La gramática hebrea admite el **מן** comparativo, pero el paralelo «desde el monte Mitzar» favorece el sentido local, que es el de la TTH. La lectura comparativa queda como propuesta.
+
+En #tehilim_42_8 **תהום אל תהום קורא**: abismo llama a abismo a la voz de tus **צנורים**. Eric explica la imagen con las cuencas y conducciones subterráneas por las que corría el agua de lluvia en las montañas. El sustantivo **תהום** es abismo o profundidad; la arqueología de canales subterráneos es ilustración de la clase. Lo que el texto establece es que los quebrantos y las olas que pasan sobre el orante son «tuyos»: la aflicción sigue bajo la mano de Elohim.
+
+#tehilim_42_9 introduce la contracorriente: de día יהוה ordena su **חסד** y de noche hay un canto y una oración «al El de mi vida». La clase vuelve a leer **אל** como «el Poderoso viviente». El corpus OE da las dos formas de la tradición masorética, el ketiv **שירה** y el qere **שירו**; ambas significan «su cántico», que es la versión de la TTH.
+
+## El olvido, la soberbia escondida y la burla (42:10-12) #tehilim_42_10-12
+
+En #tehilim_42_10 el orante dice a **אל סלעי**, «El, mi roca»: ¿por qué me has olvidado? Eric ve en la pregunta una lección contra la autosuficiencia: a veces una actitud que parece humilde esconde soberbia, como quien sangra y sigue diciendo que no le duele. La pregunta honesta reconoce el dolor ante Elohim. Eric advierte además que el verso no autoriza a decir que quien sufre está así por su pecado. Luego vuelve a la escena del animal: si está sin agua es porque se alejó buscando comida y olvidó lo más importante. Eric aplica la imagen a quienes, como ciertos fariseos, buscaron las formas religiosas y olvidaron la justicia, el amor y la misericordia; propone que el orden correcto es aprovisionarse primero del agua. El texto no atribuye la sequía a un extravío del orante; la explicación del extravío es aplicación de la clase y debe leerse como tal.
+
+#tehilim_42_11 dice **ברצח בעצמותי**: «con matanza en mis huesos». Eric lo explica como una muerte que se mete hasta la médula, donde ya no circula la vida. Los adversarios repiten «¿dónde está tu Elohim?». La clase observa con ironía que esa pregunta de los enemigos es la que uno debería hacerse al entrar en una comunidad donde se habla de dinero o milagros y no se menciona al Mesías. El verso sólo pone la pregunta en boca de los opresores; la aplicación eclesial es exhortación de Eric.
+
+#tehilim_42_12 repite el estribillo con dos cambios: **ומה תהמי** y **ישועת פני ואלהי**, «salvaciones de mi rostro y mi Elohim»; **ישועת** sigue siendo plural, escrito sin vav, como en 43:5. Eric cierra distinguiendo **הלל**, exaltar lo maravilloso de Elohim, de **ידה**, confesar en la dirección contraria, reconociendo la propia bajeza. El salmo termina sin que la sed haya cesado: la esperanza es confesión anticipada, «todavía lo confesaré».
+
+## Mapa de la enseñanza de Eric
+
+| Unidad textual    | Observación concreta de la clase                                                                                                                                               | Tratamiento en esta nota                                                                                                                                                 |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| #tehilim_42_1     | «Director del coro» es conjetura; **למנצח** sería «el victorioso» y con **משכיל** «el victorioso que produce conciencia», conectado con el siervo de Yeshayahu 53.             | **Clarificación léxica e inferencia cualificada**: la raíz y el participio son textuales; el título de director y la lectura mesiánica quedan como interpretaciones.     |
+| #tehilim_42_2-3   | El animal es hembra porque el verbo es femenino; **נפשי** es «mi garganta»; **לאל חי** es «al Poderoso viviente»; **ואראה** significa «seré visto» por el rostro de Elohim.    | **Apoyo textual y clarificación léxica**: género común, verbo femenino y nifal confirmados en OE; «carnero» corregido a ciervo; el rostro mesiánico es lectura canónica. |
+| #tehilim_42_4     | Sin agua, el orante sólo bebe sus lágrimas; beber agua contaminada empeora: nada del mundo es alternativa a Elohim.                                                            | **Apoyo textual y aplicación cualificada**: lágrimas como pan y la burla son textuales; la exhortación sobre el agua contaminada es de la clase.                         |
+| #tehilim_42_5-6   | Derramar la nefesh es la lengua fuera del animal exhausto; **בסך** podría aludir a Sucot; **אודנו** es confesar; «las salvaciones son su rostro».                              | **Clarificación léxica y pendiente de verificar**: confesar y el plural **ישועות** son textuales; Sucot y la paráfrasis predicativa quedan como propuestas.              |
+| #tehilim_42_7-9   | **מארץ** con sentido comparativo: «más que la tierra del Jordán y del Hermón»; los abismos son conducciones subterráneas de agua.                                              | **Inferencia cualificada**: la gramática admite el comparativo, el contexto favorece «desde»; la arqueología de canales queda pendiente.                                 |
+| #tehilim_42_10-12 | La pregunta del olvido desenmascara la soberbia; el animal se extravió buscando comida y olvidó el agua; la pregunta «¿dónde está tu Elohim?» sirve para examinar comunidades. | **Aplicación cualificada**: la pregunta y la burla son textuales; el extravío y la crítica comunitaria son exhortaciones de la clase.                                    |
 
 ## Conexiones principales
 
-- [[tehilim_27_espera_presencia_y_confianza|Tehilim 27: espera, presencia y confianza]] prolonga la búsqueda del rostro de יהוה.
-- [[tehilim_63_sed_de_ti_y_alabanza_en_el_desierto|Tehilim 63: sed de ti y alabanza en el desierto]] ofrece otro poema donde la sed física organiza el deseo de Elohim.
+- [[tehilim_43_lectura_oracion_y_alabanza|Tehilim 43]] continúa el mismo estribillo y la petición de luz y verdad.
+- [[tehilim_27_lectura_oracion_y_alabanza|Tehilim 27]] prolonga la búsqueda del rostro de יהוה.
+- [[tehilim_63_lectura_oracion_y_alabanza|Tehilim 63]] ofrece otro poema donde la sed física organiza el deseo de Elohim.
 - [[yeshayahu_55_buscar_a_yehwh_y_justicia|Yeshayahu 55: buscar a יהוה y justicia]] desarrolla la invitación a buscar la fuente verdadera.
 
 ## Pendiente de verificar
 
-- [ ] Cotejar en una gramática hebrea la propuesta de Eric sobre las vocalizaciones alternativas de **למנצח** y la traducción “para el victorioso”.
-- [ ] Verificar las afirmaciones arqueológicas sobre canales de agua en Arabia, Hermón y las conducciones subterráneas antes de usarlas como contexto histórico.
-- [ ] Comparar la sintaxis de **ישועות פניו** y **ישועת פני** con el texto griego de la Septuaginta y con las citas canónicas antes de fijar una lectura mesiánica exclusiva.
+- [ ] Cotejar en gramáticas y léxicos el sentido técnico de **למנצח** en los encabezados y la lectura «para el victorioso».
+- [ ] Identificar el comentarista que la clase cita sobre el género de **איל** y el verbo femenino (la transcripción no permite fijar el nombre).
+- [ ] Verificar la afirmación de que la hembra del animal emite más sonidos con la garganta que el macho.
+- [ ] Verificar las afirmaciones arqueológicas sobre canales de agua en la península arábiga y conducciones subterráneas en la región del Hermón.
+- [ ] Verificar si **בסך** puede relacionarse con Sucot antes de usarlo como contexto litúrgico.
+- [ ] Cotejar la sintaxis de **ישועות פניו** en 42:6 frente a **ישועת פני** en 42:12 en ediciones críticas y en la Septuaginta.
 
 ## Conclusión
 
-Tehilim 42 no presenta la sed como una imagen decorativa, sino como una necesidad que hace visible la dependencia de Elohim. Eric ayuda a conservar la materialidad del poema: el ciervo necesita agua para vivir, el orante llora bajo la burla y recuerda la casa de Elohim, los abismos pasan sobre él y la pregunta del abandono llega hasta los huesos. El estribillo responde sin fingir que el desierto terminó: “espera por Elohim; todavía lo alabaré”. La esperanza bíblica es así una espera activa, sostenida por la misericordia de día y una oración de noche, hasta volver a confesar la salvación de su rostro.
+Tehilim 42 no presenta la sed como decoración, sino como necesidad vital. La clase de Eric conserva la materialidad del poema: la garganta del animal busca cauces, el orante quiere ser visto ante el rostro de Elohim, llora sin agua, recuerda la procesión y siente que los abismos pasan sobre él. El estribillo responde sin fingir que el desierto terminó: «espera a Elohim, porque todavía lo confesaré». La esperanza del salmo es esa confesión anticipada, sostenida por la bondad de día y la oración de noche.
 
 ## Créditos
 
