@@ -8,11 +8,13 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from lookup_verse import lookup
+from normalize_verse_tags import normalize_names
 
 TAG = re.compile(r"#([a-z0-9_]+?)_(\d+)_(\d+)(?:-(\d+))?\b")
 HEBREW_RUN = re.compile(r"[א-ת֑-ׇ/״׳\"'־]+(?:[\s־]+[א-ת֑-ׇ/״׳\"'־]+)*")
 GUILLEMETS = re.compile(r"«([^»]+)»")
 ELLIPSIS = re.compile(r"\s*(?:…|\.\.\.)\s*")
+TTH_LABEL = re.compile(r"TTH (\d+):(\d+)(?:[-–](\d+))?")
 
 
 @dataclass(frozen=True)
@@ -30,7 +32,7 @@ def hebrew_tokens(text: str) -> list[str]:
 
 
 def spanish_tokens(text: str) -> list[str]:
-    return re.findall(r"[\wáéíóúüñא-ת]+", text.lower())
+    return re.findall(r"[\wáéíóúüñא-ת]+", normalize_names(text)[0].lower())
 
 
 def contains(haystack: list[str], needle: list[str]) -> bool:
@@ -81,6 +83,7 @@ def audit_rows(lines: list[str]) -> list[Quote]:
         tag, texts = verse_texts(cells[0])
         hebrew = hebrew_tokens(" ".join(filter(None, (texts.get("oe"), texts.get("delitzsch")))))
         tth = spanish_tokens(texts.get("tth", ""))
+        book = tag_match.group(1)
         for index, cell in enumerate(cells[1:-1], start=1):
             column = header[index] if index < len(header) else ""
             hebrew_cell = "" if "TTH" in column else GUILLEMETS.sub(" ", cell)
@@ -91,11 +94,17 @@ def audit_rows(lines: list[str]) -> list[Quote]:
                 quotes.append(Quote(tag, "hebrew", run.strip(), status))
             if "TTH" not in cell and "TTH" not in column:
                 continue
+            label = TTH_LABEL.search(cell)
+            tth_cell = tth
+            if label:
+                chapter, first = int(label.group(1)), int(label.group(2))
+                labeled = [lookup(f"{book}_{chapter}_{v}").get("tth", "") for v in range(first, int(label.group(3) or first) + 1)]
+                tth_cell = spanish_tokens(" ".join(filter(None, labeled)))
             candidates = GUILLEMETS.findall(cell) if "«" in cell else [cell] if "TTH" in column else []
             for candidate in candidates:
                 if not spanish_tokens(re.sub(r"[א-ת]+", "", candidate)):
                     continue
-                status = "no-corpus" if not tth else "match" if segments_match(tth, candidate, spanish_tokens) else "mismatch"
+                status = "no-corpus" if not tth_cell else "match" if segments_match(tth_cell, candidate, spanish_tokens) else "mismatch"
                 quotes.append(Quote(tag, "tth", candidate.strip(), status))
     return quotes
 

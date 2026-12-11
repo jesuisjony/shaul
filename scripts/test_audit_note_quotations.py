@@ -35,6 +35,22 @@ class AuditNoteQuotationsTests(unittest.TestCase):
             [("tth", "match")],
         )
 
+    def test_explicit_tth_verse_label_selects_the_tth_verse(self) -> None:
+        self.assertEqual(
+            statuses("| #tehilim_51_17 | TTH 51:15: «Adonai, abre mis labios, y mi boca dará a conocer tu alabanza.» | x |"),
+            [("tth", "match")],
+        )
+        self.assertEqual(
+            statuses("| #tehilim_51_17 | TTH 51:14: «Adonai, abre mis labios, y mi boca dará a conocer tu alabanza.» | x |"),
+            [("tth", "mismatch")],
+        )
+
+    def test_tth_quotation_with_current_transliteration_matches(self) -> None:
+        self.assertEqual(
+            statuses("| #tehilim_97_8 | TTH: «y se regocijaron las hijas de Yehudáh» | x |"),
+            [("tth", "match")],
+        )
+
     def test_paraphrase_labeled_as_tth_is_a_mismatch(self) -> None:
         self.assertEqual(statuses("| #tehilim_13_1 | TTH: «Para el vencedor. De David.» | x |"), [("tth", "mismatch")])
 
