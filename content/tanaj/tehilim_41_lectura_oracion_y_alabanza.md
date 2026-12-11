@@ -1,6 +1,6 @@
 ---
 title: "Tehilim 41: conciencia de la debilidad, sanidad y traición"
-description: "Estudio canónico de Tehilim 41 sobre reconocer la debilidad, pedir sanidad, discernir a los enemigos y esperar la restauración de יהוה."
+description: "Estudio de Tehilim 41: la dicha del que toma conciencia de su debilidad, la sanidad del ser, la traición del que comía el pan y el levantamiento que Eric lee en clave mesiánica."
 date: 2026-07-29
 tags:
   - tehilim
@@ -11,106 +11,153 @@ tags:
 references:
   - "#tehilim_41_1"
   - "#tehilim_41_2"
+  - "#tehilim_41_3"
+  - "#tehilim_41_4"
   - "#tehilim_41_5"
+  - "#tehilim_41_6"
+  - "#tehilim_41_7"
+  - "#tehilim_41_8"
+  - "#tehilim_41_9"
   - "#tehilim_41_10"
+  - "#tehilim_41_11"
+  - "#tehilim_41_12"
+  - "#tehilim_41_13"
   - "#tehilim_41_14"
+  - "#tehilim_41_1-4"
+  - "#tehilim_41_6-9"
+  - "#tehilim_41_10-12"
+  - "#tehilim_41_13-14"
+  - "#bereshit_41_19"
+  - "#shemuel_bet_13_4"
+  - "#qohelet_7_20"
+  - "#yeshayahu_42_21"
+  - "#bereshit_50_20"
+  - "#juan_13_18"
+  - "#tehilim_41_3-4"
+  - "#tehilim_41_11-12"
 sources:
   - "https://www.youtube.com/watch?v=3Oz3-WwoCPU"
   - "docs/scriptures/oe/json/psalms/41.json"
+  - "docs/scriptures/tth/json/tehilim.json"
 source_ids:
   - "youtube:3Oz3-WwoCPU"
-translation: "[OE]"
+translation: "[OE, TTH, Delitzsch]"
 ---
 
 # Tesis
 
-Tehilim 41 lleva la oración desde la conciencia de la debilidad hasta la restauración y la alabanza. Eric lee el primer verso no como una promesa mecánica para quien ayuda económicamente al pobre, sino como una bienaventuranza para quien adquiere discernimiento sobre su propia flaqueza, enfermedad y pecado. El salmo conserva además una segunda línea: los enemigos no son solamente adversarios externos; la exposición los relaciona con deseos y pensamientos que buscan gobernar al ser humano. Esa aplicación debe ser probada y limitada por el texto, que también habla de enfermedad, traición, súplica y vindicación.
+Tehilim 41 lleva la oración desde la conciencia de la debilidad hasta la restauración y la bendición. La clase del hermano Eric de Jesús Rodríguez Mendoza lee el primer verso no como una promesa para quien ayuda al pobre, sino como la dicha de quien toma conciencia de su propia flaqueza, y lee a los enemigos del salmo como los deseos de la carne. Después sigue el uso que la Besorah hace del verso del pan y del talón: la traición que David sufrió se realiza literalmente con Judas, y el «levántame» y el «en mi integridad» apuntan al Mesías. El texto local sostiene la súplica, la confesión, la traición y la vindicación; las lecturas interior y mesiánica quedan como propuestas de la clase que se prueban contra él.
 
 ## Alcance de la nota
 
-Esta nota organiza la enseñanza pública del hermano Eric de Jesús Rodríguez Mendoza y la contrasta con el texto local de Tehilim 41. La transcripción automática se usa para reconstruir observaciones atribuibles, no como cita literal. El salmo es la autoridad primaria; las conexiones con Yehoshúa, Judas, Pedro y la lucha interior se presentan como lectura canónica o aplicación cuando exceden el sentido inmediato.
+La nota numera los versículos según OE, que cuenta el encabezado **למנצח מזמור לדוד** como v. 1. La TTH local no contiene ese encabezado y numera cada versículo uno menos (TTH 41:1 = OE 41:2); Eric, siguiendo las biblias castellanas, llama «41:1» a lo que OE numera v. 2. La transcripción automática deforma las formas hebreas, por lo que la nota resume las observaciones de la clase en prosa atribuible y las contrasta con OE, TTH y, para Yojanán 13:18, Delitzsch.
 
 ## Hoja de comparación
 
-| Unidad           | Texto local OE, hebreo normalizado                                                        | Función en el argumento                                                                               |
-| ---------------- | ----------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
-| Tehilim 41:1-4   | **למנצח מזמור לדוד ... אשרי משכיל אל דל ביום רעה ימלטהו יהוה ... יהוה יסעדנו על ערש דוי** | La conciencia de la debilidad conduce a la protección, la vida y el sostén en el lecho de enfermedad. |
-| Tehilim 41:5-9   | **אני אמרתי יהוה חנני רפאה נפשי כי חטאתי לך ... יחד עלי יתלחשו כל שנאי**                  | La súplica reconoce pecado y expone el juicio hostil de quienes esperan la muerte del orante.         |
-| Tehilim 41:10-12 | **גם איש שלומי אשר בטחתי בו אוכל לחמי הגדיל עלי עקב ... ואתה יהוה חנני והקימני**          | La traición del cercano no cancela la petición de levantamiento ni la confianza en יהוה.              |
-| Tehilim 41:13-14 | **ואני בתמי תמכת בי ותציבני לפניך לעולם ... ברוך יהוה אלהי ישראל**                        | La integridad sostenida por יהוה culmina en bendición y cierre doxológico.                            |
-
-## Lectura corrida en orden
-
-### 41:1-4: discernir la debilidad y recibir sostén
-
-El encabezado, **למנצח מזמור לדוד**, abre un salmo atribuido a David y dirigido al canto. El v. 2 dice: **אשרי משכיל אל דל ביום רעה ימלטהו יהוה**. Eric se detiene en **משכיל** y en **דל**. Su observación material es que la frase no debe convertirse automáticamente en “feliz quien se preocupa por el pobre” entendido como una transacción de buenas obras. La clase propone que _maskil_ apunta a quien hace conciencia de la debilidad, la limitación, la enfermedad y el daño presentes en sí mismo.
-
-La forma hebrea **משכיל** (_maskil_) procede del campo de comprender, hacer prudentemente o adquirir discernimiento. En este contexto su relación con “hacer conciencia” es **aproximada y pedagógica**: el verso sí afirma una atención inteligente hacia **דל**, pero la extensión exclusiva hacia la debilidad interior es una aplicación de Eric, no la única traducción posible. **דל** (_dal_) significa débil, pobre o insignificante; “pobre” es una glosa **directa** del campo normal, mientras “mi propia limitación” es **contextual y aproximada**. El cuidado hermenéutico consiste en conservar la observación de la clase sin borrar al débil real que el salmo nombra.
-
-El resultado no es una recompensa financiera automática. El día malo aparece en el mismo verso y יהוה es quien libra. El v. 3 continúa: **יהוה ישמרהו ויחיהו יאשר בארץ ואל תתנהו בנפש אויביו**. La preservación y la vida proceden de יהוה; el texto no establece que una obra humana obligue a Elohim a pagar un beneficio. El v. 4 lleva la imagen al lecho: **יהוה יסעדנו על ערש דוי כל משכבו הפכת בחליו**. **דוי** (_davy_) expresa enfermedad o debilidad; la relación con la explicación de Eric es **directa** en cuanto a la fragilidad, pero la aplicación a todo proceso psicológico o físico es **cualificada**.
-
-Eric relaciona “el día malo” con el momento en que la persona experimenta su limitación y aprende a recibir la salida que יהוה da. Esa observación conserva el movimiento del salmo: primero se reconoce la fragilidad, después se pide protección y finalmente se confiesa que la vida depende de יהוה. No autoriza, sin embargo, a afirmar que toda enfermedad sea causada por un pecado particular.
-
-### 41:5-9: pecado, sanidad y enemigos
-
-El orante pasa a la primera persona: **אני אמרתי יהוה חנני רפאה נפשי כי חטאתי לך**. “Yo dije: יהוה, ten misericordia de mí; sana mi vida, porque he pecado contra ti”. Eric insiste en que el pecado no debe describirse solo como una falla contra otra persona: la conciencia espiritual reconoce también haber fallado delante de Elohim. La observación recibe **apoyo textual directo** por la razón que el propio verso ofrece, aunque no convierte toda enfermedad del salmo en castigo individual.
-
-**רפא** (_rapha_) significa sanar o restaurar; aquí la forma pide sanidad de **נפש** (_nefesh_), que puede significar vida, persona, ser o interior. La traducción “sana mi alma” es tradicional, pero el sentido contextual es más amplio: restaurar la vida del orante. La relación entre la enseñanza de Eric y el texto es **aproximada** cuando “todo mi ser” resume el alcance de _nefesh_; es **directa** al afirmar que el salmista pide sanidad y vincula la petición con su pecado.
-
-Los vv. 6-9 describen a los enemigos que preguntan cuándo morirá el orante y hablan falsamente al salir. El v. 8 resume: **יחד עלי יתלחשו כל שנאי עלי יחשבו רעה לי**. Eric aplica “enemigo” a deseos, impulsos, enfermedades y pensamientos que no son socios de la voluntad de יהוה. Como lectura espiritual, la aplicación es **pedagógica y cualificada**; el sentido inmediato habla de personas que odian, susurran y planean mal. La clase no debe ser reemplazada por una cautela genérica: su observación concreta es que culpar siempre a un adversario exterior puede ocultar la carnalidad y los deseos que gobiernan el interior. El salmo permite esa aplicación solo después de reconocer su referencia primaria a los perseguidores.
-
-### 41:10-12: el cercano que traiciona y el levantamiento
-
-El v. 10 hace más agudo el dolor: **גם איש שלומי אשר בטחתי בו אוכל לחמי הגדיל עלי עקב**. El “hombre de mi paz”, aquel en quien el orante confiaba y que comía su pan, levanta el talón contra él. **איש שלומי** (_ish shelomi_) significa literalmente el hombre de mi paz o de mi bienestar; **אוכל לחמי** (_okhel lajmi_) significa el que come mi pan. La relación con la traición de un cercano es **directa** en la imagen del verso.
-
-Eric conecta este verso con Judas y con el uso que el evangelio hace del salmo. Esa conexión canónica es **explícita en el Nuevo Testamento como aplicación a Judas**, pero Tehilim 41 no deja de ser una oración de David acerca de su propia crisis. La exposición también distingue el hecho histórico de Judas de una aplicación indiscriminada: no todo creyente llamado a una tarea se convierte en otro Judas. Esa precisión protege el texto de usar la figura para etiquetar a cualquier adversario.
-
-La respuesta del salmista no es la venganza privada: **ואתה יהוה חנני והקימני ואשלמה להם**. Eric subraya el verbo de levantamiento como esperanza de restauración y enlaza la situación con el Mesías que enfrenta abandono y traición. **קום** (_qum_) significa levantarse, establecerse o ser puesto en pie; aquí su fuerza es la intervención de יהוה que restaura al orante. La conexión con resurrección es **canónica y aproximada**, no una traducción escondida en el verbo.
-
-En el v. 12, **בזאת ידעתי כי חפצת בי כי לא יריע איבי עלי**, el orante conoce que יהוה se complace en él porque el enemigo no triunfa sobre él. **יריע** (_yaria_) puede expresar gritar de triunfo o causar daño, según el contexto; “no cantará victoria sobre mí” es una glosa **contextual** que conserva la imagen de victoria adversaria. Eric desplaza la mirada del David histórico al cumplimiento mesiánico y a la humanidad que traiciona; esa lectura debe permanecer atribuida, mientras el verso afirma la vindicación del orante.
-
-### 41:13-14: integridad sostenida y bendición
-
-El salmista no presume de una perfección autónoma: **ואני בתמי תמכת בי**. “En mi integridad me sostuviste”. **תמם** (_tamam_) y **תמים** (_tamim_) pertenecen al campo de integridad, totalidad o rectitud; aquí “integridad” es **directo**, pero decir que el orante nunca pecó sería **ilegítimo**, porque acaba de confesar “he pecado contra ti”. Eric utiliza esta tensión para hablar de una conciencia restaurada: la integridad no es autosuficiencia, sino una condición que יהוה sostiene.
-
-El verso continúa: **ותציבני לפניך לעולם**, “me estableces delante de ti para siempre”. La permanencia ante יהוה es la conclusión de la oración y desemboca en la bendición final: **ברוך יהוה אלהי ישראל מהעולם ועד העולם אמן ואמן**. La doxología es el control de todo el capítulo. La conciencia de debilidad no termina en introspección, ni la traición termina en acusación: termina en reconocer que יהוה preserva, sana, levanta y sostiene.
-
-## Mapa de la enseñanza de Eric
-
-| Tramo                                    | Observación concreta de Eric                                                                                                                                         | Prueba y calificación                                                                                                                                            |
-| ---------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| #tehilim_41_2-4; `youtube:3Oz3-WwoCPU`   | Eric lee **משכיל אל דל** como conciencia de la propia debilidad, enfermedad y limitación, y relaciona el día malo con la salida que יהוה concede.                    | Apoyo textual **cualificado**: _maskil_ pertenece al campo de discernir y _dal_ al de debilidad; la aplicación interior no elimina el sentido social de “pobre”. |
-| #tehilim_41_5; `youtube:3Oz3-WwoCPU`     | La petición “sana mi vida porque he pecado contra ti” muestra que la conciencia espiritual reconoce haber fallado delante de Elohim, no solo delante del prójimo.    | Apoyo textual **directo**: el verso une petición de sanidad, misericordia y confesión; no prueba que toda enfermedad sea castigo personal.                       |
-| #tehilim_41_6-9; `youtube:3Oz3-WwoCPU`   | Eric relaciona los enemigos con deseos, impulsos y pensamientos que pueden gobernar el cuerpo y la voluntad, sin borrar la realidad de los enemigos externos.        | Aplicación **pedagógica y cualificada**: el salmo habla primero de adversarios humanos; la lectura interior requiere apoyo canónico adicional.                   |
-| #tehilim_41_10-12; `youtube:3Oz3-WwoCPU` | La traición del que come el pan se aplica a Judas y al sufrimiento del Mesías; la clase distingue ese cumplimiento de convertir a cualquier persona en “otro Judas”. | Relación **canónica** con el uso evangélico; el salmo mantiene su voz davidica y la afirmación inmediata de levantamiento y vindicación.                         |
+| Referencia     | Hebreo (OE, sin nikud)                                     | TTH (ES)                                                                                                               | Observación                                                                               |
+| -------------- | ---------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| #tehilim_41_1  | **למנצח מזמור לדוד**                                       | —                                                                                                                      | La TTH local no contiene el encabezado.                                                   |
+| #tehilim_41_2  | **אשרי משכיל אל דל ביום רעה ימלטהו יהוה**                  | TTH 41:1: «Feliz es el que considera al pobre, en el día malo lo rescatará יהוה.»                                      | Eric lee **משכיל אל דל** como conciencia de la propia debilidad.                          |
+| #tehilim_41_3  | **יהוה ישמרהו ויחיהו יאשר ואשר בארץ ואל תתנהו בנפש איביו** | TTH 41:2: «יהוה lo guardará y hará que viva, será … en la tierra; y no lo dejarás a la voluntad de sus enemigos.»      | **בנפש** como dominio de los enemigos. OE trae **יאשר ואשר**, dos formas del mismo verbo. |
+| #tehilim_41_4  | **יהוה יסעדנו על ערש דוי כל משכבו הפכת בחליו**             | TTH 41:3: «יהוה lo sostendrá en el lecho de enfermedad; toda su cama diste vuelta en su enfermedad.»                   | La postración transformada durante la enfermedad.                                         |
+| #tehilim_41_5  | **אני אמרתי יהוה חנני רפאה נפשי כי חטאתי לך**              | TTH 41:4: «Yo dije: יהוה, inclínate con favor a mí; sana mi ser, porque he pecado contra ti.»                          | Pecado reconocido delante de יהוה.                                                        |
+| #tehilim_41_6  | **אויבי יאמרו רע לי מתי ימות ואבד שמו**                    | TTH 41:5: «Mis enemigos dirán mal para mí: ¿Cuándo morirá y perecerá su nombre?»                                       | Eric lee a los enemigos como la carne.                                                    |
+| #tehilim_41_7  | **ואם בא לראות שוא ידבר לבו יקבץ און לו**                  | TTH 41:6: «Y si uno viene a ver me, falsedad habla; su corazón reúne iniquidad para sí»                                | Habla vacía que sale afuera.                                                              |
+| #tehilim_41_8  | **יחד עלי יתלחשו כל שנאי**                                 | TTH 41:7: «Juntos acerca de mí susurran todos mis aborrecedores, acerca de mí piensan un mal para mí.»                 | Conspiración.                                                                             |
+| #tehilim_41_9  | **דבר בליעל יצוק בו ואשר שכב לא יוסיף לקום**               | TTH 41:8: «… fue derramada sobre él, y el que se acueste, no volverá a levantarse.»                                    | Eric: la conclusión de la carne es creerse poseído.                                       |
+| #tehilim_41_10 | **גם איש שלומי אשר בטחתי בו אוכל לחמי הגדיל עלי עקב**      | TTH 41:9: «Incluso el hombre de mi … en quien yo confiaba, el que comía de mi pan, ha engrandecido sobre mí su talón.» | Verso que Yojanán 13:18 aplica a Judas.                                                   |
+| #tehilim_41_11 | **ואתה יהוה חנני והקימני ואשלמה להם**                      | TTH 41:10: «Pero Tú, יהוה, inclínate con favor a mí y levántame, y yo les retribuiré.»                                 | Eric lee **ואשלמה** como pago de la deuda.                                                |
+| #tehilim_41_12 | **בזאת ידעתי כי חפצת בי כי לא יריע איבי עלי**              | TTH 41:11: «En esto sé que te deleitas en mí, que no gritará en triunfo mi enemigo contra mí.»                         | **חפצת** se compara con Yeshayahu 42:21.                                                  |
+| #tehilim_41_13 | **ואני בתמי תמכת בי ותציבני לפניך לעולם**                  | TTH 41:12: «Y yo, en mi integridad me has sostenido, y me afirmarás ante tu rostro para siempre.»                      | Eric lee el verso como palabra del Mesías.                                                |
+| #tehilim_41_14 | **ברוך יהוה אלהי ישראל מהעולם ועד העולם אמן ואמן**         | TTH 41:13: «¡Bendito יהוה, Elohim de Israel, desde el … hasta el olam! Amén y amén.»                                   | Doxología: desde este olam hasta el olam.                                                 |
+| #juan_13_18    | Delitzsch: **אוכל לחמי הגדיל עלי עקב**                     | TTH: «El que comía de mi pan, ha engrandecido sobre mí su …»                                                           | Cita idéntica a la segunda mitad de OE 41:10.                                             |
 
 ## Léxico clave
 
-| Forma fuente  | Transliteración | Sentido normal                                              | Fuerza contextual y relación                                                                         |
-| ------------- | --------------- | ----------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
-| **משכיל**     | _maskil_        | que comprende, actúa prudentemente, adquiere discernimiento | En 41:2 introduce atención inteligente al débil; “conciencia de la propia limitación” es pedagógico. |
-| **דל**        | _dal_           | débil, pobre, insignificante                                | En 41:2 puede referirse al pobre real; la lectura de debilidad interior es aproximada.               |
-| **דוי**       | _davy_          | enfermedad, languidez                                       | En 41:4 sostiene directamente la escena del lecho enfermo.                                           |
-| **נפש**       | _nefesh_        | vida, persona, ser, interior                                | En 41:5 la sanidad alcanza la vida del orante; “alma” es aproximación tradicional.                   |
-| **חטאתי**     | _jatati_        | he pecado, he errado                                        | En 41:5 explica la confesión dirigida a יהוה; no define toda etiología de la enfermedad.             |
-| **איש שלומי** | _ish shelomi_   | hombre de mi paz o bienestar                                | En 41:10 identifica al cercano confiable que traiciona; la relación con Judas es canónica.           |
-| **תמים**      | _tamim_         | íntegro, completo, entero                                   | En 41:13 describe integridad sostenida por יהוה, no impecabilidad autónoma.                          |
+| Forma (corpus)  | Transliteración | Sentido normal                         | Fuerza según la clase                                         | Relación                                                      |
+| --------------- | --------------- | -------------------------------------- | ------------------------------------------------------------- | ------------------------------------------------------------- |
+| **(אשרי)**      | _ashrei_        | dichoso, feliz                         | Felicidad en el reino a causa de algo                         | Exacta                                                        |
+| **(משכיל)**     | _maskil_        | que comprende, actúa con prudencia     | El que hace conciencia de una realidad espiritual             | Aproximada; TTH «el que considera»                            |
+| **(דל)**        | _dal_           | débil, flaco, pobre                    | Debilidad propia, no el mendigo a la puerta                   | Apoyada en Bereshit 41:19; la lectura reflexiva es pedagógica |
+| **(בנפש)**      | _benefesh_      | en el ser, en el deseo, en la garganta | Bajo el dominio de los enemigos                               | Aproximada; TTH «a la voluntad»                               |
+| **(דוי)**       | _devai_         | enfermedad, languidez                  | Enfermedad cuyos síntomas debilitan                           | Exacta                                                        |
+| **(חנני)**      | _joneni_        | muéstrame favor                        | La gracia como espacio para caer y levantarse                 | Pedagógica: el «simulador» es ilustración                     |
+| **(רפאה נפשי)** | _refaah nafshi_ | sana mi ser                            | Restauración psicosomática de todo el ser                     | Contextual; TTH «sana mi ser»                                 |
+| **(איש שלומי)** | _ish shelomi_   | el hombre de mi paz                    | Aquello en lo que David confiaba, y Judas como su realización | Exacta en la imagen; la lectura interior es de la clase       |
+| **(ואשלמה)**    | _vaashalemah_   | y pagaré, y retribuiré                 | Completar el pago de la deuda, no venganza                    | La raíz שלם permite ambos sentidos; la lectura es teológica   |
+| **(יריע)**      | _yaria_         | gritar, dar alarido                    | Grito de victoria del enemigo, como la teruá                  | Contextual                                                    |
+| **(בתמי)**      | _betumi_        | en mi integridad                       | Ni agregar ni quitar; solo el Mesías puede decirlo            | Exacta en el campo; la aplicación mesiánica es de la clase    |
+| **(תמכת בי)**   | _tamajta bi_    | me sostuviste, me asiste               | Eric lo lee como «tú te apoyaste en mí»                       | Pedagógica: TTH «me has sostenido»                            |
 
-## Conexiones principales
+## La dicha de hacer conciencia de la debilidad #tehilim_41_1-4
 
-- [[tehilim_35_lectura_oracion_y_alabanza|Tehilim 35: oración frente a testigos hostiles]] desarrolla la súplica ante acusadores.
-- [[tehilim_103_lectura_oracion_y_alabanza|Tehilim 103: misericordia, perdón y renovación]] amplía el vínculo entre perdón, fragilidad y vida.
-- [[juan_13_estudio_canonico_hora_servicio_y_testimonio|Yojanán 13: hora, servicio y testimonio]] presenta el uso de la imagen del cercano que come el pan.
+Eric presenta el capítulo como uno de los himnos con «enclave mesiánico»: un texto que la Besorah usa fuera de su contexto inmediato para hablar del Mesías, de modo que un hecho histórico adquiere mayor sentido en la escatología. Luego se detiene en el v. 2 (TTH 41:1): **אשרי משכיל אל דל**. Las traducciones dicen «bienaventurado el que piensa en el pobre», y TTH lee «Feliz es el que considera al pobre». La clase propone otra lectura: **משכיל** es hacer contacto con la conciencia de una realidad espiritual, y **דל** no es aquí el mendigo que pide a la puerta, sino la debilidad o flaqueza. Eric añade que la palabra debe pronunciarse con otra vocal y que eso la separa de la pobreza. El corpus no tiene vocales y no permite comprobar esa distinción; sí confirma que **דל** puede describir flaqueza física: Bereshit 41:19 (#bereshit_41_19) llama **דלות** a las vacas flacas, y 2 Shemuel 13:4 (#shemuel_bet_13_4) pregunta a Amnón por qué está tan **דל**. La lectura de flaqueza tiene **apoyo léxico**; que el objeto sea la propia debilidad del orante y no la del prójimo es **inferencia pedagógica**.
+
+De ahí la tesis de Eric: hay dicha cuando alguien empieza a ser consciente de que lo que hizo está mal, y el texto no describe una buena obra que Elohim premie. **ביום רעה ימלטהו יהוה** lo lee como el día en que se experimenta la limitación: entonces יהוה da la salida, como en 1 Corintios 10:13, y hay que aprovecharla para salir con mejor conciencia de uno mismo. El v. 3 (TTH 41:2) dice que יהוה lo guardará y le dará vida, y que será llamado dichoso en la tierra; OE escribe el verbo dos veces, **יאשר ואשר**, lo que parece reflejar un par de lectura y escritura que la nota no resuelve; Eric concluye que la felicidad no depende del orante sino de la preservación de יהוה, mientras el mundo vive en una realidad paralela a la de Elohim.
+
+En **ואל תתנהו בנפש איביו**, Eric explica **נפש** como el cuello y lo une a la imagen de Mishlei de atar los mandamientos al cuello, señal de dominio: no entregarlo al dominio de sus enemigos. Define enemigo como el que no es socio, y concluye que los primeros adversarios son los propios deseos y concupiscencias. TTH traduce «a la voluntad de sus enemigos», que se acerca a la idea de dominio; pero los pasajes de Mishlei sobre atar al cuello usan **גרגרותיך**, no **נפש**, de modo que el puente léxico es **pedagógico** y queda pendiente.
+
+El v. 4 (TTH 41:3) dice **יהוה יסעדנו על ערש דוי כל משכבו הפכת בחליו**. Eric lee la segunda mitad como transformación: aquello que era razón para estar postrado, יהוה lo convierte en lo contrario durante la enfermedad. Lo ilustra con la convalecencia y con los animales que regeneran un miembro: la sanidad es proceso, no supresión inmediata del dolor, y el que se queda quieto esperando que no le duela se atrofia. Añade que en hebreo no existe la palabra «fracaso», solo aprendizaje de un error, afirmación que queda pendiente. **דוי** y **בחליו** sostienen directamente la escena de enfermedad; la pedagogía de la convalecencia es **aplicación de la clase**.
+
+## Sana mi ser, porque he pecado contra ti #tehilim_41_5
+
+El v. 5 (TTH 41:4) dice **אני אמרתי יהוה חנני רפאה נפשי כי חטאתי לך**. Eric explica **חנני** con su definición de gracia: un espacio donde uno puede todavía resbalar y caer pero siempre tiene la oportunidad de levantarse, como un simulador de vuelo donde el error no es irreversible. La imagen es **pedagógica**.
+
+La confesión **כי חטאתי לך** es para Eric uno de los grandes conceptos de la conciencia espiritual: la gente del mundo, cuando peca, a lo sumo dimensiona que falló al prójimo, pero no que pecó contra Elohim, y por eso todos se sienten buenos. Cita Qohelet 7:20 (#qohelet_7_20), **כי אדם אין צדיק בארץ אשר יעשה טוב ולא יחטא**, y 1 Yojanán 1:10. **רפאה נפשי** lo explica como sanidad de todo el ser, una unidad psicosomática donde lo abstracto influye en lo biológico y viceversa. TTH traduce «sana mi ser», que coincide con la amplitud que Eric da a **נפשי**. El verso une petición de favor, sanidad y confesión, de modo que la observación tiene **apoyo textual directo**; no prueba que toda enfermedad sea castigo de un pecado particular.
+
+## Los enemigos de dentro y la palabra de Belial #tehilim_41_6-9
+
+Eric insiste en que los enemigos de los vv. 6-9 son, una vez más, los deseos y malos pensamientos que salen del corazón: la carne habla mal del orante y pregunta cuándo morirá. Lo une al grito de Pablo, «¿quién me librará de este cuerpo de muerte?» (Romanos 7:24). En el v. 7 (TTH 41:6) el que viene a ver habla **שוא**, junta **און** y sale a hablar afuera; Eric lo lee como la metáfora con que David habla de su propia carne, y como el riesgo de hablar mal de uno mismo hacia afuera con lo que no es bíblico.
+
+El v. 9 (TTH 41:8) dice **דבר בליעל יצוק בו**. Eric observa que algunos, al tomar conciencia del grado de maldad que hay en ellos, concluyen que están poseídos y buscan a quién culpar. Para él culpar siempre al adversario es «congelar el río en la superficie» mientras por debajo sigue corriendo lo mismo: hay que aceptar la propia limitación. El sentido inmediato del salmo es de personas que odian, susurran y planean mal, y TTH traduce **שנאי** como «aborrecedores»; la lectura interior es **aplicación pedagógica** que la nota conserva porque es el argumento central de la clase, pero no sustituye a los adversarios humanos del texto.
+
+## El hombre de mi paz y el talón levantado #tehilim_41_10-12
+
+El v. 10 (TTH 41:9) dice **גם איש שלומי אשר בטחתי בו אוכל לחמי הגדיל עלי עקב**. Eric recuerda que la Besorah lo cita en Yojanán 13:18 (#juan_13_18) cuando habla de Judas, y la cita tiene **apoyo textual directo**: Delitzsch de Yojanán 13:18 reproduce **אוכל לחמי הגדיל עלי עקב**, igual que OE. Para Eric el hecho histórico de Judas es la realización literal de una metáfora: en David, el «hombre de mi paz» sería lo que él mismo tenía por seguro, su propio esfuerzo, que se levantó contra él. Judas representaría a la humanidad: si Elohim tuviera que contar con el ser humano sin transformarlo, eso es lo que pasaría.
+
+La clase añade una precisión pastoral. Hay personajes singulares en la Escritura de los que no se pueden hacer generalizaciones: no habrá otro Judas, como no habrá otro Shelomó ni otro Faraón endurecido para mostrar el poder de Elohim, y nadie debe temer haber sido escogido para un mal propósito. Que alguien esté estudiando la palabra ya es indicio de que la sanidad empezó. En ese contexto Eric cita a Shimón ben Gamliel: lo importante no es la palabra sino el hecho. La atribución queda pendiente.
+
+El v. 11 (TTH 41:10) pide **חנני והקימני ואשלמה להם**. Eric asocia **והקימני** con ser levantado de entre los muertos y critica las traducciones que dicen «les daré su merecido». **ואשלמה** viene de la raíz שלם, completar o pagar: al ser levantado, el Mesías habrá pagado la deuda de ellos, y así se demuestra que, siendo enemigos, fueron reconciliados. Lo compara con Yosef en Bereshit 50, la porción de esa semana: no devolvió mal por mal a sus hermanos, porque **אלהים חשבה לטבה** (Bereshit 50:20, #bereshit_50_20). TTH traduce «yo les retribuiré», neutral entre pago y castigo; la raíz permite la lectura de Eric, pero la conexión con la resurrección y la deuda es **lectura canónica** de la clase.
+
+El v. 12 (TTH 41:11) dice **בזאת ידעתי כי חפצת בי כי לא יריע איבי עלי**. Eric explica **יריע** desde la teruá, un sonido de alerta o de alegría: el enemigo no cantará victoria porque el orante será levantado. Lo conecta con Yeshayahu 42:21 (#yeshayahu_42_21), **יהוה חפץ למען צדקו יגדיל תורה ויאדיר**, y la conexión tiene un **apoyo léxico real**: ambos versos usan la raíz חפץ. Eric lo lee como confirmación de que el sacrificio fue aceptado, y añade que es más preciso decir que el Mesías «cumplió toda justicia», como dijo a Yojanán el inmersor (Mateo 3:15), que decir que «cumplió la ley», porque hay partes de la Torah que no le incumbían. Ese último punto es teología de la clase, no exégesis del salmo.
+
+## En mi integridad y desde el olam hasta el olam #tehilim_41_13-14
+
+El v. 13 (TTH 41:12) dice **ואני בתמי תמכת בי ותציבני לפניך לעולם**. Eric explica **בתמי** desde su definición de **תם**: no agregar ni quitar a la Escritura. Argumenta que David no podía decir esto de sí mismo después de Bat Sheva, de sus muchas mujeres y del desorden de su casa, y que aquí el relato «se desdobla»: el que habla es el único que pudo decir «¿quién me redarguye de pecado?». Además lee **תמכת בי** como «tú te apoyaste en mí», no «me sostuviste»: la justicia divina se apoya en el Mesías. TTH traduce «me has sostenido», y la construcción con **ב** de la persona normalmente significa sostener o asir a alguien. La inversión de Eric es **lectura pedagógica** que el texto no exige; la aplicación mesiánica del v. 13 es **propuesta de la clase**. El propio salmo, que en el v. 5 confiesa **חטאתי לך**, muestra que en boca de David la integridad es sostenida por יהוה, no impecabilidad.
+
+El v. 14 (TTH 41:13) cierra: **ברוך יהוה אלהי ישראל מהעולם ועד העולם אמן ואמן**. Eric relaciona la bendición con los que han sido adoptados e injertados en Israel, y lee **מהעולם ועד העולם** como «desde este olam hasta el olam», desde este mundo hasta la eternidad, porque la eternidad es una sola. El doble amén lo explica como sello de que es palabra de Elohim. Para Eric el corolario del himno es que un hecho histórico habla en metáfora de los problemas del ser humano, y la respuesta de יהוה es uno en quien su justicia se puede apoyar, que levantado no devolvió el mal ni a los que lo negaron o lo dejaron solo.
+
+## Mapa de la enseñanza de Eric
+
+| Unidad textual    | Observación concreta de la clase                                                                                                                | Tratamiento en la nota                                                                                                   |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| #tehilim_41_2     | **משכיל אל דל** no es atender al pobre sino hacer conciencia de la propia debilidad; hay dicha cuando uno sabe que hizo mal.                    | Apoyo léxico para **דל** como flaqueza (Bereshit 41:19); la lectura reflexiva y la distinción vocal quedan cualificadas. |
+| #tehilim_41_3-4   | **בנפש** como cuello y dominio de los enemigos; la postración transformada en convalecencia.                                                    | Inferencia cualificada: TTH «a la voluntad» apoya el dominio; el puente con Mishlei queda pendiente.                     |
+| #tehilim_41_5     | **חנני** como espacio de gracia; el mundo no sabe que peca contra Elohim; **רפאה נפשי** sana todo el ser.                                       | Apoyo textual directo para la confesión; Qohelet 7:20 confirmado en el corpus.                                           |
+| #tehilim_41_6-9   | Los enemigos son los deseos de la carne; **דבר בליעל** lleva a creerse poseído y a culpar a otro.                                               | Aplicación pedagógica conservada; el sentido inmediato de adversarios humanos queda explícito.                           |
+| #tehilim_41_10    | El hombre de mi paz es el propio esfuerzo de David; Judas lo realiza literalmente y representa a la humanidad; no habrá otro Judas.             | Apoyo textual directo para la cita en Yojanán 13:18; la lectura de Judas como humanidad queda atribuida.                 |
+| #tehilim_41_11-12 | **והקימני** es resurrección; **ואשלמה** es pagar la deuda, no venganza; **חפצת** se une a Yeshayahu 42:21.                                      | Apoyo de raíz en שלם y חפץ; la lectura de resurrección es canónica.                                                      |
+| #tehilim_41_13-14 | **בתמי** solo lo puede decir el Mesías; **תמכת בי** significa «te apoyaste en mí»; **מהעולם ועד העולם** es desde este mundo hasta la eternidad. | La inversión de **תמכת בי** se marca como pedagógica frente a TTH; la lectura mesiánica queda atribuida.                 |
 
 ## Pendiente de verificar
 
-- [ ] Cotejar con el texto griego del evangelio la forma exacta en que se aplica Tehilim 41:10 a Judas.
-- [ ] Verificar en léxicos hebreos el alcance de la distinción vocal propuesta por Eric para **דל** y su relación con “débil” frente a “pobre”.
-- [ ] Comparar la lectura de “enemigos interiores” con Romanos 7 sin hacer que la aplicación sustituya a los adversarios explícitos del salmo.
+- [ ] Verificar la distinción vocal que la clase propone para **דל** y su relación con «débil» frente a «pobre».
+- [ ] Cotejar en léxicos el uso de **נפש** como cuello o garganta y su relación con la idea de dominio.
+- [ ] Verificar la afirmación de que el hebreo bíblico no tiene una palabra para «fracaso».
+- [ ] Localizar el dicho atribuido a Shimón ben Gamliel sobre el hecho y la palabra; cotejar si corresponde a m. Avot 1:17.
+- [ ] Confirmar si **יאשר ואשר** en OE 41:3 es un par ketiv/qere y cuál de las dos formas se lee.
+- [ ] Cotejar la lectura de **תמכת בי** como «te apoyaste en mí» en gramáticas y comentarios.
+- [ ] Comparar la lectura de los enemigos como la carne con Romanos 7 sin que sustituya a los adversarios explícitos del salmo.
 
 ## Conclusión
 
-Tehilim 41 no presenta la conciencia de debilidad como condena final. El orante reconoce su fragilidad, pide sanidad por haber pecado contra יהוה, discierne la violencia de los enemigos y clama cuando el cercano traiciona. Eric aporta una lectura concreta: el verdadero discernimiento no consiste en medir la pobreza ajena desde fuera, sino en reconocer la propia limitación y recibir la salida de יהוה. La prueba del salmo conserva esa observación en su lugar: la restauración viene de יהוה, la integridad es sostenida por él y la oración termina en bendición.
+Tehilim 41 no presenta la conciencia de debilidad como condena final. El orante reconoce su flaqueza, pide favor y sanidad porque pecó contra יהוה, oye a sus enemigos desear su muerte y clama cuando el que comía su pan levanta el talón. Eric aporta dos lecturas concretas: la dicha empieza cuando uno acepta su propia limitación, y el salmo se realiza en el Mesías que, levantado, paga en vez de vengarse. El texto local mantiene a David como orante y a יהוה como el que guarda, sana, levanta y sostiene, y termina en bendición.
+
+## Conexiones principales
+
+- [[tehilim_35_lectura_oracion_y_alabanza|Tehilim 35: pleito, liberación y lengua agradecida]] desarrolla la súplica ante acusadores.
+- [[tehilim_103_lectura_oracion_y_alabanza|Tehilim 103: memoria, misericordia y gobierno de יהוה]] amplía el vínculo entre perdón, fragilidad y vida.
+- [[juan_13_traicion_pan_y_testimonio|Yojanán 13: traición, pan y testimonio]] estudia la cita de Tehilim 41:10 aplicada a Judas.
 
 ## Créditos
 
