@@ -1,6 +1,6 @@
 ---
 title: "Tehilim 24: tierra de יהוה, manos limpias y Rey de gloria"
-description: "Estudio desarrollado de Tehilim 24 sobre la pertenencia de la tierra, el acceso al monte santo y la entrada del Rey de gloria."
+description: "Estudio de Tehilim 24: la tierra y su plenitud, la pregunta por quién sube al monte de יהוה, el que carga la bendición y la doble entrada del Rey de gloria."
 date: 2026-07-28
 tags:
   - tehilim
@@ -10,89 +10,126 @@ tags:
   - rey_de_gloria
 references:
   - "#tehilim_24_1"
+  - "#tehilim_24_2"
   - "#tehilim_24_3"
+  - "#tehilim_24_4"
+  - "#tehilim_24_5"
+  - "#tehilim_24_6"
   - "#tehilim_24_7"
+  - "#tehilim_24_8"
+  - "#tehilim_24_9"
   - "#tehilim_24_10"
+  - "#1_corintios_10_26"
+  - "#romanos_8_20"
+  - "#shemot_25_11"
+  - "#juan_2_17"
+  - "#qohelet_7_20"
+  - "#juan_1_29"
+  - "#juan_10_9"
+  - "#hebreos_9_12"
+  - "#yeshayahu_26_2"
+  - "#colosenses_2_15"
+  - "#hebreos_2_14"
 sources:
   - "https://www.youtube.com/watch?v=gyQXqmP1V1w"
   - "docs/scriptures/oe/json/psalms/24.json"
+  - "docs/scriptures/tth/json/tehilim.json"
 source_ids:
   - "youtube:gyQXqmP1V1w"
-translation: "[OE]"
+translation: "[OE, TTH, Delitzsch]"
 ---
 
 # Tesis
 
-Tehilim 24 une tres afirmaciones que no deben separarse: la tierra pertenece a יהוה, el que se acerca a su monte debe presentarse con integridad, y la gloria entra como la presencia victoriosa del Rey. La clase del hermano Eric de Jesús Rodríguez Mendoza ofrece una lectura de oración y alabanza que recorre ese movimiento; esta nota la contrasta con el texto hebreo local y conserva como inferencia mesiánica la identificación del Rey de gloria con Yehoshua, sin borrar la afirmación explícita del salmo sobre יהוה.
+Tehilim 24 va de lo general a lo particular y vuelve a lo general: la tierra entera es de יהוה, dentro de ella hay un monte y un lugar santo, y la pregunta es quién puede subir y permanecer allí. La clase del hermano Eric de Jesús Rodríguez Mendoza responde que, con la exigencia de manos limpias y corazón puro, ningún ser humano podría hacerlo, y que el v. 5 apunta a quien sí lo hace: el que «llevará» la bendición de יהוה. Las puertas que se levantan dos veces serían, para la clase, la entrada del Mesías en el santuario celestial y su regreso con mayor gloria. Esta nota sigue el orden del salmo y separa lo que el texto afirma de esa lectura mesiánica.
 
 ## Alcance de la nota
 
-La nota sigue los diez versículos en orden. La transcripción automática de la clase sirve como apoyo de atribución y localización, no como cita literal; por ello se preservan aquí las observaciones que pueden expresarse de forma trazable —propiedad de la tierra, carácter del adorador y proclamación del Rey— y se dejan como pendientes las referencias históricas o litúrgicas que no pueden cotejarse desde el texto local.
+La fuente es una sola clase sobre el capítulo completo. La transcripción automática no se cita como texto literal. En Tehilim 24 el OE y la TTH comparten numeración, porque el encabezado **לדוד מזמור** forma parte del v. 1; la TTH no traduce ese encabezado. Las referencias a comentaristas, al arameo y a la geografía de mares y ríos quedan en `## Pendiente de verificar`.
 
 ## Hoja de comparación
 
-| Referencia       | Texto hebreo local (OE, sin nikud)                                                                                                                                                                   | Función en la enseñanza                                                                                             |
-| ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
-| #tehilim_24_1-2  | לדוד מזמור ליהוה הארץ ומלואה תבל וישבי בה; כי הוא על ימים יסדה ועל נהרות יכוננה                                                                                                                      | El mundo y sus habitantes pertenecen a יהוה porque él lo fundó sobre las aguas.                                     |
-| #tehilim_24_3-6  | מי יעלה בהר יהוה ומי יקום במקום קדשו; נקי כפים ובר לבב אשר לא נשא לשוא נפשי ולא נשבע למרמה; ישא ברכה מאת יהוה וצדקה מאלהי ישעו; זה דור דרשו דרשיו מבקשי פניך יעקב סלה                                | La pregunta por el acceso responde con manos limpias, corazón recto, verdad y búsqueda del rostro de יהוה.          |
-| #tehilim_24_7-10 | שאו שערים ראשיכם והנשאו פתחי עולם ויבוא מלך הכבוד; מי זה מלך הכבוד יהוה עזוז וגבור יהוה גבור מלחמה; שאו שערים ראשיכם ושאו פתחי עולם ויבא מלך הכבוד; מי הוא זה מלך הכבוד יהוה צבאות הוא מלך הכבוד סלה | La repetición convierte la entrada del Rey de gloria en una proclamación pública: יהוה es fuerte, guerrero y צבאות. |
+| Referencia        | Texto local                                                                                                                                        | Función en la clase                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
+| #tehilim_24_1     | OE: **לדוד מזמור ליהוה הארץ ומלואה תבל וישבי בה**; TTH: «De יהוה es la tierra y su llenura, el mundo y los que habitan en él.»                      | Regla general que la clase ve citada por Shaul.                                      |
+| #tehilim_24_2     | OE: **כי הוא על ימים יסדה ועל נהרות יכוננה**; TTH: «Porque Él sobre los mares la fundó, y sobre los ríos la afirmó.»                               | **יסדה** como nueva fundación tras el deterioro de la creación.                      |
+| #tehilim_24_3     | OE: **מי יעלה בהר יהוה ומי יקום במקום קדשו**; TTH: «¿Quién subirá al monte de יהוה? ¿Y quién se levantará en el lugar de su santidad?»              | La pregunta «¿quién?» equivale a «nadie».                                            |
+| #tehilim_24_4     | OE: **נקי כפים ובר לבב אשר לא נשא לשוא נפשי ולא נשבע למרמה**; TTH: «El limpio de palmas y puro de corazón»                                       | Manos nunca manchadas y corazón transparente.                                        |
+| #tehilim_24_5     | OE: **ישא ברכה מאת יהוה וצדקה מאלהי ישעו**; TTH: «Él llevará bendición de יהוה, y justicia del Elohim de su salvación.»                            | El sujeto singular que «llevará» la bendición.                                       |
+| #tehilim_24_6     | OE: **זה דור דרשו דרשיו מבקשי פניך יעקב סלה**; TTH: «Esta es la generación de los que lo requieren, de los que buscan tu rostro»                  | La generación de los que buscan de continuo.                                         |
+| #tehilim_24_7     | OE: **שאו שערים ראשיכם והנשאו פתחי עולם ויבוא מלך הכבוד**; TTH: «¡Levanten, puertas, sus cabezas!»                                                | Primera entrada del Rey de la gloria.                                                |
+| #tehilim_24_8     | OE: **מי זה מלך הכבוד יהוה עזוז וגבור יהוה גבור מלחמה**; TTH: «¿Quién es este Rey de la gloria? יהוה fuerte y poderoso; יהוה poderoso de guerra.» | Poder demostrado en la batalla.                                                      |
+| #tehilim_24_10    | OE: **מי הוא זה מלך הכבוד יהוה צבאות הוא מלך הכבוד סלה**; TTH: «¿Quién es este Rey de la gloria? יהוה Tzebaot, Él es el Rey de la gloria.»        | Segunda entrada: יהוה צבאות.                                                         |
+| #1_corintios_10_26 | Delitzsch: **כי ליהוה הארץ ומלואה**                                                                                                              | La Besorah cita #tehilim_24_1 al tratar lo sacrificado a los ídolos.                 |
+| #juan_1_29        | Delitzsch: **הנשא**; TTH: «He aquí, el Cordero de Elohim»                                                                           | El mismo verbo **נשא** para el que carga el pecado.                                  |
 
-## La creación no es propiedad autónoma, 24:1-2 #tehilim_24_1-2
+## Léxico clave
 
-Eric comienza la lectura afirmando que “la tierra y su plenitud” no son del ser humano. El salmo coloca primero a יהוה y después a la tierra, sus habitantes y el fundamento de los mares y ríos. La observación de la clase resiste una espiritualización que abandone la creación: la oración nace de una confesión concreta sobre quién posee el mundo. El verso 2 no ofrece una explicación científica moderna; presenta poéticamente a יהוה como fundador y estabilizador de lo que parece indomable.
+| Forma            | Transliteración | Sentido normal                    | Fuerza en la clase                                                                                                             | Equivalencia                                                                                   |
+| ---------------- | --------------- | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------- |
+| **(הארץ)**       | haarets         | la tierra                         | Ámbito general; la clase lo distingue de **אדמה**, el ámbito particular desde el que Elohim quería llenar la tierra.            | Exacta para «tierra»; la gradación con **אדמה** es esquema pedagógico.                         |
+| **(תבל)**        | tevel           | mundo habitado                    | Eric lo lee como tierra habitada y, en concreto, como la tierra de Israel.                                                     | Aproximada: «mundo habitado» es el sentido usual; la restricción a Israel es de la clase.      |
+| **(יסדה)**       | yesadah         | la fundó                          | Para la clase, fundar de nuevo tras la caída; **יסד** no aparece en el relato de la creación.                                  | Exacta para «fundar»; la lectura de refundación es inferencia de la clase.                     |
+| **(נקי)**        | naki            | limpio, inocente                  | Lo que nunca ha tocado lo sucio.                                                                                               | Aproximada: «nunca» intensifica el sentido usual.                                              |
+| **(ובר לבב)** | uvar levav | y puro de corazón | Transparente, sin nada que obstaculice ver lo de dentro.                                                                        | Pedagógica: «transparente» es imagen de la clase.                                              |
+| **(ישא)**        | yisa            | llevará, cargará, recibirá        | Singular; la clase rechaza «recibirán» y lee «él cargará la bendición».                                                         | Exacta para el número y el sentido de «llevar»; la TTH dice «Él llevará».                      |
+| **(דרשו דרשיו)** | dorshó / dorshav | los que lo buscan                | La clase señala una corrección textual en el v. 6.                                                                              | Variante de escritura: el OE conserva las dos formas.                                          |
+| **(פתחי עולם)**  | pitjé olam      | entradas antiguas, eternas        | Eric no las identifica con puertas terrenales sino con las del Gan Edén y el santuario celestial.                              | Aproximada: «olam» admite «antiguo» y «perpetuo»; la nota de la TTH lo llama «tiempo oculto». |
+| **(צבאות)**      | tsevaot         | ejércitos, huestes                | La clase lee **יהוה צבאות** como יהוה con su cuerpo, su pueblo reunido.                                                         | Pedagógica: «huestes» es el sentido léxico; «su cuerpo» es aplicación de la clase.             |
 
-La consecuencia pastoral también queda delimitada. Si la tierra es de יהוה, el adorador no puede tratar su vida, sus recursos o su comunidad como posesiones sin rendición de cuentas. Esta aplicación es coherente con el orden del salmo, pero no debe convertirse en una doctrina económica detallada que el pasaje no desarrolla. La clase usa la pertenencia de la tierra como llamado a reconocer autoridad; el texto confirma esa dirección mediante la repetición de “él”.
+## La tierra y su plenitud: de lo general a lo particular (vv. 1-2)
 
-## El acceso al monte exige una vida íntegra, 24:3-6 #tehilim_24_3-6
+Eric abre con un dato de la Besorah: Shaul cita **ליהוה הארץ ומלואה** al tratar lo sacrificado a los ídolos (#1_corintios_10_26; la Delitzsch local conserva la cita en hebreo). La clase sitúa la discusión en el contexto que empieza en 1 Corintios 8. La lectura de Eric es práctica: hay dos extremos en Corinto, quienes no se cuidan de lo dedicado a los ídolos y quienes sospechan de todo. Shaul usa el salmo como regla general: si nadie ha especificado que algo fue dedicado a otro dios, se presume que es de יהוה.
 
-La pregunta “¿quién subirá?” y “¿quién permanecerá?” cambia el plano: no basta con que יהוה sea dueño del mundo; quienes buscan su rostro deben responder con manos limpias y corazón recto. Eric observa la unión entre lo que las manos hacen y lo que el corazón sostiene. El salmo añade dos negativas concretas: no levantar la propia vida a la falsedad y no jurar con engaño. La santidad no queda reducida a una apariencia ritual.
+Luego la clase distingue tres términos. **הארץ** es el ámbito general; **אדמה**, que no aparece en este salmo, sería el particular, y el propósito del Edén era que la tierra cultivada llenara toda la tierra. **תבל** sería la tierra habitada y, según Eric, en concreto la tierra de Israel. El salmo solo dice «el mundo y los que habitan en él»; la restricción a Israel es una propuesta que queda pendiente.
 
-“Levantar el alma” puede expresar orientar la vida hacia lo vano o falso. La imagen se relaciona pedagógicamente con una adoración dividida: boca, manos y corazón deben corresponder. No es una equivalencia exacta decir que el verso define toda la doctrina de conversión; sí es una lectura apoyada por el paralelismo. La bendición y la justicia del verso 5 proceden de יהוה, no son salario que el adorador compra. El verso 6 llama a este grupo “generación” de quienes buscan, y vincula la búsqueda con el rostro de Jacob/Israel; la identidad del pueblo se muestra en volver el rostro hacia יהוה.
+En el v. 2, **יסדה**, «la fundó», es para Eric un verbo de nueva fundación. Observa que no aparece en el relato de la creación y lo relaciona con la creación sometida a vanidad (#romanos_8_20): יהוה vuelve a echar cimientos sobre una creación deteriorada. Menciona además comentaristas que leen los mares y ríos como los que rodean la tierra de Israel. El verso afirma que יהוה fundó y afirmó la tierra sobre mares y ríos; la refundación y la geografía son lecturas de la clase.
 
-## Las puertas y el Rey de gloria, 24:7-10 #tehilim_24_7-10
+## ¿Quién subirá? Nadie con manos propias (vv. 3-4)
 
-La segunda mitad tiene forma de diálogo litúrgico. “Alcen sus cabezas” y “levántense” personifican las puertas; luego una voz pregunta dos veces quién es el Rey de gloria. Eric destaca que la respuesta no es una fuerza abstracta: es יהוה, fuerte y poderoso, poderoso en batalla, יהוה צבאות. La repetición de la pregunta y la respuesta hace que la alabanza sea confesión compartida, no una afirmación privada del lector.
+La clase identifica **בהר יהוה** con todo el recinto del templo y no solo con el edificio. Explica así por qué el Mesías expulsó a los cambistas de la explanada (#juan_2_17): toda la montaña era su casa. Relaciona **בית** con «lo de dentro», como en el arca cubierta **מבית ומחוץ** (#shemot_25_11). Dentro del monte está **במקום קדשו**, el lugar de su santidad. El verso distingue, en efecto, entre subir al monte y permanecer en el lugar santo.
 
-La clase conecta al Rey de gloria con la victoria y con la entrada del Mesías. Esa conexión puede ser mesiánica y pedagógicamente fecunda al leer la Besorah, pero el texto local nombra explícitamente a יהוה. Por eso Yehoshua puede presentarse como la manifestación mesiánica de esa autoridad solo como conexión intertextual, no como sustitución del nombre del salmo. El cierre “él es el Rey de gloria” vuelve a fijar la respuesta en la soberanía de יהוה.
+Para Eric, una pregunta con **מי** equivale a menudo a «nadie». El v. 4 lo muestra: **נקי** sería quien nunca tocó lo sucio y **בר** quien es transparente por dentro (**ובר לבב**). Ningún ser humano cumple eso, como dice #qohelet_7_20. La clase distingue el acceso físico, que sí existía, del acceso que Elohim reconoce, y menciona las placas que prohibían el paso a los gentiles: deberían haber dicho «si no eres limpio de manos y de corazón, no pases».
 
-## Hoja léxica
+El OE dice **נשא לשוא נפשי**, «mi ser», y la TTH lo traduce así («no llevó para lo falso mi ser») con una nota sobre la lectura griega «su ser». Eric lo explica como «su propio ser». La diferencia entre la primera y la tercera persona es real en el corpus y conviene no borrarla.
 
-| Forma           | Transliteración   | Sentido normal              | Fuerza contextual y relación                                                                                                 |
-| --------------- | ----------------- | --------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| **(מלואה)**     | _meloah_          | plenitud, todo lo que llena | En 24:1 incluye lo que habita la tierra; traducirlo como “riquezas” sería demasiado estrecho.                                |
-| **(יסדה)**      | _yesadah_         | fundó, estableció           | En 24:2 presenta a יהוה como fundamento; la relación con “ordenar” es aproximada, no una explicación cosmológica exhaustiva. |
-| **(נקי כפים)**  | _neqi kappayim_   | limpio de manos             | Describe conducta no contaminada; la relación con inocencia interior es complementaria, no idéntica.                         |
-| **(בר לבב)**    | _bar levav_       | puro, recto de corazón      | En 24:4 califica la orientación interior del adorador; “perfecto sin pecado” sería una sobrelectura.                         |
-| **(מלך הכבוד)** | _melekh hakkavod_ | Rey de la gloria            | Título poético de soberanía; su aplicación mesiánica es intertextual, mientras el salmo identifica al Rey con יהוה.          |
-| **(צבאות)**     | _Tzevaot_         | ejércitos, huestes          | En 24:10 intensifica la autoridad de יהוה; no debe reducirse a un nombre militar moderno.                                    |
+## El que carga la bendición (vv. 5-6)
+
+El centro de la clase está en **ישא ברכה מאת יהוה**. Eric pide a los asistentes sus traducciones y observa que casi todas dicen «recibirá» o «recibirán». Su objeción es doble: el verbo está en singular y significa llevar o cargar. El que entra al lugar santo «cargará la bendición», como quien lleva un saco para repartirla. La TTH local respalda esa lectura: «Él llevará bendición de יהוה». Eric lo enlaza con el mismo verbo en **הנשא**, «el que carga» el pecado del mundo (#juan_1_29, según la Delitzsch): el que cargó el pecado carga también la bendición. Lee **וצדקה** como la justificación por gracia que el Mesías reparte.
+
+La conexión de **ישא** con #juan_1_29 es léxica en la Delitzsch, que es una traducción hebrea moderna de la Besorah. Que el sujeto del v. 5 sea el Mesías es inferencia de la clase; el texto describe a quien cumple el v. 4. Eric lo une con #juan_10_9, «Yo soy la puerta», y con el acceso al lugar santísimo por el sacrificio del Mesías.
+
+En el v. 6 la clase nota una corrección textual (**דרשו** / **דרשיו**) y redefine **דור**: no un lapso de años sino el grupo de quienes tienen derecho a entrar, los que recibieron la bendición y la justicia. Por eso buscan su rostro de continuo; Eric lee **סלה** como «continuamente», que coincide con la nota de la TTH, «Eternamente. O, firme».
+
+## Las puertas del olam y la doble entrada del Rey (vv. 7-10)
+
+Eric lee los vv. 7-10 como un paréntesis que muestra lo que ocurrió cuando el Mesías entró al santuario celestial. Con apoyo en el arameo que cita, Eric sostiene que las puertas no serían las de Jerusalén ni las del templo, sino las del Gan Edén, cerradas por los querubines, cuyo reflejo era el velo del lugar santísimo. El Sumo Sacerdote entró con su propia sangre (#hebreos_9_12). Las «cabezas» de las puertas serían como capiteles que deben alzarse para que quepa un Rey tan grande. **פתחי עולם** y #yeshayahu_26_2, «Abran los portones, y entrará la nación justificada», completan la imagen.
+
+En el v. 8 el **הכבוד** del Rey se manifiesta en la batalla. Eric lo identifica con la victoria del madero: el triunfo sobre las potestades (#colosenses_2_15) y la derrota del que tenía el imperio de la muerte (#hebreos_2_14). El texto dice que יהוה es fuerte y poderoso en guerra; la batalla concreta es lectura de la clase.
+
+La repetición en los vv. 9-10 (#tehilim_24_9) sería la segunda venida, con una gloria mayor. Eric observa que ahora la respuesta es **יהוה צבאות** y lo lee como el Mesías con su cuerpo, su pueblo reunido. La clase relaciona la lectura con el inicio del mes octavo. El texto local confirma el cambio de respuesta entre el v. 8 y el v. 10; la identificación de las dos entradas con ascensión y retorno es una lectura mesiánica de la clase.
 
 ## Mapa de la enseñanza de Eric
 
-| Unidad textual | Observación concreta de la clase                                                                                              | Tratamiento en esta nota                                                                                                                          |
-| -------------- | ----------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 24:1-2         | La tierra y todo lo que la llena pertenecen a יהוה porque él la estableció; la creación llama a reconocer su autoridad.       | **Apoyo textual con aplicación calificada**: se conserva la pertenencia universal y no se inventa una cosmología científica.                      |
-| 24:3-6         | El que sube al monte debe unir manos limpias, corazón recto y búsqueda verdadera; la adoración no puede sostenerse en engaño. | **Apoyo textual y aclaración léxica**: se explican las dos dimensiones sin convertir “limpio” en impecabilidad abstracta.                         |
-| 24:7-10        | La repetición de las puertas y de la pregunta proclama la entrada del Rey de gloria, vencedor y soberano.                     | **Apoyo textual con conexión mesiánica cualificada**: el salmo identifica al Rey con יהוה; la lectura de Yehoshua queda como enlace intertextual. |
-
-## Control de la secuencia: posesión, acceso y proclamación
-
-La exposición de Eric no empieza con las puertas, sino con la afirmación que las hace inteligibles: «ליהוה הארץ ומלואה תבל וישבי בה», «de יהוה es la tierra y su plenitud, el mundo y los que habitan en él» (24:1). **(מלא)**, _male_, significa llenar o estar lleno; **(מלואה)**, _meloah_, nombra aquello que llena una cosa. Por eso «plenitud» es una traducción directa y «riquezas» sería demasiado estrecha. El v. 2 añade **כי הוא על ימים יסדה ועל נהרות יכוננה**, «porque él la fundó sobre los mares y sobre los ríos la estableció». **(יסד)**, _yasad_, significa fundar o poner cimiento, mientras **(כון)**, _kun_, significa establecer o afirmar. La lectura de Eric sobre autoridad y mayordomía recibe apoyo contextual; convertir estos versos en una explicación científica del origen del mundo excedería su fuerza poética.
-
-Después el salmo pregunta: «מי יעלה בהר יהוה ומי יקום במקום קדשו», «¿quién subirá al monte de יהוה y quién permanecerá en su lugar santo?» (24:3). **(עלה)**, _alah_, significa subir; aquí describe aproximación al monte, no ascenso espiritual desencarnado. **(קום)**, _qum_, significa levantarse o permanecer de pie; su fuerza contextual es estar admitido ante el lugar santo. La respuesta enumera **נקי כפים ובר לבב**, «limpio de manos y puro de corazón», y añade «אשר לא נשא לשוא נפשי ולא נשבע למרמה», «que no llevó su vida a la vanidad ni juró con engaño» (24:4). **(נקי)**, _naqi_, significa limpio o inocente; **(בר)**, _bar_, significa puro o claro; ninguno equivale por sí solo a «sin pecado en sentido absoluto». Eric acierta al unir conducta visible y orientación interior, porque el propio paralelismo junta manos, corazón, vida y palabra.
-
-El v. 5 dice «ישא ברכה מאת יהוה», «recibirá bendición de יהוה», y «וצדקה מאלהי ישעו», «justicia de Elohim de su salvación». **(נשא)**, _nasa_, significa llevar, levantar o recibir según la construcción; aquí su fuerza es recibir la bendición, no comprarla. El v. 6 llama a esta persona **זה דור דרשו**, «esta es la generación de quienes le buscan», y el cierre repite **מבקשי פניך יעקב**, «los que buscan tu rostro, Yaakov». La búsqueda no es una abstracción: es la marca comunitaria del que desea presentarse ante יהוה.
-
-Solo entonces llegan las puertas: «שאו שערים ראשיכם», «alcen, puertas, sus cabezas» (24:7). **(נשא)** vuelve a aparecer, ahora como imperativo plural; la misma raíz que en 24:5 expresaba recibir bendición se usa aquí para levantar. **(מלך הכבוד)**, _melekh hakkavod_, es «Rey de la gloria», y la respuesta localiza la gloria: **יהוה עזוז וגבור יהוה גבור מלחמה** (24:8), «יהוה, fuerte y poderoso; יהוה, poderoso en batalla». La clase enlaza esta entrada con la victoria del Mesías. Esa relación es **canónica y aproximada**, no una sustitución textual: el salmo responde dos veces **יהוה צבאות הוא מלך הכבוד**, «יהוה de los ejércitos es el Rey de la gloria» (24:10). La secuencia limita y fortalece la exposición: el Rey entra porque es el dueño y vencedor, pero quienes buscan su rostro son descritos antes por una vida íntegra.
+| Unidad textual    | Observación concreta de la clase                                                                                                                               | Tratamiento en esta nota                                                                                                                         |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| #tehilim_24_1-2   | Shaul cita el v. 1 como regla general sobre lo dedicado a los ídolos; «tierra», «tierra cultivada» y «mundo habitado» van de lo general a lo particular; **יסדה** es refundación. | **Apoyo textual e inferencia cualificada**: la cita está en #1_corintios_10_26; la gradación de términos y la refundación son lectura de la clase. |
+| #tehilim_24_3-4   | El monte es todo el recinto del templo; «¿quién?» significa «nadie»; **נקי כפים ובר לבב** describe una pureza que ningún ser humano tiene.                       | **Clarificación léxica e inferencia cualificada**: la exigencia está en el texto; «nunca» y «transparente» son intensificaciones pedagógicas.    |
+| #tehilim_24_5-6   | **ישא** es singular y significa «cargará»: el Mesías lleva la bendición como lleva el pecado; **דור** son los que buscan de continuo.                          | **Apoyo textual y clarificación léxica**: la TTH dice «Él llevará»; el sujeto mesiánico y el enlace con #juan_1_29 son inferencia de la clase.  |
+| #tehilim_24_7-10  | Las puertas del olam son las del Gan Edén y del santuario celestial; la segunda entrada es el retorno con **יהוה צבאות**, el Mesías con su pueblo.          | **Inferencia cualificada**: el cambio de respuesta entre los vv. 8 y 10 está en el texto; ascensión, retorno y «su cuerpo» son de la clase.      |
 
 ## Pendiente de verificar
 
-- [ ] Recuperar y cotejar la exposición completa de la clase para precisar cualquier referencia litúrgica, histórica o rabínica adicional sobre las puertas.
-- [ ] Revisar en comentarios y gramáticas hebreas el alcance de _meloah_, _bar levav_ y la construcción de _melekh hakkavod_.
-- [ ] Documentar con pasajes concretos la conexión mesiánica que la clase establece entre el Rey de gloria y Yehoshua.
+- [ ] Verificar el uso de **תבל** que la clase restringe a la tierra de Israel.
+- [ ] Localizar a los comentaristas que leen los mares y ríos del v. 2 como los que rodean la tierra de Israel.
+- [ ] Comprobar la afirmación de que **יסד** no aparece en el relato de la creación y su relación con la caída.
+- [ ] Cotejar el Targum de Tehilim 24:7 que la clase cita para las puertas y el Rey de gloria.
+- [ ] Revisar la corrección textual **דרשו** / **דרשיו** del v. 6 y la variante **נפשי** / **נפשו** del v. 4 en una edición crítica.
+- [ ] Documentar las inscripciones del templo que prohibían la entrada a los gentiles.
 
 ## Conclusión
 
-Tehilim 24 comienza con la tierra entera y termina con el Rey de gloria. Entre ambos extremos coloca una pregunta incómoda: quién puede permanecer ante יהוה. La respuesta no exalta una técnica ritual, sino una vida cuyas manos, corazón, palabras y búsqueda no se contradicen. Eric acierta al leer la alabanza como reconocimiento de autoridad y victoria; el salmo añade que esa alabanza exige integridad. La entrada del Rey no desplaza al Creador: proclama que יהוה es el Rey de gloria, y toda lectura mesiánica debe conservar esa base.
+Tehilim 24 sostiene a la vez la soberanía universal de יהוה y la exigencia de quien se acerca a su lugar santo. Eric convierte la pregunta del v. 3 en una negación: nadie tiene manos y corazón así. El v. 5, con su sujeto singular que «llevará» la bendición, le permite presentar al Mesías como el que entra y reparte la justicia. El texto local respalda el singular, el verbo de llevar y la doble entrada del Rey de la gloria; la identificación de cada entrada con un momento de la obra del Mesías queda como lectura de la clase.
 
 ## Ver también
 

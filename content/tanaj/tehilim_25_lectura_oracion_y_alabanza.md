@@ -1,6 +1,6 @@
 ---
 title: "Tehilim 25: aprender los caminos de יהוה en medio de la aflicción"
-description: "Estudio desarrollado de Tehilim 25 sobre confianza, enseñanza, perdón y rescate, siguiendo la secuencia poética de la clase de Eric y el texto hebreo local."
+description: "Estudio de Tehilim 25, salmo acróstico: una existencia que depende de יהוה, la petición de aprender sus sendas, su compasión y su bondad, el secreto para los que le temen y la redención de Israel."
 date: 2026-07-28
 tags:
   - tehilim
@@ -8,97 +8,157 @@ tags:
   - oracion
   - confianza
   - torah
+  - acrostico
 references:
   - "#tehilim_25_1"
+  - "#tehilim_25_2"
+  - "#tehilim_25_3"
   - "#tehilim_25_4"
+  - "#tehilim_25_5"
+  - "#tehilim_25_6"
+  - "#tehilim_25_7"
   - "#tehilim_25_8"
+  - "#tehilim_25_9"
+  - "#tehilim_25_10"
+  - "#tehilim_25_11"
+  - "#tehilim_25_12"
+  - "#tehilim_25_13"
   - "#tehilim_25_14"
+  - "#tehilim_25_15"
+  - "#tehilim_25_16"
+  - "#tehilim_25_17"
+  - "#tehilim_25_18"
+  - "#tehilim_25_21"
   - "#tehilim_25_22"
+  - "#devarim_24_15"
+  - "#devarim_6_24"
+  - "#devarim_10_13"
+  - "#devarim_4_2"
+  - "#shemot_20_8"
+  - "#eijah_1_2"
+  - "#eijah_3_22"
+  - "#tehilim_37_5"
+  - "#hechos_17_28"
+  - "#colosenses_3_3"
+  - "#romanos_2_12"
+  - "#romanos_2_20"
+  - "#1_corintios_2_16"
+  - "#1_corintios_15_51"
+  - "#galatas_3_15"
+  - "#romanos_5_20"
 sources:
   - "https://www.youtube.com/watch?v=0ivlkvnd-C0"
   - "docs/scriptures/oe/json/psalms/25.json"
+  - "docs/scriptures/tth/json/tehilim.json"
 source_ids:
   - "youtube:0ivlkvnd-C0"
-translation: "[OE]"
+translation: "[OE, TTH, Delitzsch]"
 ---
 
 # Tesis
 
-Tehilim 25 presenta la confianza como una postura que aprende: el orante levanta su vida hacia יהוה, pide conocer sus caminos, confiesa su pecado y espera que el mismo יהוה lo saque de la red, de la vergüenza y de las muchas angustias. La clase de Eric orienta la lectura hacia esa relación entre oración, enseñanza y rescate; el salmo permite sostenerla sin convertir cada aplicación en una afirmación histórica o doctrinal ajena al poema.
+Tehilim 25 es un acróstico que avanza letra por letra desde una existencia que depende de יהוה hasta la redención de Israel. La clase del hermano Eric de Jesús Rodríguez Mendoza lo lee como una oración de quien quiere aprender: el orante no pide solo salir de la angustia, sino que יהוה le transmita sus caminos de tal modo que pueda reproducirlos. La confianza, la Torah, la compasión de יהוה y el perdón forman en la clase un mismo movimiento, y el texto local lo sostiene en sus verbos de enseñar, guiar, recordar y cargar.
 
 ## Alcance de la nota
 
-Esta nota desarrolla la fuente pública de la clase «Tehilim/Himnos/Salmo Cap 25». La exposición oral se registra de forma atribuible y no como cita literal; el transcript automático no está disponible en este entorno. Por eso se preservan las observaciones que pueden identificarse por el marco de la clase y se distingue cuidadosamente el apoyo del texto, la aclaración léxica y la inferencia pastoral. El hebreo procede del corpus OE local y se normalizó uniendo las segmentaciones morfológicas.
-
-## Mapa de la enseñanza de Eric
-
-| Unidad textual    | Observación concreta de la clase                                                                                                                  | Tratamiento en esta nota                                                                                                                                                                                       |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| #tehilim_25_1-7   | La clase presenta el capítulo como una oración de confianza que une el acto de elevar el alma, la espera y la petición de memoria misericordiosa. | **Apoyo textual**: el orante confía, espera todo el día y pide que יהוה recuerde sus רחמים y חסדים; la exposición completa queda pendiente de cotejo.                                                          |
-| #tehilim_25_4-14  | Eric orienta la atención a los caminos que יהוה enseña a los humildes y a la relación entre temor de יהוה, pacto y conocimiento.                  | **Apoyo textual y clarificación léxica**: דרכים, ענוים, יראה, סוד y ברית aparecen en una secuencia de aprendizaje; no se afirma una equivalencia automática entre “temor” y una sola emoción moderna.          |
-| #tehilim_25_15-22 | La enseñanza conduce desde la red y la soledad del afligido hasta la petición final por Israel; la oración personal se abre hacia el pueblo.      | **Apoyo textual e inferencia cualificada**: el texto pasa de “mis ojos” y “mi aflicción” a la redención de Israel; la aplicación comunitaria es coherente con el cierre, pero no reemplaza su sentido poético. |
-
-## Control de la secuencia: confianza que aprende y termina intercediendo
-
-La clase de Eric presenta Tehilim 25 como una oración que no separa confianza de instrucción. El comienzo lo muestra literalmente: «אליך יהוה נפשי אשא», «hacia ti, יהוה, levanto mi vida» (25:1), seguido de «אלהי בך בטחתי», «Elohim mío, en ti confié» (25:2). **(נשא)**, _nasa_, significa llevar, levantar o cargar; aquí la forma expresa orientar la propia vida hacia יהוה. **(נפש)**, _nefesh_, significa ser viviente, vida, persona o garganta según el contexto; «alma» es una traducción tradicional **aproximada**, no una prueba de una entidad separable del cuerpo. La confianza, además, tiene un adversario concreto: «אל אבושה», «no seré avergonzado», y «אל יעלצו אויבי לי», «no se alegren mis enemigos sobre mí».
-
-En los vv. 4-5 la petición cambia de rescate a formación: «דרכיך יהוה הודיעני», «hazme conocer tus caminos», «ארחותיך למדני», «enséñame tus sendas», y «הדריכני באמתך», «guíame en tu verdad». **(דרך)**, _derekh_, significa camino o manera de proceder; **(ארח)**, _oraj_, significa senda o trayecto. «Camino espiritual» puede ser una paráfrasis pastoral, pero el sentido inmediato es que יהוה debe enseñar una manera de vivir. **(למד)**, _lamad_, significa aprender o enseñar; en el imperativo dirigido a יהוה, su fuerza es pedir instrucción, no simplemente pedir información. Eric acierta al leer la espera como discipulado: «אותך קויתי כל היום», «a ti esperé todo el día» (25:5), une dirección y perseverancia.
-
-Los vv. 6-11 fundamentan esa petición en la memoria de יהוה: «זכר רחמיך יהוה וחסדיך», «recuerda tus compasiones y tus bondades», pero también confiesan «חטאות נעורי ופשעי», «los pecados de mi juventud y mis rebeliones» (25:7). **(רחם)**, _rajam_, se relaciona con compasión o misericordia; **(חסד)**, _jesed_, es bondad leal o misericordia relacional. «Amor» puede transmitir parte del campo, pero es **aproximado**. **(סלח)**, _salaj_, significa perdonar; en «וסלחת לעוני כי רב הוא», «perdona mi iniquidad, porque es grande» (25:11), el salmista no minimiza su culpa para reclamar enseñanza. La clase vincula confesión y gracia; el texto lo hace mediante la súplica explícita, aunque no convierte el poema en una fórmula automática de absolución.
-
-En 25:8-14 el que enseña es «טוב וישר יהוה», «bueno y recto es יהוה», quien «ידרך ענוים במשפט», «guía a los humildes en juicio». **(ענו)**, _anav_, significa humilde, afligido o manso; aquí designa al que recibe dirección, no una personalidad pasiva idealizada. El «temor de יהוה» **ירא יהוה** recibe enseñanza y habita en un pacto: «סוד יהוה ליראיו ובריתו להודיעם», «el consejo de יהוה es para quienes le temen, y su pacto para darlo a conocer» (25:14). **(סוד)**, _sod_, significa consejo, confidencia o intimidad; «secreto» es posible, pero la fuerza contextual es consejo compartido, no esoterismo.
-
-Finalmente, los ojos del orante permanecen hacia יהוה porque él saca sus pies de la red (25:15). La persona dice «יחיד ועני אני», «estoy solo y afligido» (25:16), pide que sean perdonados «כל חטאותי» (25:18) y concluye: «פדה אלהים את ישראל מכל צרותיו», «redime, Elohim, a Israel de todas sus angustias» (25:22). **(פדה)**, _padah_, significa rescatar o redimir; aquí su sujeto es Elohim y su objeto final es Israel. La observación de Eric sobre pasar de la oración personal a la esperanza del pueblo está, por tanto, en el último verso. La aplicación comunitaria es **textual y directa** en el cierre; la conexión mesiánica posterior queda **canónica y aproximada** y no reemplaza la voz del salmo.
-
-## De levantar el alma a pedir dirección: vv. 1-7
-
-El salmo comienza: «אליך יהוה נפשי אשא», «hacia ti, יהוה, levanto mi alma» (#tehilim_25_1). No es una confianza abstracta: el orante dirige su vida a una Persona y, en el verso siguiente, confiesa «בך בטחתי», «en ti confié». Esa confianza convive con una preocupación concreta: no quedar avergonzado ni entregar a los enemigos motivo de triunfo. La clase observa esta tensión entre espera y oposición; el texto confirma que la espera no niega la vulnerabilidad.
-
-La petición cambia pronto de protección a formación: «דרכיך יהוה הודיעני», «hazme conocer tus caminos», y «ארחותיך למדני», «enséñame tus sendas» (#tehilim_25_4). El orante no pide solamente salir del problema, sino ser guiado en verdad. En vv. 5-7 la espera se apoya en la misericordia antigua de יהוה y en la súplica de no recordar las transgresiones de la juventud. La memoria divina se invoca «por tu bondad», no como derecho del hablante.
-
-## El bien de יהוה y el camino de los humildes: vv. 8-14
-
-«טוב וישר יהוה», «bueno y recto es יהוה»: desde esa confesión, el salmo afirma que él enseña el camino a los pecadores y guía a los humildes en juicio (#tehilim_25_8-9). La humildad aquí no es una etiqueta sentimental; es la disposición del que necesita ser enseñado. La clase vincula aprendizaje y obediencia, y el texto sí sostiene que los caminos de יהוה son «חסד ואמת», misericordia y verdad, para quienes guardan su pacto y sus testimonios (#tehilim_25_10).
-
-El centro de esta sección no elimina el pecado: «למען שמך יהוה וסלחת לעוני כי רב הוא», «por causa de tu nombre, יהוה, perdona mi iniquidad, porque es grande» (#tehilim_25_11). Luego el salmo pregunta quién teme a יהוה y responde que a esa persona se le enseñará el camino que debe escoger. El temor, el pacto y el “secreto” de יהוה forman una relación de reverencia y revelación para quienes le temen (#tehilim_25_12-14), no una promesa de información ilimitada.
-
-## Ojos hacia יהוה, pies fuera de la red: vv. 15-21
-
-En la tercera unidad el orante vuelve al peligro: «עיני תמיד אל יהוה», «mis ojos están siempre hacia יהוה», porque él saca sus pies de la red (#tehilim_25_15). La imagen une atención y rescate. No afirma que el creyente nunca será atrapado; afirma a quién mira cuando está en peligro. La soledad, la pobreza y las angustias del corazón aparecen sin ser maquilladas (#tehilim_25_16-19). La petición «ראה עניי ועמלי», «mira mi aflicción y mi trabajo», enlaza el sufrimiento con el perdón.
-
-El cierre personal pide guardar el alma, librar de la vergüenza y conservar al orante en integridad y rectitud mientras espera (#tehilim_25_20-21). La clase presenta esta integridad como fruto de una espera orientada a יהוה; conviene mantenerla como exhortación pastoral, porque el verso no describe una perfección autónoma.
-
-## De la oración individual a Israel: v. 22
-
-La última línea ensancha el horizonte: «פדה אלהים את ישראל מכל צרותיו», «redime, Elohim, a Israel de todas sus angustias» (#tehilim_25_22). El salmo no termina encerrado en el caso de David. La aflicción personal se convierte en intercesión por Israel, mientras la redención sigue siendo acción de Elohim. La conexión entre confianza individual y esperanza comunitaria está explícita en el orden final del poema.
+La fuente es una sola clase sobre el capítulo completo. La transcripción automática no se cita como texto literal. En Tehilim 25 el OE y la TTH comparten numeración. La TTH no traduce el **לדוד** con que empieza el OE; el «De David» que cierra TTH 25:22 corresponde al encabezado de Tehilim 26, que la TTH traslada al final del salmo anterior. La clase incluye digresiones extensas sobre la cristiandad, la economía y la solidaridad; esta nota conserva su argumento central y deja en `## Pendiente de verificar` las fuentes rabínicas y la crítica del acróstico.
 
 ## Hoja de comparación
 
-| Referencia        | Texto hebreo local (OE, sin segmentación)                                                        | Función en la lectura                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------ | --------------------------------------------------------- |
-| #tehilim_25_1-5   | לדוד אליך יהוה נפשי אשא; אלהי בך בטחתי... דרכיך יהוה הודיעני ארחותיך למדני; הדריכני באמתך ולמדני | Confianza que pide dirección y enseñanza.                 |
-| #tehilim_25_6-11  | זכר רחמיך יהוה וחסדיך... חטאות נעורי ופשעי אל תזכר... וסלחת לעוני כי רב הוא                      | Memoria de misericordia, confesión y perdón.              |
-| #tehilim_25_12-15 | מי זה האיש ירא יהוה יורנו בדרך יבחר... סוד יהוה ליראיו ובריתו להודיעם; עיני תמיד אל יהוה         | Temor reverente, pacto y mirada perseverante.             |
-| #tehilim_25_16-22 | פנה אלי וחנני כי יחיד ועני אני... תם וישר יצרוני כי קויתיך; פדה אלהים את ישראל מכל צרותיו        | Aflicción personal que termina en intercesión por Israel. |
+| Referencia     | Texto local                                                                                                                                         | Función en la clase                                                   |
+| -------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
+| #tehilim_25_1  | OE: **לדוד אליך יהוה נפשי אשא**; TTH: «Hacia ti, יהוה, elevaré mi ser.»                                                                             | Modismo de dependencia, comparado con #devarim_24_15.                 |
+| #devarim_24_15 | OE: **כי עני הוא ואליו הוא נשא את נפשו**; TTH: «En su día darás su salario y no se ponga sobre él el sol, porque afligido es él»                    | El jornalero cuya vida depende de su salario.                         |
+| #tehilim_25_2  | OE: **אלהי בך בטחתי אל אבושה אל יעלצו איבי לי**; TTH: «Mi Elohim, en ti he confiado; no seré avergonzado»                                           | La confianza como seguridad sin temor.                                |
+| #tehilim_25_3  | OE: **גם כל קויך לא יבשו יבשו הבוגדים ריקם**; TTH: «serán avergonzados los que en vano son traicioneros.»                                           | Esperar de vuelta frente a la infidelidad.                            |
+| #tehilim_25_4  | OE: **דרכיך יהוה הודיעני ארחותיך למדני**; TTH: «Tus caminos, יהוה, hazme conocer, y tus sendas enséñame.»                                           | Conocer y aprender para reproducir.                                   |
+| #tehilim_25_6  | OE: **זכר רחמיך יהוה וחסדיך כי מעולם המה**; TTH: «Recuerda tus compasiones, יהוה, y tus bondades, que desde el olam son.»                           | Dar prioridad a la compasión y la bondad.                             |
+| #tehilim_25_8  | OE: **טוב וישר יהוה על כן יורה חטאים בדרך**; TTH: «Bueno y recto es יהוה; por eso, instruirá … los pecadores en el camino.»                                                       | **יורה** y la Torah como instrucción de un Elohim bueno.              |
+| #tehilim_25_10 | OE: **כל ארחות יהוה חסד ואמת לנצרי בריתו ועדתיו**; TTH: «Todas las sendas de יהוה son bondad⁸⁴ … los que vigilan su pacto y sus testimonios.»                                          | **ברית** como paquete de beneficios.                                  |
+| #tehilim_25_12 | OE: **מי זה האיש ירא יהוה יורנו בדרך יבחר**; TTH: «¿Quién es este hombre temeroso de יהוה? Él le instruirá en el camino que debe escoger.»          | El que teme recibe instrucción para escoger.                          |
+| #tehilim_25_14 | OE: **סוד יהוה ליראיו ובריתו להודיעם**; TTH: «El secreto⁸⁷ de יהוה es para sus temerosos, y su pacto…»                                              | **סוד** como revelación.                                              |
+| #tehilim_25_16 | OE: **פנה אלי וחנני כי יחיד ועני אני**; TTH: «Gírate hacia mí y tenme favor, porque solitario y afligido soy yo.»                                   | Gracia para el que está solo y pobre.                                 |
+| #tehilim_25_18 | OE: **ראה עניי ועמלי ושא לכל חטאותי**; TTH: «Mira mi aflicción y mi esfuerzo, y carga todos mis pecados.»                                          | Levantar la carga de los pecados.                                     |
+| #tehilim_25_21 | OE: **תם וישר יצרוני כי קויתיך**; TTH: «La integridad y la rectitud me preservarán, porque te he esperado.»                                         | **תם** como estar completo.                                           |
+| #tehilim_25_22 | OE: **פדה אלהים את ישראל מכל צרותיו**; TTH: «Redime, Elohim, a Israel de todas sus estrecheces.»                                                   | Pagar el precio por Israel.                                           |
+| #1_corintios_15_51 | Delitzsch: **הנה סוד אגלה לכם**                                                                                                                 | Un **סוד** que se revela: apoyo de la lectura de la clase.            |
 
-## Hoja léxica
+## Léxico clave
 
-| Forma     | Transliteración | Sentido normal                  | Fuerza contextual                                                                     | Relación                                                                                                |
-| --------- | --------------- | ------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
-| **(נפש)** | nefesh          | vida, persona, ser              | La vida del orante es elevada hacia יהוה (#tehilim_25_1).                             | “Alma” es una traducción tradicional **aproximada**, no necesariamente una entidad separada del cuerpo. |
-| **(דרך)** | derekh          | camino, manera de proceder      | Los caminos de יהוה son enseñados y escogidos (#tehilim_25_4-5, 12).                  | “Camino” es **exacto**; aplicarlo como método moderno completo sería pedagógico.                        |
-| **(חסד)** | hesed           | bondad leal, misericordia       | La memoria de la bondad sostiene la petición de perdón (#tehilim_25_6-7).             | “Misericordia” es **aproximada**: el término conserva una dimensión de lealtad relacional.              |
-| **(ירא)** | yare            | temer, reverenciar              | El que teme a יהוה recibe enseñanza y entra en relación de pacto (#tehilim_25_12-14). | “Temor” es **exacto** en lo básico; “respeto” solo sería una reducción pedagógica.                      |
-| **(סוד)** | sod             | consejo, intimidad, confidencia | יהוה hace conocer su consejo a quienes le temen (#tehilim_25_14).                     | “Secreto” es **posible pero aproximado**; aquí pesa la idea de consejo compartido, no de esoterismo.    |
+| Forma          | Transliteración | Sentido normal                        | Fuerza en la clase                                                                                                               | Equivalencia                                                                                  |
+| -------------- | --------------- | ------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| **(נפשי אשא)** | nafshí esá      | elevaré mi ser                        | Modismo de dependencia: mi existencia depende de ti, como la del jornalero depende de su salario.                                | Exacta como paralelo léxico con #devarim_24_15; la aplicación es de la clase.                 |
+| **(בטחתי)**    | batajti         | confié, estuve seguro                 | Confianza como ausencia de temor y de la idea de que algo depende de uno.                                                        | Aproximada: «sentirse seguro» conserva el sentido.                                            |
+| **(קויך)**     | koveja          | los que te esperan                    | Esperar de vuelta, con perseverancia que va más allá del cálculo humano.                                                         | Aproximada: «de vuelta» es matiz pedagógico de la clase.                                     |
+| **(הבוגדים)**  | habogdim        | los traicioneros, infieles            | Desde **בגד**, ser infiel, como en #eijah_1_2.                                                                                   | Exacta.                                                                                       |
+| **(למדני)**    | lamdeni         | enséñame                              | Forma intensiva de **למד**: transmitir un saber a quien debe reproducirlo, como el veterano que forma a su reemplazo.            | Exacta como forma intensiva; la imagen del reemplazo es pedagógica.                           |
+| **(זכר)**      | zejor           | recuerda                              | «Da prioridad», como en el mandato del Shabat (#shemot_20_8).                                                                    | Aproximada: el verbo es «recordar»; «dar prioridad» es interpretación de la clase.            |
+| **(רחמיך)**    | rajameja        | tus compasiones                       | Amor entrañable, maternal e incondicional.                                                                                       | Aproximada.                                                                                   |
+| **(וחסדיך)**   | vajasadeja      | y tus bondades                        | Eric lo traduce «solidaridad».                                                                                                   | Pedagógica: la TTH dice «bondades».                                                           |
+| **(יורה)**     | yoré            | instruirá                             | Misma raíz que **תורה**: la instrucción procede de un Elohim bueno y recto.                                                      | Exacta para la raíz **ירה**.                                                                  |
+| **(בריתו)**    | beritó          | su pacto                              | Paquete de beneficios que el superior concede al inferior, que nadie cuerdo anularía.                                           | Pedagógica: «pacto» es la traducción usual.                                                   |
+| **(סוד)**      | sod             | consejo íntimo, secreto               | Revelación: el secreto se comunica a los que temen a יהוה.                                                                       | Aproximada: la TTH dice «secreto» con nota «misterio».                                        |
+| **(ושא)**      | vesá            | y carga, y levanta                    | Levantar la carga de los pecados para que el orante se reincorpore.                                                              | Exacta: la TTH dice «carga».                                                                  |
+| **(תם)**       | tom             | integridad, plenitud                  | Estar completo: no añadir ni quitar a la palabra de יהוה (#devarim_4_2).                                                         | Aproximada: «integridad» es la traducción usual.                                             |
+| **(פדה)**      | pedé            | redime                                | Pagar el precio para liberar.                                                                                                    | Exacta en su campo léxico.                                                                    |
+
+## Un acróstico con correcciones (estructura)
+
+Eric presenta el salmo como un himno alfabético y advierte de entrada que la división en versículos tiene problemas que ya habían notado comentaristas clásicos como Radak e Ibn Ezra. Señala que el v. 2 empieza con **אלהי** (alef) donde la serie pide bet, y propone leer «**בך** **אלהי**» para conservar la secuencia. Vuelve a notar un punto de corrección en la unión de los vv. 5-6, porque la letra vav aparece en **ולמדני**, dentro del v. 5, y otro en el v. 18, que comienza con **ראה** (resh) donde se esperaría qof, antes del v. 19, que también empieza con **ראה**. El texto local confirma las anomalías: el v. 2 abre con alef y los vv. 18 y 19 empiezan con la misma palabra. La propuesta de corrección concreta queda pendiente de cotejo.
+
+## Una existencia que depende de יהוה (vv. 1-3)
+
+La primera observación de la clase es idiomática. **אליך יהוה נפשי אשא** traducido palabra por palabra sería «hacia ti, יהוה, mi ser elevaré», y Eric lo explica con #devarim_24_15. El jornalero debe cobrar su salario el mismo día porque **ואליו הוא נשא את נפשו**: su vida depende de ese pago. Aplicado al salmo, «elevar el ser hacia יהוה» significaría «mi existencia depende de ti». El paralelo léxico es exacto en el corpus y da al verso un sentido concreto que «a ti elevo mi alma» no transmite por sí solo. Eric lo une con #hechos_17_28 («en él vivimos, nos movemos y somos») y con la vida escondida con el Mesías (#colosenses_3_3).
+
+En el v. 2, **בטחתי** es para la clase sentirse seguro: no tener miedo ni pensar que algo depende de uno, como cuando Avraham intentó ayudar a la promesa. Eric compara la Torah con la seguridad jurídica: quien conoce las reglas sabe a qué atenerse. Lo relaciona con #romanos_2_20, «la forma del conocimiento y de la verdad en la Torah». De ahí la confianza de **אל אבושה**. Quien obra según lo que Elohim ha dicho no será avergonzado, porque es Elohim quien defiende su palabra, como un rey que hace respetar el documento que selló. Eric aclara que eso no es un premio. Cita una máxima de los Pirkei Avot: no servir al amo esperando recompensa.
+
+El v. 3 contrapone **קויך**, los que esperan a יהוה, a **הבוגדים ריקם**. Eric lee **קוה** como esperar el regreso del que parece tardar y enlaza la confianza con #tehilim_37_5, «y Él hará». **בגד** es ser infiel, como en #eijah_1_2, donde todos los amigos de la ciudad le fueron infieles. Los infieles serán avergonzados porque lo que el mundo ofrece no valdrá nada en el juicio (#romanos_2_12). Eric insiste en que la Torah contiene mandamientos y también promesas, y que la vida eterna es promesa, no mérito.
+
+## Aprender para poder reproducir (vv. 4-7)
+
+**הודיעני** puede entenderse como «déjame conocer» o «hazme conocer». Eric prefiere la segunda opción: que יהוה quite lo que impide conocer, aun cuando el impedimento sea el propio orante. **למדני** está en la forma intensiva, y la clase la explica con la imagen del trabajador veterano que forma a quien lo reemplazará para que haga el trabajo igual o mejor. La petición sería: asegúrate de que yo aprenda tus sendas de modo que sepa recorrerlas. Eric la conecta con «tenemos la mente del Mesías» (#1_corintios_2_16). Ante quienes ven la Torah como una carga, cita **לטוב לנו** de #devarim_6_24 y **לטוב לך** de #devarim_10_13: los mandamientos se dieron para nuestro bien.
+
+En el v. 5 (#tehilim_25_5), **ישעי** da pie a una distinción. La clase explica la salvación como el ofrecimiento de un refugio seguro que solo יהוה puede dar, y menciona que la literatura judía llama a Elohim «el Lugar». Advierte que el sustantivo «salvación» no debe confundirse con el nombre Yehoshua cada vez que aparece en un verso.
+
+En el v. 6, **זכר** no supone que Elohim olvide: Eric lo lee como «dar prioridad», igual que en el mandato de recordar el Shabat (#shemot_20_8). **רחמיך** es amor entrañable e incondicional; **וחסדיך** lo traduce como «solidaridad» y lo enlaza con #eijah_3_22. **מעולם** indica que ese compromiso existía antes de que existiéramos. El v. 7 (#tehilim_25_7) pide lo inverso para los pecados: no darles prioridad, sino actuar conforme al **חסד** y por causa de la bondad de יהוה.
+
+## Bueno y recto: el que instruye (vv. 8-14)
+
+**טוב וישר יהוה על כן יורה חטאים בדרך**. Eric subraya que **יורה** comparte raíz con **תורה**: quien instruye es bueno y recto, y no un amargado que da mandamientos para mortificar. La instrucción alcanza a los **חטאים**, que para la clase son quienes practican el pecado, el grado más bajo. En el v. 9 (#tehilim_25_9) los **ענוים** son los mansos que se someten, guiados **במשפט**, que Eric explica como debido proceso.
+
+En el v. 10, **בריתו** no sería un pacto entre iguales sino el paquete de beneficios que el superior concede al inferior. Nadie cuerdo anularía un beneficio ya ratificado, y Eric lo relaciona con #galatas_3_15. Guardar **בריתו ועדתיו** ya trae **חסד ואמת**. El v. 11 (#tehilim_25_11) funda el perdón en el nombre, que la clase identifica con el nombre sobre todo nombre.
+
+El v. 12 es el centro práctico de la clase: el hombre que teme a יהוה es aquel a quien יהוה **יורנו בדרך יבחר**, «instruye en el camino que debe escoger». Eric lo opone a la idea de que el creyente elige y Elohim lo respalda; el que teme no decide por su propia prudencia. El v. 13 (#tehilim_25_13), **נפשו בטוב תלין**, usa el verbo de pasar la noche (la TTH lo nota). Eric lo lee como el descanso en el bien al morir y como herencia de la tierra para la descendencia.
+
+En el v. 14, **סוד** suele traducirse «secreto» o «misterio», pero la clase lo lee como revelación: un secreto que se da a conocer a quienes temen. La Delitzsch de #1_corintios_15_51 usa la misma palabra para un misterio que se revela (**הנה סוד אגלה לכם**). El paralelismo del verso respalda esa lectura, pues el **סוד** va junto a **ובריתו להודיעם**, «y su pacto, para hacerlo conocer».
+
+## Ojos en יהוה, pies fuera de la red, Israel redimido (vv. 15-22)
+
+Los ojos fijos en יהוה (#tehilim_25_15) esperan que Él saque los pies de la red, aunque la red sea fruto de la propia necedad. En el v. 16, **וחנני** pide gracia sin alegar mérito, y **יחיד ועני** describe soledad y pobreza en sentido emocional, financiero o físico. Eric rechaza a la vez el discurso de prosperidad y la idealización de la pobreza, y cierra con #romanos_5_20: donde abundó el pecado sobreabundó la gracia. El v. 17 (#tehilim_25_17) dice que las angustias del corazón «se ensancharon», es decir, se multiplicaron.
+
+En el v. 18, **ושא לכל חטאותי** es para Eric la imagen del animal postrado bajo su carga al que se le quita el peso para que se levante; la TTH dice «carga todos mis pecados». En el v. 21, **תם וישר** no sería una perfección autónoma sino estar completo: no añadir ni quitar a la palabra de יהוה (#devarim_4_2). El cierre, **פדה אלהים את ישראל**, usa el verbo de pagar el precio de rescate; el salmo personal termina intercediendo por todo Israel.
+
+## Mapa de la enseñanza de Eric
+
+| Unidad textual    | Observación concreta de la clase                                                                                                                                    | Tratamiento en esta nota                                                                                                                         |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| #tehilim_25_1-3   | «Elevar el ser» es el modismo del jornalero cuya vida depende de su salario; confiar es estar seguro sin temor; los infieles serán avergonzados.                    | **Apoyo textual**: el paralelo con **נשא את נפשו** en #devarim_24_15 es exacto en el corpus; la «seguridad jurídica» es analogía pedagógica.     |
+| #tehilim_25_4-7   | **למדני** es enseñar para que el otro reproduzca; los mandamientos son «para nuestro bien»; **זכר** es dar prioridad a la compasión y la bondad.                            | **Clarificación léxica e inferencia cualificada**: la forma intensiva y los paralelos de Devarim son textuales; «dar prioridad» es interpretación. |
+| #tehilim_25_8-14  | **יורה** comparte raíz con la palabra Torah; **בריתו** es un paquete de beneficios; el temeroso recibe instrucción para escoger; **סוד** es revelación.                       | **Clarificación léxica y apoyo textual**: la raíz y el paralelo de **סוד** con «hacer conocer» están en el verso; «paquete de beneficios» es pedagógico. |
+| #tehilim_25_15-22 | La gracia alcanza al solo y pobre; «cargar los pecados» es quitar el peso al postrado; **תם** es no añadir ni quitar; **פדה** es pagar el precio por Israel.        | **Apoyo textual e inferencia cualificada**: la TTH dice «carga todos mis pecados»; la relación de **תם** con #devarim_4_2 es conexión de la clase. |
+| #tehilim_25_2, #tehilim_25_18 | Comentaristas clásicos notaron problemas de división: el v. 2 debe leerse «**בך** **אלהי**» y el v. 18 rompe la secuencia.                         | **Pendiente de verificar**: las anomalías se ven en el OE local; la corrección y su atribución a Radak e Ibn Ezra quedan por cotejar.             |
 
 ## Pendiente de verificar
 
-- [ ] Recuperar el transcript o una fuente audiovisual cotejable para identificar con mayor precisión las observaciones particulares de la exposición de Eric y completar cualquier referencia externa.
-- [ ] Verificar en comentarios hebreos identificables si la lectura del acróstico y de `סוד יהוה` fue desarrollada explícitamente en la clase.
+- [ ] Verificar en Radak e Ibn Ezra las observaciones sobre la división de versículos y las letras del acróstico de Tehilim 25 (vv. 2, 5-6 y 18).
+- [ ] Localizar en los Pirkei Avot la máxima sobre no servir al amo esperando recompensa y la de las tres cosas sobre las que se sostiene el mundo (verdad, juicio y paz) que menciona la clase; cotejar con m. Avot 1:3 y 1:18.
+- [ ] Localizar el dicho rabínico sobre la libertad grabada en las tablas que cita la clase; cotejar con m. Avot 6:2.
+- [ ] Verificar el uso de «el Lugar» como designación de Elohim en la literatura rabínica.
+- [ ] Revisar la definición de **ברית** como concesión del superior al inferior frente a los usos bíblicos entre iguales.
 
 ## Conclusión
 
-Tehilim 25 enseña a esperar aprendiendo. El orante confía, pide que le enseñen el camino, reconoce su culpa, mira a יהוה en medio de la red y termina pidiendo redención para Israel. La clase ayuda a seguir ese movimiento; el texto local fija sus límites y conserva la diferencia entre observación, léxico e inferencia.
+Tehilim 25 muestra que la confianza no es pasividad sino dependencia que aprende. La lectura de Eric parte del modismo del jornalero y llega a la redención de Israel pasando por la Torah como instrucción para nuestro bien, la compasión que precede a nuestra existencia y el secreto revelado a los que temen a יהוה. El texto local respalda los paralelos léxicos más importantes de la clase; sus analogías jurídicas, económicas y su crítica eclesial quedan como exhortación.
 
 ## Ver también
 
@@ -109,5 +169,5 @@ Tehilim 25 enseña a esperar aprendiendo. El orante confía, pide que le enseñe
 ## Créditos
 
 - Expositor: **hermano Eric de Jesús Rodríguez Mendoza**.
-- Video: «Tehilim/Himnos/Salmo Cap 25» — <https://www.youtube.com/watch?v=0ivlkvnd-C0> (`source_id`: `youtube:0ivlkvnd-C0`).
+- Video: [Tehilim/Himnos/Salmo Cap 25](https://www.youtube.com/watch?v=0ivlkvnd-C0) (`source_id`: `youtube:0ivlkvnd-C0`).
 - Esta nota organiza y contrasta la exposición; no presenta la transcripción automática como cita literal.

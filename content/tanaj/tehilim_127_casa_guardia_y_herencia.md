@@ -1,102 +1,145 @@
 ---
 title: "Tehilim 127: casa, guardia y herencia"
-description: "Estudio canónico de Tehilim 127 sobre edificar y vigilar bajo la obra de יהוה, el descanso del amado y los hijos como herencia."
+description: "Estudio de Tehilim 127 sobre la casa que יהוה edifica, el sinsentido de construir y vigilar sin Él, el sueño que da a su amado y los hijos, físicos y discípulos, como herencia y flechas en la mano del guerrero."
 date: 2026-07-29
 tags:
   - tehilim
+  - tehilim_127
+  - canticos_de_los_peldanos
   - casa
   - trabajo
   - descanso
   - hijos
 references:
-  - "#tehilim_127_1-5"
-  - "#melajim_alef_8_17-19"
+  - "#tehilim_127_1"
+  - "#tehilim_127_2"
+  - "#tehilim_127_3"
+  - "#tehilim_127_3-5"
+  - "#tehilim_127_4-5"
+  - "#tehilim_127_4"
+  - "#tehilim_127_5"
+  - "#melajim_alef_8_18-19"
   - "#shemot_25_8"
-  - "#tehilim_20_7-8"
+  - "#juan_14_15"
+  - "#tehilim_39_7"
+  - "#tehilim_118_22"
+  - "#marcos_12_10"
+  - "#1_corintios_3_12"
+  - "#1_juan_2_17"
+  - "#tehilim_20_8"
+  - "#1_timoteo_6_9-10"
+  - "#1_timoteo_5_8"
+  - "#tehilim_89_3"
+  - "#qohelet_1_3"
   - "#mishlei_14_12"
-  - "#marcos_12_10-11"
-  - "#hebreos_3_4"
+  - "#mateo_28_19"
+  - "#shemot_17_12"
+  - "#mishlei_30_8"
+  - "#shemuel_alef_3_13"
+  - "#qohelet_2_18"
 sources:
   - "https://www.youtube.com/watch?v=qH2J2KtpCAw"
   - "docs/scriptures/oe/json/psalms/127.json"
+  - "docs/scriptures/tth/json/tehilim.json"
 source_ids:
   - "youtube:qH2J2KtpCAw"
-translation: "[OE]"
+translation: "[OE, TTH]"
 ---
 
 # Tesis
 
-Tehilim 127 no desprecia la construcción, la vigilancia, el trabajo ni la familia; denuncia que esas tareas se vuelven **שוא** (_shav_, vanidad/sin sentido) cuando se realizan como si יהוה no edificara, guardara y diera. Eric de Jesús Rodríguez Mendoza desarrolla el salmo desde el título asociado con Salomón hasta una crítica de la obra religiosa usada para esconder pecado, y termina leyendo hijos y descanso como dones que no se fabrican por ansiedad. El texto apoya la dependencia radical de יהוה, pero requiere no convertirla en pasividad ni en una garantía automática de riqueza.
+Tehilim 127 no desprecia construir, vigilar, trabajar ni tener hijos: declara que todo eso es **שוא** cuando יהוה no edifica ni guarda, y que lo que Él da a su amado, el sueño y los hijos, no se fabrica a fuerza de ansiedad. La clase del hermano Eric de Jesús Rodríguez Mendoza lee el rótulo **לשלמה** como advertencia: el que construyó la casa más espléndida para יהוה se apartó en pecado, y ninguna megaobra compensa una conducta que no refleja a יהוה. Traduce **שוא** como «sinsentido», relaciona a los **בוניו** que edifican con los **בנים** que son herencia, y extiende los hijos a los discípulos. El texto local sostiene el doble «si יהוה no», el pan de dolores, el sueño del amado, los hijos como herencia y flechas, y la puerta sin vergüenza; la lectura moral de Shelomoh, el juego entre constructores e hijos y la aplicación económica se conservan como propuestas de la clase.
 
 ## Alcance de la nota
 
-Se recorre el salmo completo en orden textual. Se distinguen las observaciones concretas de la clase de las aplicaciones posteriores. El hebreo procede del corpus OE local, se normalizó sin barras morfológicas y la transcripción automática no se presenta como cita literal.
+Esta nota sigue los cinco versos en orden y contrasta la clase con el hebreo de OE y con la TTH local. En OE el rótulo **שיר המעלות לשלמה** forma parte del v. 1; la TTH local no lo traduce, pero la numeración coincide. En cambio, los salmos que la clase cita con superscripción propia, como Tehilim 20, 39 y 89, tienen en la TTH local un número de verso menor que en OE, y se indica en cada caso. Las conexiones con Melajim, Shemot, Yojanan, Marcos, Corintios, Timoteo, Qohélet y Mishlei son conexiones de la clase. La transcripción automática sirve para atribuir argumentos, no como cita literal.
 
 ## Hoja de comparación
 
-| Referencia       | Texto hebreo local                                                                                                                   | Función en el argumento                                     |
-| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------- |
-| #tehilim_127_1   | **שיר המעלות לשלמה אם יהוה לא יבנה בית שוא עמלו בוניו בו אם יהוה לא ישמר עיר שוא שקד שומר**                                          | Casa y ciudad dependen de quien edifica y guarda.           |
-| #tehilim_127_2   | **שוא לכם משכימי קום מאחרי שבת אכלי לחם העצבים כן יתן לידידו שנא**                                                                   | Trabajo ansioso, pan de angustias y don del sueño al amado. |
-| #tehilim_127_3-5 | **הנה נחלת יהוה בנים שכר פרי הבטן / כחצים ביד גבור כן בני הנעורים / אשרי הגבר אשר מלא את אשפתו מהם לא יבשו כי ידברו את אויבים בשער** | Hijos como herencia, flechas y defensa pública.             |
-
-## Mapa de la enseñanza de Eric
-
-- **Título y versículo 1 — Salomón, casa y propósito:** Eric relaciona **לשלמה** (_lishlomoh_, para/con relación a Salomón) con el constructor del templo y con la advertencia de que una gran obra no compensa una conducta desobediente. El título vincula el salmo con Salomón, mientras que la aplicación al templo y al Mesías es canónica y pedagógica, no una afirmación de autoría demostrada por el título solo.
-- **Versículo 1 — edificar y vigilar:** la clase explica **שוא** (_shav_) no solo como “en vano”, sino como trabajo sin propósito cuando יהוה no participa. El paralelismo afirma que la labor de los constructores y la vigilancia pierden sentido sin יהוה; no ordena abandonar la construcción o la guardia.
-- **Versículo 2 — madrugar, afanarse y dormir:** Eric contrasta la jornada ansiosa con el descanso que יהוה concede a su amado. El texto cuestiona el pan de angustias y el esfuerzo sin reposo; la observación sobre el sábado y la salud del trabajador es una aplicación ética coherente, no una traducción de cada término.
-- **Versículos 3-5 — hijos como herencia y flechas:** la clase insiste en que los hijos no son trofeos de prosperidad ni objetos para el ego del padre, sino herencia de יהוה y responsabilidad formativa. El texto llama a los hijos **נחלה** (_nachalah_, herencia) y los compara con flechas; la dimensión de responsabilidad es inferencia pastoral apoyada por el conjunto de la Escritura.
-- **Versículo 5 — hablar en la puerta:** Eric aplica la puerta a la defensa pública de una familia formada y fiel, y advierte que el resultado no se mide por riqueza. El verso sí imagina una posición sin vergüenza frente a adversarios; no garantiza que toda familia numerosa gane cada conflicto.
-
-## La casa que no puede fabricarse sin יהוה
-
-El primer verso repite **אם יהוה לא** (“si יהוה no…”), primero para la casa y luego para la ciudad. La estructura no dice que el trabajo humano sea inútil en sí mismo. Salomón realmente edificó una casa, y Melajim Alef 8:17-19 conserva el proyecto de David y la elección del hijo para realizarlo; pero también recuerda que la iniciativa y el propósito vienen de יהוה. Eric usa ese punto para criticar la megaobra que intenta ocultar corrupción: una arquitectura impresionante no demuestra una casa espiritual sana.
-
-La palabra **בית** (_bayit_) significa casa, edificio o casa familiar según contexto. Eric extiende la casa física a la edificación espiritual y a la comunidad. Esa extensión es aproximada, aunque #shemot_25_8 confirma que el santuario tiene como finalidad que יהוה habite en medio del pueblo. Hebreos 3:4 permite una conexión mesiánica sobre el constructor de toda casa, pero no reemplaza la escena concreta de Salomón y Jerusalén.
-
-La segunda mitad habla de **עיר** (_ir_, ciudad) y de **שמר** (_shamar_, guardar/vigilar). Eric rechaza la falsa inversión “si יהוה guarda, no hagamos nada”. El texto no elimina al vigilante; llama “sin sentido” a su vigilancia cuando se vuelve autosuficiente. Tehilim 20:7-8 ofrece el contraste: unos confían en carros y caballos, pero el pueblo recuerda el nombre de יהוה. Dependencia no equivale a negligencia.
-
-## Trabajo, ansiedad y descanso recibido
-
-En el versículo 2, **משכימי קום** son los que se levantan temprano y **מאחרי שבת** quienes se sientan tarde; la escena es la de una jornada prolongada. **לחם העצבים** (_lechem ha'atsavim_) puede entenderse como pan de dolores, angustias o afanes. Eric lo aplica a proyectos económicos que acumulan riqueza a costa de familia, solidaridad y descanso. El salmo no desarrolla una teoría económica completa, pero sí niega que la acumulación ansiosa sea automáticamente señal de favor divino.
-
-La frase final, **כן יתן לידידו שנא**, tiene una conocida variación de lectura y vocalización. El texto OE leído aquí conserva la idea de que יהוה da a su amado sueño; Eric lo relaciona con descanso y con el límite sabático del trabajo. La forma “sueño” debe tratarse con prudencia: puede ser don de descanso, no licencia para abandonar responsabilidades. La relación entre descanso y obra útil es una aplicación pedagógica que coincide con la crítica del verso al afán sin propósito.
-
-## Herencia, formación y esperanza
-
-El versículo 3 cambia el registro: **הנה נחלת יהוה בנים**, “he aquí, herencia de יהוה son los hijos”. Eric combate dos reducciones: ver a los hijos como medallas de éxito o tratar la prosperidad como prueba de que alguien anda con Dios. El salmo llama don a los hijos, pero no promete que el número de hijos mida la aprobación divina. La imagen de las flechas en manos de un guerrero comunica dirección, preparación y capacidad de alcanzar un objetivo; “formación” es una inferencia responsable, no el significado único de **חצים**.
-
-La puerta del versículo 5 era el espacio público de juicio y negociación. Eric lee allí una familia que no se avergüenza por haber construido sobre la voluntad de יהוה. La aplicación se prueba por la imagen de hablar con enemigos, pero debe permanecer bajo el límite del salmo: la bendición es confianza y herencia, no una fórmula de inmunidad social.
+| Referencia     | Hebreo (OE, sin nikud)                                                                   | TTH (ES)                                                                                                                                                       | Observación                                                                                 |
+| -------------- | ---------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| #tehilim_127_1 | **שיר המעלות לשלמה אם יהוה לא יבנה בית שוא עמלו בוניו בו אם יהוה לא ישמר עיר שוא שקד שומר** | Si יהוה no edifica la casa, en vano se esfuerzan los que edifican en ella; si יהוה no guarda la ciudad, en vano vigila el guarda.                           | El rótulo con **לשלמה** está en OE y no en la TTH local; **שוא** se repite dos veces.       |
+| #tehilim_127_2 | **שוא לכם משכימי קום מאחרי שבת אכלי לחם העצבים כן יתן לידידו שנא**                         | Es en vano para ustedes, lo que madrugan para levantarse, los que demoran en sentarse, que comen el pan de los dolores; ciertamente dará Él a su amado el dormir. | Tercer **שוא**; **כן** afirma lo que יהוה da a su **ידיד**.                                 |
+| #tehilim_127_3 | **הנה נחלת יהוה בנים שכר פרי הבטן**                                                        | He aquí, herencia de יהוה son los hijos; recompensa es el fruto del vientre.                                                                                  | **בנים** sigue a **בוניו** del v. 1.                                                        |
+| #tehilim_127_4 | **כחצים ביד גבור כן בני הנעורים**                                                          | Como flechas en la mano de un fuerte guerrero, así son los hijos de la juventud.                                                                              | Flechas en la mano del **גבור**.                                                            |
+| #tehilim_127_5 | **אשרי הגבר אשר מלא את אשפתו מהם לא יבשו כי ידברו את אויבים בשער**                          | ¡Feliz el varón (Lit.: fuerte) que llenó su aljaba de ellas!; no serán ellos avergonzados cuando hablen con los enemigos en la puerta.                        | La aljaba llena y la puerta, lugar público del juicio.                                      |
 
 ## Léxico clave
 
-| Forma      | Transliteración | Sentido normal                        | Fuerza contextual y relación                                                                 |
-| ---------- | --------------- | ------------------------------------- | -------------------------------------------------------------------------------------------- |
-| **(שוא)**  | _shav_          | vacío, vanidad, falsedad, sin sentido | Califica trabajo y vigilancia separados de יהוה; “sin propósito” es aproximación contextual. |
-| **(בנה)**  | _banah_         | construir, edificar                   | Casa física y, por extensión, comunidad; la lectura espiritual es pedagógica.                |
-| **(שמר)**  | _shamar_        | guardar, vigilar, preservar           | No elimina al guardián humano; denuncia autosuficiencia.                                     |
-| **(עצב)**  | _atsav_         | dolor, aflicción, angustia            | En **לחם העצבים**, pan ganado con afán/dolor; no es simplemente “trabajo”.                   |
-| **(נחלה)** | _nachalah_      | herencia, porción recibida            | Hijos como don perteneciente a יהוה; no sinónimo de riqueza automática.                      |
-| **(חץ)**   | _chets_         | flecha                                | Imagen de hijos jóvenes como instrumentos dirigidos; formación es inferencia pedagógica.     |
-| **(ידיד)** | _yadid_         | amado, querido                        | El amado recibe sueño en la lectura adoptada; la variante textual requiere cautela.          |
+| Forma          | Transliteración | Sentido normal                          | Fuerza en el pasaje                                                                                                 | Equivalencia                                                                          |
+| -------------- | --------------- | --------------------------------------- | ------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| **(לשלמה)**    | lishlomoh       | de Shelomoh, para o en relación con él  | Eric: el cántico se dedica a lo que ocurrió con Shelomoh, que edificó la casa y se apartó en pecado.                | Exacta para el nombre; la lectura moral sigue a los comentaristas citados.           |
+| **(שוא)**      | shav            | vanidad, en vano, falsedad              | Eric prefiere «sinsentido»: no un trabajo gratis, sino sin propósito ni futuro.                                     | Aproximada: «sinsentido» precisa el uso del verso.                                    |
+| **(בוניו)**    | bonav           | sus edificadores                        | Constructores; en el siglo I los maestros se llamaban «edificadores», según la clase.                               | Exacta; el uso del siglo I queda pendiente.                                           |
+| **(ישמר)**     | yishmor         | guardará, vigilará                      | Sin יהוה, la guardia de la ciudad no sirve, por mucho armamento que haya.                                           | Exacta.                                                                               |
+| **(העצבים)**   | ha‘atsavim      | los dolores, las fatigas                | «Pan de angustias»: el estrés que no alimenta.                                                                      | Aproximada.                                                                           |
+| **(כן)**       | ken             | así, ciertamente                        | Eric lo lee como afirmativo: sólo tiene sentido cuando Él da el sueño.                                              | Exacta.                                                                               |
+| **(לידידו)**   | lididó          | a su amado                              | El amado recibe el sueño como don.                                                                                  | Exacta.                                                                               |
+| **(שנא)**      | shena           | sueño, dormir                           | Sin sueño el ser humano enloquece y muere; el descanso da utilidad al trabajo.                                       | Exacta; la aplicación económica es de la clase.                                       |
+| **(בנים)**     | banim           | hijos                                   | Juego con **בוניו**: los que edifican y los hijos; también discípulos.                                              | Exacta para «hijos»; la cercanía con **בוניו** es sonora; «discípulos» es extensión. |
+| **(נחלת)**     | najalat         | herencia de                             | Un tesoro, un pago por adelantado de parte de יהוה.                                                                 | Exacta; «pago adelantado» es imagen de la clase.                                      |
+| **(כחצים)**    | kejitsim        | como flechas                            | El guerrero con una sola flecha queda sin defensa; los hijos y discípulos sostienen en la flaqueza.                 | Exacta.                                                                               |
+| **(אשפתו)**    | ashpató         | su aljaba                               | Llenarla de hijos físicos o espirituales, según las posibilidades.                                                  | Exacta.                                                                               |
+| **(בשער)**     | basha‘ar        | en la puerta                            | Lugar público donde se habla con los enemigos; no serán avergonzados.                                               | Exacta.                                                                               |
 
-## Conexiones principales
+## Shelomoh y el principio del reflejo (127:1) #tehilim_127_1
 
-- #melajim_alef_8_17-19 prueba la relación entre Salomón, la casa y el propósito recibido.
-- #shemot_25_8 explica que el santuario busca la presencia de יהוה, no el prestigio arquitectónico.
-- #tehilim_20_7-8 contrasta dependencia de יהוה con confianza en recursos militares.
-- #marcos_12_10-11 permite una conexión mesiánica con la piedra rechazada por edificadores; es aplicación canónica, no glosa de 127.
-- #hebreos_3_4 amplía pedagógicamente el motivo del constructor, sin borrar la ciudad del salmo.
+Eric recuerda el método del estudio de Tehilim por títulos y explica que «cántico gradual» no se entiende sin saber que se trata de los quince peldaños entre el atrio de las mujeres y el de Israel; la serie va de Tehilim 120 a 134. Este cántico dice **לשלמה**, «en relación con Shelomoh». Tiene sentido, explica, porque David tuvo la iniciativa de edificar la casa, pero יהוה le dijo que la edificaría su hijo (#melajim_alef_8_18-19, **רק אתה לא תבנה הבית כי אם בנך**). Repite también que **דוד** puede vocalizarse «el amado», aunque aquí el nombre es Shelomoh.
+
+Según la clase, David Qimji, Ibn Ezra, Menajem Meiri, Malbim y el Targum coinciden en que el cántico se dedica a lo que ocurrió con Shelomoh: aunque edificó la casa, se apartó en pecado. De ahí Eric saca su principio: de nada sirve iniciar un gran propósito para יהוה si no lo acompaña una conducta coherente con sus mandamientos. Shelomoh no escatimó madera, plata ni oro, pero a יהוה no se le impresiona con megaobras ni con ofrendas jugosas. Su plan desde el principio fue habitar en medio de su pueblo, **ושכנתי בתוכם** (#shemot_25_8). Eric lo llama el principio del reflejo: si me aman, guardarán mis mandamientos (#juan_14_15); el discípulo refleja los atributos de su maestro. Cuenta que alguna vez respondió a quien quería dar una ofrenda especial que primero viniera a congregarse, porque a veces lo grande se hace para desviar la atención de un pecado. El rótulo y la historia de la construcción están en el corpus; la caída de Shelomoh como clave del cántico es una lectura de los comentaristas que la clase adopta.
+
+## Edificar y vigilar sin sentido (127:1) #tehilim_127_1
+
+**אם יהוה לא יבנה בית שוא עמלו בוניו בו**. Eric corrige el «en vano» o «de balde»: el constructor sí cobró y la casa funciona. **שוא** es, para la clase, aquello que no tiene sentido ni futuro. ¿Para qué un templo majestuoso si la conducta del que lo edifica impide que יהוה se acerque? Si la casa huele a pecado, יהוה no estará en ella. El verso no dice que יהוה baje a poner ladrillos; habla de que, si no participa en la edificación espiritual, la física pierde su propósito. Cita a quien amontona sin saber quién heredará, **ולא ידע מי אספם** (#tehilim_39_7, TTH 39:6).
+
+La clase añade que en el siglo I los maestros de Israel se identificaban como edificadores, y por eso la parábola de los labradores termina con **אבן מאסו הבונים היתה לראש פנה** (#tehilim_118_22; #marcos_12_10). Sin el Mesías como piedra principal, ninguna enseñanza tiene futuro, aunque se pronuncie bien su nombre o se sepa la Torah de memoria. Eric menciona una gran catedral de cristal en Estados Unidos que terminó vendida por las malas doctrinas de su fundador, y la advertencia de mirar cómo se sobreedifica, con oro, plata y piedras preciosas o con madera, heno y paja (#1_corintios_3_12). Lo aplica incluso a los negocios: no se invierte esfuerzo en lo que no tiene futuro, y el mundo pasa, pero el que hace la voluntad de Elohim permanece (#1_juan_2_17). La triple repetición de **שוא** sostiene la idea de esfuerzo sin fruto; la aplicación a ministerios y negocios es de la clase.
+
+**אם יהוה לא ישמר עיר שוא שקד שומר**: por muchas armas en las murallas, sin יהוה nadie derriba a los enemigos. Eric cita **אלה ברכב ואלה בסוסים ואנחנו בשם יהוה אלהינו נזכיר** (#tehilim_20_8, TTH 20:7) y advierte contra la lógica de Shelomoh, que pudo pensar que su riqueza probaba la presencia de יהוה. Ha visto personas que prosperaron y se alejaron con el razonamiento «si me va bien, Elohim está conmigo», y recuerda que los que codician riquezas terminan traspasados de muchos dolores (#1_timoteo_6_9-10): sin darse cuenta se llevan por delante la familia y las amistades. Distingue el ahorro honrado de la riqueza exponencial, cita un dicho judío según el cual el diezmo es un cerco a la riqueza, y el deber de proveer para los de la propia casa (#1_timoteo_5_8). Menciona la fortuna atribuida a Naqdimón ben Gurión y lee **עולם חסד יבנה** (#tehilim_89_3, TTH 89:2) como «el mundo se edifica con solidaridad». Aclara que no se trata de lógica inversa, de dejar la guardia porque יהוה guarda, sino de obedecer y no confiar en las propias murallas; por eso el pueblo judío sigue vivo tras Egipto, Babilonia, Grecia, Roma, las Cruzadas y los nazis. El verso afirma la inutilidad de la guardia sin יהוה; la crítica económica, el dicho sobre el diezmo y el dato sobre Naqdimón son aportes de la clase que necesitan cotejo.
+
+## Pan de dolores y el sueño del amado (127:2) #tehilim_127_2
+
+**שוא לכם משכימי קום מאחרי שבת אכלי לחם העצבים**: sinsentido para los que madrugan y se acuestan tarde y comen pan de dolores. Eric lo dirige a los esfuerzos hechos fuera de יהוה. Lee **כן יתן לידידו שנא** como afirmativo: sí tiene sentido cuando Él da el sueño a su amado. El ser humano que no duerme primero enloquece y luego muere; de nada sirve madrugar y trasnochar si después no se puede dormir, y quien depende del sueño depende de יהוה, aunque no lo reconozca.
+
+Desde la economía, Eric sostiene que no hay provecho sin descanso, y cita **מה יתרון לאדם בכל עמלו** (#qohelet_1_3). Por eso יהוה dispuso que cada semana se descanse, para que la obra de la semana tenga utilidad; quien no aparta un día para relacionarse con יהוה y estudiar su palabra empieza a tomar caminos que parecen rectos y terminan en muerte (#mishlei_14_12). El «pan de angustias» sería hoy el estrés que no alimenta y lo que se acumula termina en médicos. El verso contrapone la fatiga ansiosa y el sueño como don al amado; la teoría de la utilidad y la aplicación al Shabat son inferencias de la clase coherentes con el contraste.
+
+## Constructores e hijos (127:3) #tehilim_127_3
+
+**הנה נחלת יהוה בנים שכר פרי הבטן**. Eric subraya el juego de palabras: en vano trabajan los **בוניו** del v. 1, los que edifican, si יהוה no está, y ahora aparecen los **בנים**, los hijos. Ha visto parejas que trabajan y trabajan y no quieren hijos, porque los ven como un obstáculo para la vida que siempre quisieron; distingue a quienes no pueden de quienes no quieren. Para el salmo los hijos son herencia de יהוה, un tesoro y, en palabras de Eric, un pago por adelantado: si se deseaban riquezas, יהוה manda hijos.
+
+Añade que hay que instruirlos para que luego honren y sostengan a sus padres, y critica la caída de la natalidad en Europa, donde se invierte más en mascotas que en hijos, y la consigna de que la mujer decide sola sobre su cuerpo, que considera un atentado contra la herencia de יהוה. En su casa ora para que sea un centro de preparación de siervos de יהוה, más que de hijos propios. La cercanía entre **בוניו** y **בנים** es sonora y visible en el texto; las críticas sociales son la exhortación de la clase, no contenido del verso.
+
+## Flechas, aljaba y la puerta (127:4-5) #tehilim_127_4-5
+
+**כחצים ביד גבור כן בני הנעורים**. Eric pregunta qué haría un guerrero con una sola flecha: dispararla y quedar sin protección. La palabra «hijo», recuerda, también se usaba para los discípulos, de modo que el salmo estimula tanto a tener hijos como a hacer discípulos, según el mandato de ir a las naciones y hacer discípulos (#mateo_28_19, Delitzsch: **תלמידים**). Los discípulos sostienen a su maestro en la flaqueza, como Aharón y Jur sostuvieron las manos de Moshé (#shemot_17_12). Pero deben formarse bien: de nada sirven discípulos amantes de las riquezas, y Eric cita **ראש ועשר אל תתן לי** (#mishlei_30_8).
+
+**אשרי הגבר אשר מלא את אשפתו מהם**. Quien no puede tener hijos físicos puede adoptar o dedicarse a formar discípulos; no hay excusa para dejar vacía la aljaba. Los primeros discípulos, sin embargo, son los de la propia casa: Elí descuidó a sus hijos, que se volvieron descarados (#shemuel_alef_3_13). Eric critica al misionero que cruza el mar sin haber hecho el mínimo esfuerzo en su casa. **לא יבשו כי ידברו את אויבים בשער**: no serán avergonzados los que se dedicaron a criar hijos y discípulos más que a edificar casas, mientras el que acumuló sin dejar herencia humana no sabe quién recibirá su trabajo (#qohelet_2_18). Lo ilustra con un famoso piloto que reunió millones y hoy no puede disfrutarlos ni estar con sus hijos. El verso sostiene la aljaba llena y la puerta sin vergüenza; que «hijos» incluya a los discípulos es una extensión pedagógica de la clase, y el ejemplo del piloto es una ilustración suya.
+
+## Mapa de la enseñanza de Eric
+
+| Unidad textual   | Observación concreta de la clase                                                                                                                                       | Tratamiento en esta nota                                                                                                                  |
+| ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| #tehilim_127_1   | **לשלמה** recuerda que Shelomoh edificó la casa y se apartó en pecado; יהוה busca habitar en su pueblo y que sus discípulos lo reflejen, no megaobras.                | **Apoyo textual e inferencia cualificada**: rótulo y edificación están en el corpus; la caída como clave del cántico sigue a comentaristas. |
+| #tehilim_127_1   | **שוא** es sinsentido, no «de balde»; sin el Mesías como piedra principal ninguna obra tiene futuro; sin יהוה la guardia no sirve y la riqueza no prueba su favor.     | **Clarificación léxica e inferencia cualificada**: el triple **שוא** es textual; la aplicación a ministerios y economía es de la clase.     |
+| #tehilim_127_2   | Sólo tiene sentido cuando Él da el sueño; sin descanso no hay utilidad, y por eso יהוה dio el Shabat.                                                                   | **Apoyo textual e inferencia cualificada**: fatiga y sueño del amado son textuales; la teoría económica es aplicación.                   |
+| #tehilim_127_3-5 | Los edificadores del v. 1 dan paso a los **בנים**; los hijos son herencia y pago adelantado; «hijo» incluye al discípulo; los primeros discípulos son los de casa.                | **Clarificación léxica e inferencia cualificada**: herencia, flechas y puerta son textuales; la extensión a discípulos es pedagógica.     |
 
 ## Pendiente de verificar
 
-- [ ] Cotejar la tradición masorética y versiones antiguas sobre la lectura final de 127:2 (“sueño” frente a “a su amado mientras duerme”).
-- [ ] Localizar la referencia exacta de los comentaristas judíos que Eric menciona al explicar el título “para Salomón”; no se inventa una cita.
-- [ ] Separar históricamente la tradición de los quince escalones del templo de la función literaria de “cánticos de las subidas”.
+- [ ] Localizar en David Qimji, Ibn Ezra, Menajem Meiri, Malbim y el Targum la lectura de **לשלמה** como referencia a la caída de Shelomoh.
+- [ ] Verificar que en el siglo I los maestros de Israel se llamaran «edificadores».
+- [ ] Localizar la fuente del dicho según el cual el diezmo es un cerco a la riqueza; cotejar si corresponde al dicho de Rabí Aqiva en m. Avot 3 y su numeración.
+- [ ] Verificar las tradiciones sobre la riqueza de Naqdimón ben Gurión citadas en clase.
+- [ ] Contrastar la afirmación de que «hijo» se usaba para designar al discípulo.
 
 ## Conclusión
 
-Tehilim 127 ordena el trabajo bajo dependencia, no contra el trabajo. יהוה edifica, guarda, da descanso y entrega herencia; por eso la casa, la ciudad, el oficio y la familia reciben propósito en vez de convertirse en monumentos de ansiedad. Eric acierta al denunciar la obra religiosa que oculta pecado y la prosperidad usada como prueba de favor. El salmo añade una sobriedad decisiva: confiar en יהוה no es cruzarse de brazos, sino trabajar, vigilar, descansar y formar la herencia sin atribuirle a la fuerza humana lo que solo el dador puede sostener.
+Tehilim 127 pone el trabajo humano bajo una condición: si יהוה no edifica ni guarda, el esfuerzo de los constructores y de los guardas no tiene sentido, y el que madruga y trasnocha come pan de dolores. Lo que el salmo celebra no se fabrica: el sueño que Él da a su amado y los hijos que son su herencia. Eric lo lee desde Shelomoh, cuyo esplendor no compensó su desvío, y saca una exhortación concreta: reflejar a יהוה antes de construir, descansar, criar a los hijos de la propia casa y formar discípulos. La aljaba llena, no la casa más grande, es la que permite hablar sin vergüenza en la puerta.
+
+## Ver también
+
+- [[tehilim_126_retorno_sanidad_y_cosecha|Tehilim 126: retorno, sanidad y cosecha]]
+- [[tehilim_128_temor_trabajo_y_paz|Tehilim 128: temor, trabajo y paz]]
+- [[tehilim_121_guardian_ayuda_y_camino|Tehilim 121: guardián, ayuda y camino]]
 
 ## Créditos
 
