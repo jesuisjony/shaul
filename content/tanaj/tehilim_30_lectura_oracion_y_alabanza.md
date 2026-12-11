@@ -1,96 +1,168 @@
 ---
-title: "Tehilim 30: lectura, oración y alabanza"
-description: "Nota de lectura de Tehilim 30, organizada a partir de una clase y del texto hebreo local."
+title: "Tehilim 30: la dedicación de la casa, el foso y el lamento convertido en danza"
+description: "Estudio de Tehilim 30 como cántico: la dedicación de la casa, el que fue sacado del foso, el instante del rostro y la vida en su favor, la seguridad que no colapsa y el lamento convertido en danza para no quedar en silencio."
 date: 2026-07-27
 tags:
   - tehilim
   - tehilim_30
   - himnos
   - oracion
+  - shir
+  - janucah
 references:
   - "#tehilim_30_1"
+  - "#tehilim_30_2"
+  - "#tehilim_30_3"
+  - "#tehilim_30_4"
+  - "#tehilim_30_5"
+  - "#tehilim_30_6"
+  - "#tehilim_30_7"
+  - "#tehilim_30_8"
+  - "#tehilim_30_9"
+  - "#tehilim_30_10"
+  - "#tehilim_30_11"
+  - "#tehilim_30_12"
   - "#tehilim_30_13"
+  - "#tehilim_115_17"
+  - "#shemot_3_15"
+  - "#shemot_12_6"
+  - "#qohelet_3_3"
+  - "#yeshayahu_30_29"
+  - "#habakuk_3_18"
+  - "#apocalipsis_15_3"
+  - "#hechos_2_29"
+  - "#hechos_2_31"
+  - "#romanos_6_23"
+  - "#juan_17_5"
+  - "#lucas_10_20"
 sources:
   - "https://www.youtube.com/watch?v=CavcnRFDwoc"
   - "docs/scriptures/oe/json/psalms/30.json"
+  - "docs/scriptures/tth/json/tehilim.json"
 source_ids:
   - "youtube:CavcnRFDwoc"
-translation: "[OE]"
+translation: "[OE, TTH, Delitzsch]"
 ---
 
 # Tesis
 
-Tehilim 30 debe leerse como una unidad poética y de oración. La clase asociada ofrece una guía de estudio para el capítulo; esta nota conserva el texto hebreo local como punto de partida y distingue la exposición oral de lo que el salmo afirma explícitamente.
+Tehilim 30 se presenta como **שיר**, cántico, para la dedicación de la casa, y recorre el camino de alguien a quien יהוה sacó del foso: clamor, sanidad, vida, un instante de rostro frente a una vida de favor, una seguridad que no colapsa y un lamento convertido en danza. La clase del hermano Eric de Jesús Rodríguez Mendoza lo lee como un cántico del Mesías: David escribe, pero quien sube del Sheol y no queda en silencio es el amado. El texto local sostiene el rescate y la alabanza final; la lectura mesiánica y varias de sus claves léxicas son propuestas de la clase que esta nota prueba verso a verso.
 
 ## Alcance de la nota
 
-Esta nota canónica reúne la fuente disponible para Tehilim 30. La transcripción es automática, puede contener errores y no se emplea como cita literal. Las afirmaciones históricas, léxicas o doctrinales que excedan el texto del salmo requieren comprobación independiente.
+La fuente es una sola clase. Eric abre con el Targum de Shir Hashirim sobre los diez cánticos y advierte que, aunque la sección de cánticos empieza con Tehilim 18, no lo repite porque ya lo expuso al comentar su paralelo en la haftará; por eso pasa al 30. La transcripción automática no se cita como texto literal.
+
+En Tehilim 30 el encabezado ocupa todo el v. 1 del OE, y la TTH local no lo traduce. La TTH numera por eso un verso menos: TTH 30:1 corresponde al OE 30:2, y así hasta TTH 30:12 = OE 30:13. La hoja de comparación señala la numeración de la TTH en cada fila. La clase dedica también tiempo a temas ajenos al salmo, como la tierra plana a propósito de Yehoshúa en Guibón y la disciplina en la congregación; la nota los omite.
 
 ## Hoja de comparación
 
-| Referencia     | Texto hebreo local (OE)                           | Observación de lectura                                               |
-| -------------- | ------------------------------------------------- | -------------------------------------------------------------------- |
-| #tehilim_30_1  | מזמור שיר חנכת הבית לדוד                        | El primer verso abre la unidad y debe leerse con el resto del salmo. |
-| #tehilim_30_13 | למען יזמרך כבוד ולא ידם יהוה אלהי לעולם אודך | El verso final permite observar el cierre de la composición.         |
+| Referencia     | Texto local                                                                                                                                                                    | Función en la clase                                                                    |
+| -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------- |
+| #tehilim_30_1  | OE: **מזמור שיר חנכת הבית לדוד**; la TTH local no traduce el encabezado.                                                                                                       | Tributo, cántico, dedicación de la casa; **לדוד** leído «para el amado».               |
+| #tehilim_30_2  | OE: **ארוממך יהוה כי דליתני ולא שמחת איבי לי**; TTH 30:1: «Te exaltaré, יהוה, porque me has liberado¹⁰¹, y no hiciste alegrar por mí … mis enemigos.»                         | Sacado como del agua; los enemigos no se alegran.                                      |
+| #tehilim_30_3  | OE: **יהוה אלהי שועתי אליך ותרפאני**; TTH 30:2: «יהוה, mi Elohim, grité por ayuda a ti y me sanaste.»                                                                         | Justicia y amor entrañable; sanar como restaurar.                                      |
+| #tehilim_30_4  | OE: **יהוה העלית מן שאול נפשי חייתני מיורדי מירדי בור**; TTH 30:3: «יהוה, has hecho subir del Sheol mi ser; me hiciste vivir de … los que descienden al foso.»               | Subir del Sheol: Eric lo niega para David y lo aplica al Mesías.                       |
+| #tehilim_30_5  | OE: **זמרו ליהוה חסידיו והודו לזכר קדשו**; TTH 30:4: «¡Canten a יהוה sus benevolentes, y confiesen la memoria de su santidad!»                                               | El memorial de su santidad.                                                            |
+| #tehilim_30_6  | OE: **כי רגע באפו חיים ברצונו בערב ילין בכי ולבקר רנה**; TTH 30:5: «Porque un momento … en su nariz, … vida … en su reconciliación¹⁰²; en el atardecer pasará la noche el llanto, y por la mañana, grito de alegría.» | Un instante de su nariz, toda una vida de reconciliación; tarde y mañana.             |
+| #tehilim_30_7  | OE: **ואני אמרתי בשלוי בל אמוט לעולם**; TTH 30:6: «Y yo dije en mi tranquilidad: No seré sacudido por siempre.»                                                               | Una seguridad que no queda colapsada.                                                  |
+| #tehilim_30_8  | OE: **יהוה ברצונך העמדתה להררי עז הסתרת פניך הייתי נבהל**; TTH 30:7: «יהוה, en tu favor has hecho permanecer mi monte fuerte; escondiste tu rostro, estuve aterrorizado.»    | Montaña de poder y rostro escondido.                                                   |
+| #tehilim_30_9  | OE: **אליך יהוה אקרא ואל אדני אתחנן**; TTH 30:8: «A ti, יהוה, clamé, y a Adonai imploré favor»                                                                                | Súplica de gracia.                                                                     |
+| #tehilim_30_10 | OE: **מה בצע בדמי ברדתי אל שחת היודך עפר היגיד אמתך**; TTH 30:9: «¿Te alabará el polvo? ¿Dará a conocer tu verdad?»                                                           | Los muertos no confiesan.                                                              |
+| #tehilim_30_11 | OE: **שמע יהוה וחנני יהוה היה עזר לי**; TTH 30:10: «Escucha, יהוה, y tenme favor; יהוה, sé ayuda para mí.»                                                                    | La justicia como ayuda.                                                                |
+| #tehilim_30_12 | OE: **הפכת מספדי למחול לי פתחת שקי ותאזרני שמחה**; TTH 30:11: «Has tornado mi lamento en danza para mí»                                                                       | Lamento, saco, danza y alegría.                                                        |
+| #tehilim_30_13 | OE: **למען יזמרך כבוד ולא ידם יהוה אלהי לעולם אודך**; TTH 30:12: «a fin de que te cante honra y no calle. יהוה, Elohim mío, para siempre te confesaré.»                       | No callar es no quedar muerto; confesar en este mundo y en el venidero.                |
+| #tehilim_115_17 | OE: **לא המתים יהללו יה ולא כל ירדי דומה**; TTH: «Los muertos no alabarán a Yah, ni ninguno de los que descienden al silencio.»                                              | Paralelo que la clase cita para la muerte como silencio.                               |
+| #shemot_3_15   | OE: **זה שמי לעלם וזה זכרי לדר דר**; TTH: «Este es mi Nombre para siempre, y este mi memorial de generación en generación.»                                                   | Nombre y memorial en paralelo.                                                         |
+| #apocalipsis_15_3 | Delitzsch: **וישירו אתשירת משה עבד אלהים ושירת השה**; TTH: «Y cantaban el cántico de Moshéh, siervo de Elohim, y el cántico del Cordero»                                    | El cántico de Moshé y el cántico del Cordero.                                          |
 
-## Lectura del capítulo
+## Léxico clave
 
-El encabezado y la poesía de Tehilim 30 invitan a atender a la voz que habla, a los destinatarios nombrados y al movimiento del poema entre súplica, confianza, memoria, advertencia o alabanza. Antes de convertir una imagen en una conclusión general, conviene seguir sus paralelismos y su lugar dentro de la composición.
+| Forma            | Transliteración | Sentido normal                      | Fuerza en la clase                                                                                                     | Equivalencia                                                                                           |
+| ---------------- | --------------- | ----------------------------------- | ---------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| **(שיר)**        | shir            | canto, cántico                      | El cántico en la Torah abarca la Torah entera y, como «cántico nuevo», la Besorah.                                     | Exacta para «cántico»; la ampliación a la Torah y a la Besorah es de la clase.                         |
+| **(חנכת)**       | janukat         | dedicación, inauguración            | De **חנך**, que Eric relaciona con educar: la dedicación sería una reeducación, volver a la instrucción de Elohim.      | Pedagógica: «dedicación» es el sentido normal; «educar» es otro uso de la raíz.                        |
+| **(לדוד)**       | ledavid         | de David, para David                | Eric propone leerlo también como «para el amado», con otra vocalización de **דוד**.                                     | Pedagógica: la lectura «amado» cambia la vocalización masorética.                                      |
+| **(דליתני)**     | dilitani        | me sacaste, me levantaste           | Sacar algo del agua, extraer.                                                                                          | Aproximada: la TTH dice «me has liberado» y anota «Lit.: sacado».                                      |
+| **(ותרפאני)**    | vatirpaeni      | y me sanaste                        | Intervenir para restaurar, devolver a la condición original.                                                           | Aproximada: «restaurar» amplía «sanar».                                                                 |
+| **(נפשי)**       | nafshi          | mi ser, mi vida                     | **נפש** es garganta o cuello, y por extensión la persona entera; no «alma» separada.                                   | Aproximada: la TTH dice «mi ser».                                                                       |
+| **(לזכר)**       | lezejer         | a la memoria, al memorial           | Lo que queda de un encuentro, como un recuerdo; en paralelo con el Nombre.                                             | Exacta para «memoria»; la identificación con el Rúaj es de la clase.                                    |
+| **(באפו)**       | beapo           | en su ira; literalmente, en su nariz | La nariz que se asoma al mundo, el rostro que se presenta una vez.                                                     | Exacta para «nariz»; «ira» es el uso idiomático; «dar la cara» es la lectura de la clase.               |
+| **(ברצונו)**     | birtsono        | en su favor, en su voluntad         | Reconciliación.                                                                                                        | Aproximada: la TTH dice «reconciliación» y anota «O, favor».                                            |
+| **(בכי)**        | bejí            | llanto                              | La voz del lamento, el sollozo, no las lágrimas.                                                                       | Aproximada: el matiz sonoro es de la clase.                                                             |
+| **(רנה)**        | riná            | grito de alegría, canto             | Toda expresión de gozo, no solo gritos de júbilo.                                                                      | Aproximada.                                                                                             |
+| **(אמוט)**       | emot            | seré sacudido, vacilaré             | Quedar colapsado, como un edificio a punto de caer después de un terremoto.                                            | Aproximada: imagen pedagógica para «tambalearse».                                                       |
+| **(בדמי)**       | bedamí          | en mi sangre                        | Eric lee «en mi silencio».                                                                                             | Pedagógica: la forma es «mi sangre»; «silencio» corresponde a **ידם** del v. 13 y no a esta forma.     |
+| **(ידם)**        | yidom           | callará                             | No quedar callado es no quedar muerto.                                                                                 | Exacta para «callar»; la equivalencia con la muerte es de la clase con apoyo en #tehilim_115_17.       |
 
-La clase titulada en los créditos trabaja este capítulo. Su utilidad aquí es orientar preguntas de estudio; la nota no atribuye al texto bíblico explicaciones que dependan únicamente de una transcripción automática.
+## Un cántico para la dedicación de la casa (v. 1)
 
-## Tehilim 30:1-5: dedicación, rescate y memoria de la santidad #tehilim_30_1-5
+Eric abre con el concepto de **שיר**. Cita el Targum arameo de Shir Hashirim, que enumera diez cánticos: el de Adam (identificado con Tehilim 92), el de Moshé en el mar, el del pozo, el de Moshé al despedirse, el de Yehoshúa en Guibón, el de Devorá y Baraq, el de Janá, el de David, el de Shelomó y un décimo que cantarán los que vuelvan del exilio, que la clase une con el cántico de la noche de fiesta de #yeshayahu_30_29. De ahí pasa al «cántico nuevo» de los salmos, que para él es la Besorah. #apocalipsis_15_3 une el cántico de Moshé y el cántico del Cordero, y Eric los lee como la Torah y su cumplimiento. Esa lectura del cántico es de la clase; la cita de Apocalipsis está en el corpus.
 
-La fuente pública de Eric se titula «Tehilim/Hymnos/Salmo Chap 30». Ese marco de himno permite seguir el cambio de voz del salmo: el encabezado menciona la dedicación de la casa, pero los primeros versos describen una persona que fue levantada y sanada. «ארוממך יהוה», «te exaltaré, יהוה», aparece porque el orante puede decir «דליתני», que lo sacaste de la hondura y no dejaste que sus enemigos se alegraran sobre él.
+**מזמור שיר חנכת הבית לדוד** reúne tres ideas. **מזמור** sería un tributo de lo mejor. **הבית** es la palabra con que se designa el templo, y Eric la proyecta al primer templo, al segundo y a los creyentes como casa de Elohim. **חנכת** procede de **חנך**, que la clase relaciona con educar: Janucá sería volver a educar, y lo ilustra con la historia de los macabeos, que expulsaron a los seléucidas y restablecieron el culto. Luego plantea una dificultad: David no construyó el templo ni lo vio terminado, así que no parece natural que compusiera un himno para su dedicación. Por eso propone leer **לדוד** como «para el amado», otra vocalización de **דוד**. Con esa clave, el salmo hablaría del Mesías y de la justicia de יהוה. El texto dice «de David» y «dedicación de la casa»; la vocalización alternativa y la identificación del amado son propuestas de la clase.
 
-En los vv. 3-4 la súplica y la recuperación se expresan sin borrar el peligro: «שועתי» («clamé») y «ותרפאני» («me sanaste»), «העלית מן שאול נפשי» («subiste mi ser del Sheol») y «חייתני» («me diste vida»). **(רפא)**, _rafa_, significa sanar o restaurar; aquí su fuerza es la respuesta de יהוה al clamor, no una promesa automática de que toda enfermedad tendrá el mismo desenlace. El v. 5 llama a los fieles a cantar y dar gracias al recuerdo de su santidad, de modo que la experiencia individual se convierte en memoria comunitaria.
+## Sacado del foso: justicia, amor entrañable y sanidad (vv. 2-4)
 
-## Tehilim 30:6-10: seguridad interrumpida y nuevo clamor #tehilim_30_6-10
+Antes de seguir, Eric fija una clave. Para la clase, cuando el texto usa el Nombre **יהוה** apela al atributo de la justicia, y **אלהים** expresa el amor entrañable. Los dos atributos no se anulan: la justicia termina su trabajo y el amor entrañable hace lo demás. Lo ilustra con #romanos_6_23: la paga del pecado es muerte, la justicia; la dádiva es vida eterna, el amor. Lo explica también como un programa en el que la segunda orden solo empieza cuando la primera se ha ejecutado. Esta distribución de los nombres es de la clase y debe cotejarse con la tradición rabínica.
 
-El centro del poema contrapone ira y favor: «כי רגע באפו חיים», «un momento en su ira, vida en su favor»; por la tarde se aloja el llanto y por la mañana la canción de alegría. La clase puede presentar el salmo como una enseñanza de oración y alabanza, pero la imagen no autoriza a convertir «una noche» en calendario profético. Es poesía de contraste temporal que confiesa que el llanto no tiene la última palabra.
+**ארוממך יהוה כי דליתני** es «te exaltaré porque me sacaste»: **דליתני** sería sacar algo del agua, extraer, y la TTH anota «Lit.: sacado». Eric pregunta si David habla de sí mismo y responde que, inspirado, personifica proféticamente al Mesías. En el v. 3, **יהוה אלהי שועתי אליך ותרפאני** invoca juntos los dos nombres. **ותרפאני** recuerda a la clase el «tiempo de sanar» de #qohelet_3_3: hay un tiempo para intervenir y curar. El Mesías recibe el juicio y luego es sanado, es decir, restaurado a su condición original, como en la gloria que tenía al principio (#juan_17_5).
 
-El propio orante reconoce que su seguridad se volvió autosuficiencia: «בשלוי בל אמוט לעולם», «en mi tranquilidad dije: no seré movido jamás». Cuando יהוה ocultó su rostro, quedó turbado. El movimiento es importante: la estabilidad recibida se confundió con invulnerabilidad, y la aflicción devolvió la voz a la oración. **(שלוה)**, _shalvah_, significa tranquilidad, prosperidad o reposo; en el v. 7 nombra una condición que el orante interpretó demasiado firmemente. «Prosperidad» es aproximada; el contexto corrige cualquier lectura de que la tranquilidad sea prueba definitiva de favor.
+El v. 4 es el centro del argumento: **יהוה העלית מן שאול נפשי חייתני מיורדי מירדי בור**. **נפשי** no es un alma separada: **נפש** es la garganta, y por extensión la persona entera, como «mi boca cantará» es toda la persona que canta. Eric recuerda que Kefa dijo que el sepulcro de David está con nosotros hasta hoy (#hechos_2_29), y que David, como profeta, habló de la resurrección del Mesías, cuya vida no fue dejada en el Sheol (#hechos_2_31). Por eso la clase concluye que «me hiciste subir del Sheol» no puede aplicarse a David. Añade que el Sheol no es un inframundo de espectros sino el foso, la cisterna vacía, como aquella donde echaron a Yosef. El texto del salmo habla del Sheol y del **בור**. El OE conserva dos formas, **מיורדי** y **מירדי**, que corresponden a lo escrito y lo leído: «de entre los que descienden», como traduce la TTH, y «de mi descenso». La paráfrasis de Eric, «me diste vida después de haber bajado al foso», sigue la segunda. La aplicación exclusiva al Mesías es la lectura de la clase, apoyada en el uso que Hechos hace de otro salmo de David.
 
-Los vv. 9-10 formulan el argumento de vida ante la fosa: «מה בצע בדמי», «¿qué provecho hay en mi sangre?»; el polvo no da gracias ni anuncia la verdad. Después vuelve la petición: «שמע יהוה וחנני», oye y ten misericordia. El salmo no presenta esta pregunta como una negociación que obligue a יהוה, sino como el clamor de alguien que quiere seguir confesando su fidelidad.
+## El memorial de su santidad (v. 5)
 
-## Tehilim 30:11-13: del lamento a la alabanza sin silencio #tehilim_30_11-13
+**זמרו ליהוה חסידיו והודו לזכר קדשו** llama a los piadosos a rendir tributo y a confesar. Eric pregunta quién es el memorial de su santidad. Explica **זכר** como lo que queda después de un encuentro, como el recuerdo que uno se lleva de un viaje. Lo une con #shemot_3_15, donde «este es mi Nombre» va en paralelo con «este es mi memorial», y con el Nombre como fama o contraseña. Concluye que el memorial de su santidad es el Rúaj Hakodesh dado en el Nombre del Mesías, y que nadie puede decir que lo tiene si no confiesa ese Nombre. El paralelo de Shemot entre Nombre y memorial está en el texto; la identificación con el Rúaj es inferencia de la clase.
 
-La respuesta final se expresa en dos transformaciones: «הפכת מספדי למחול», convertiste mi lamento en danza, y «פתחת שקי ותאזרני שמחה», soltaste mi saco y me ceñiste de alegría. El cambio no niega que existió el lamento; lo recuerda como aquello que יהוה transformó. Por eso el v. 13 explica el propósito: «למען יזמרך כבוד», para que la gloria cante a יהוה y no calle.
+## Un instante de rostro, una vida de favor (vv. 6-8)
 
-**(רנן)**, _ranan_, significa gritar o cantar de alegría; el término final del salmo pertenece al campo de una alabanza audible. **(דמם)**, _damam_, significa callar, quedar quieto o cesar; su fuerza en 30:13 es el contraste entre una vida que alaba y el silencio que el rescate ha vencido. Estas formas se relacionan directamente con la dinámica del cierre; no deben convertirse en una exigencia de euforia permanente para quien todavía está en duelo.
+**כי רגע באפו חיים ברצונו** suele traducirse «un momento dura su ira». Eric observa que **אף** es la nariz. Rechaza que la imagen sea solo enojo y la lee como que יהוה «metió las narices» en el mundo, y el pecado le resultó insoportable. Como la nariz representa el rostro, añade que el Targum suele traducirla por la cara: por un instante יהוה se presentó, dio la cara, y por toda la vida es su **רצון**, que la clase entiende como reconciliación. Lo une con la muerte del Mesías una sola vez y para siempre. La TTH local respalda ambas mitades: dice «en su nariz» y «en su reconciliación», con la nota «O, favor».
+
+**בערב ילין בכי ולבקר רנה**: para Eric, **בכי** no son las lágrimas sino la voz del lamento, el sollozo, y **רנה** toda expresión de gozo, no solo gritos. **ערב**, la tarde, se asocia con la hora de morir; por eso el cordero de Pesaj se sacrificaba **בין הערבים** (#shemot_12_6). La tarde sería esta vida y la mañana el mundo venidero, acostarse y levantarse como morir y resucitar. Esta lectura escatológica es de la clase; el verso contrapone el llanto de la tarde y el canto de la mañana.
+
+**ואני אמרתי בשלוי בל אמוט לעולם**: Eric entiende **בשלוי** como la seguridad que dan las promesas de Elohim, y **אמוט** como el colapso de un edificio después de un terremoto. El Mesías recibió el golpe de la muerte, pero no iba a quedar colapsado para siempre: tenía fijados tres días y tres noches. En el v. 8, **ברצונך העמדתה להררי עז** es «en tu reconciliación me estableciste como montaña de poder». **הסתרת פניך הייתי נבהל** sería el momento en que la justicia se aparta sin misericordia y todo el peso del pecado cae sobre el Mesías. La TTH traduce **בשלוי** «en mi tranquilidad»; la lectura de la clase convierte la frase en confianza legítima en las promesas.
+
+## Los muertos no confiesan (vv. 9-11)
+
+**ואל אדני אתחנן** es súplica de gracia. **מה בצע בדמי ברדתי אל שחת** es «¿qué provecho hay en mi sangre si desciendo al foso?», pero Eric lee «¿qué provecho hay en mi silencio?». La pregunta siguiente, **היודך עפר היגיד אמתך**, le permite afirmar que la confesión solo la hace alguien vivo. Cita #tehilim_115_17: los muertos no alaban a Yah, ni los que descienden al silencio. De ahí rechaza la idea de que los muertos sigan alabando en espíritu, a propósito de Lázaro, y lee las visiones de los decapitados en Apocalipsis como futuras o figuradas. El OE dice **בדמי**, «mi sangre», y la TTH también; «silencio» corresponde a **ידם** del v. 13 y a **דומה** de #tehilim_115_17, no a esta forma. La tesis de que la muerte es silencio se sostiene en esos dos versos, no en **בדמי**.
+
+**שמע יהוה וחנני יהוה היה עזר לי** apela a la justicia como ayuda. Eric saca una aplicación: no hay que intentar que Elohim cambie de parecer para hacer lo que nosotros queremos; siempre es mejor que haga lo que tiene que hacer.
+
+## El lamento convertido en danza, para no callar (vv. 12-13)
+
+**הפכת מספדי למחול לי פתחת שקי ותאזרני שמחה**: lamento y saco, dice Eric, representan la muerte, y la danza y la alegría su vencimiento. La aplicación es «estad siempre gozosos». La tristeza llegará, pero el creyente tiene razones para alegrarse aunque le falte todo, como Javaqquq, que se alegra en יהוה cuando falta el fruto (#habakuk_3_18), y como los discípulos, a quienes el Mesías dijo que se alegraran porque sus nombres están escritos en los cielos (#lucas_10_20).
+
+El cierre explica el propósito: **למען יזמרך כבוד ולא ידם**, para que la honra cante y no calle. Eric lee «no quedar callado» como «no quedar muerto». **יהוה אלהי לעולם אודך** vuelve a reunir los dos nombres, y **לעולם** es para la clase el tiempo indefinido: confesar en este mundo, aunque falte todo, y en el venidero, donde nada faltará. El verso sostiene el contraste entre alabar y callar; la ampliación al mundo venidero es de la clase.
 
 ## Mapa de la enseñanza de Eric
 
-| Unidad textual | Observación atribuible a la clase pública | Prueba en el texto local |
-| --- | --- | --- |
-| Tehilim 30:1-5; `youtube:CavcnRFDwoc` | La sesión se presenta como himno y orienta la lectura hacia la dedicación, el clamor y la alabanza por el rescate. | Apoyo textual: el encabezado habla de «חנכת הבית» y los vv. 2-5 narran exaltación, clamor, sanidad, vida y acción de gracias. |
-| Tehilim 30:6-7; `youtube:CavcnRFDwoc` | La enseñanza conserva el contraste entre una angustia breve y una alegría que llega, junto con la advertencia contra descansar en la propia estabilidad. | Apoyo textual cualificado: el v. 6 contrasta ira, favor, llanto y canto; el v. 7 confiesa que la tranquilidad produjo una seguridad que fue corregida. |
-| Tehilim 30:8-10; `youtube:CavcnRFDwoc` | La oración vuelve cuando el rostro de יהוה se oculta; el orante pide ser oído y argumenta desde la imposibilidad del polvo de alabar. | Apoyo textual: «אליך יהוה אקרא», «שמע יהוה וחנני» y la pregunta sobre la utilidad de la sangre forman una nueva súplica. |
-| Tehilim 30:11-13; `youtube:CavcnRFDwoc` | El cierre muestra que la alabanza nace de una transformación real del lamento y no de negar la aflicción previa. | Apoyo textual: lamento, saco y silencio son convertidos en danza, alegría y canto; la finalidad explícita es no callar ante יהוה. |
+| Unidad textual   | Observación concreta de la clase                                                                                                                                                           | Tratamiento en esta nota                                                                                                                                                                   |
+| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| #tehilim_30_1    | El Targum de Shir Hashirim enumera diez cánticos; **חנכת** viene de educar y Janucá es reeducación; David no edificó el templo, así que **לדוד** se lee «para el amado».                     | **Clarificación léxica y pendiente de verificar**: el encabezado está en el OE; la lista del Targum, el sentido «educar» y la vocalización alternativa quedan como propuestas de la clase.   |
+| #tehilim_30_2-4  | **יהוה** es justicia y Elohim amor entrañable; **דליתני** es sacar del agua; **נפשי** es la persona entera; «subir del Sheol» no se aplica a David porque su sepulcro sigue con nosotros.   | **Inferencia cualificada**: la nota de la TTH respalda «sacado»; la lectura mesiánica se apoya en #hechos_2_29 y #hechos_2_31; la distribución de los nombres queda pendiente.             |
+| #tehilim_30_5    | El memorial de su santidad es lo que queda del encuentro; Nombre y memorial van juntos en #shemot_3_15; el memorial es el Rúaj dado en el Nombre.                                             | **Apoyo textual e inferencia cualificada**: el paralelo Nombre-memorial está en Shemot; la identificación con el Rúaj es de la clase.                                                      |
+| #tehilim_30_6-8  | **באפו** es la nariz que se asoma una vez; **ברצונו** es reconciliación; **בכי** es la voz del lamento; la tarde es la hora de morir; **אמוט** es colapsar como un edificio.                | **Apoyo textual y clarificación léxica**: la TTH dice «nariz» y «reconciliación»; la tarde como muerte y la mañana como mundo venidero son lecturas de la clase.                           |
+| #tehilim_30_10-13 | Eric lee **בדמי** como silencio; los muertos no confiesan, como en #tehilim_115_17; no callar es no quedar muerto; confesar en este mundo y en el venidero.                                 | **Clarificación léxica**: la forma es «mi sangre»; la tesis del silencio se apoya en **ידם** y en #tehilim_115_17, no en **בדמי**.                                                          |
 
-## Hoja léxica
+## Pendiente de verificar
 
-| Forma fuente | Transliteración | Sentido normal | Fuerza contextual | Relación |
-| --- | --- | --- | --- | --- |
-| **(חנך)** | _janak_ | dedicar, inaugurar | El encabezado sitúa el canto en la dedicación de la casa. | Directa en el encabezado; no identifica por sí sola qué edificio histórico está en vista. |
-| **(רפא)** | _rafa_ | sanar, restaurar | יהוה responde al clamor y da recuperación en 30:3. | Directa como campo; la aplicación médica universal sería una inferencia. |
-| **(שלוה)** | _shalvah_ | tranquilidad, reposo, prosperidad | La seguridad del orante se revela frágil cuando יהוה oculta su rostro. | Aproximada: «prosperidad» no agota el contraste poético. |
-| **(רנן)** | _ranan_ | cantar o gritar de alegría | La gloria canta y no calla al final del salmo. | Directa en la escena; pedagógica para describir toda experiencia de recuperación. |
-| **(דמם)** | _damam_ | callar, cesar, quedar quieto | El cierre rechaza el silencio de una vida que ya ha recibido auxilio. | Aproximada y contextual; no exige euforia continua. |
-
-La fuente pública aporta el marco de himno, mientras el texto local permite probar el recorrido completo: dedicación, rescate, seguridad quebrada, nueva súplica y alabanza. La nota conserva la enseñanza atribuible sin presentar una transcripción que no está disponible.
+- [ ] Cotejar en el Targum de Shir Hashirim 1:1 la lista de los diez cánticos tal como la resume la clase, en particular el tercero y el décimo.
+- [ ] Revisar la relación entre **חנכת** y el sentido de educar de la raíz **חנך** antes de presentar «reeducación» como dato léxico.
+- [ ] Cotejar la asignación de la justicia a **יהוה** y del amor a **אלהים** con la tradición rabínica, que suele presentar la distribución inversa (por ejemplo Bereshit Rabbah 33:3).
+- [ ] Verificar la afirmación de que el Targum traduce **אף** por «rostro» o «cara» en pasajes como este.
+- [ ] Confirmar en una edición masorética cuál de las formas **מיורדי** y **מירדי** del v. 4 es el ketiv y cuál el qere.
+- [ ] Revisar la lectura de **ערב** como hora de morir y de **בין הערבים** como su símbolo.
 
 ## Conclusión
 
-Tehilim 30 transforma el recorrido de un orante: יהוה levanta y sana, la tranquilidad humana se muestra insuficiente, el clamor vuelve cuando el rostro parece oculto, y el lamento termina convertido en danza. La sesión pública de Eric conserva el marco de himno; la secuencia local muestra que la alabanza final no borra la aflicción, sino que la recuerda como objeto de transformación.
+Tehilim 30 va del foso al canto. El que fue sacado clama, es sanado y sube del Sheol. Aprende que un instante del rostro de יהוה no pesa lo que una vida de su favor, y termina con el saco cambiado por alegría para no quedar en silencio. La lectura de Eric convierte ese recorrido en el cántico del amado que muere y resucita, y en la confesión de quienes viven por su Nombre. El texto local respalda el rescate, el contraste entre tarde y mañana, el valor de la alabanza viva y el lamento convertido en danza. La vocalización «para el amado», la clave de los nombres divinos y la lectura «silencio» en **בדמי** quedan como propuestas de la clase con su base indicada.
 
 ## Ver también
 
+- [[tehilim_29_voz_gloria_y_shalom|Tehilim 29: voz, gloria y shalom]]
+- [[tehilim_16_refugio_porcion_y_sendero_de_vida]]
 - [[tehilim_1_dos_caminos_torah_y_fruto|Tehilim 1: dos caminos, Torah y fruto]]
-- [[tehilim_2_naciones_rey_ungido_y_refugio|Tehilim 2: naciones, rey ungido y refugio]]
 
 ## Créditos
 
 - Expositor: **hermano Eric de Jesús Rodríguez Mendoza**.
-- «Tehilim/Hymnos/Salmo Chap 30» — <https://www.youtube.com/watch?v=CavcnRFDwoc> — `source_id`: `youtube:CavcnRFDwoc`.
-- Esta nota organiza y contrasta transcripciones automáticas; no las presenta como citas literales.
+- Video: [Tehilim/Hymnos/Salmo Chap 30](https://www.youtube.com/watch?v=CavcnRFDwoc) (`source_id`: `youtube:CavcnRFDwoc`).
+- Esta nota organiza y contrasta la exposición; no presenta la transcripción automática como cita literal.

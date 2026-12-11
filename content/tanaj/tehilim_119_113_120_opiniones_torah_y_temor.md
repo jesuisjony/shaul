@@ -1,6 +1,6 @@
 ---
-title: "Tehilim 119:113-120: Torah, refugio y temor reverente"
-description: "Estudio canónico de Tehilim 119:113-120 sobre rechazar opiniones humanas, esperar en la palabra, perseverar en los mandamientos y temer los juicios de יהוה."
+title: "Tehilim 119:113-117: opiniones divididas, escondite y respaldo"
+description: "Estudio de la letra Sámej de Tehilim 119 (vv. 113-117) sobre tener en menos las opiniones frente a la Torah, el escondite y el escudo, apartarse de los provocadores, el respaldo que da vida y el alimento que sostiene para perseverar."
 date: 2026-07-29
 tags:
   - tanaj
@@ -10,111 +10,159 @@ tags:
   - temor
   - eric-youtube
 references:
-  - "#tehilim_119_113-114"
-  - "#tehilim_119_115-116"
-  - "#tehilim_119_117-118"
-  - "#tehilim_119_119-120"
+  - "#tehilim_119_113"
+  - "#tehilim_119_114"
+  - "#tehilim_119_115"
+  - "#tehilim_119_116"
+  - "#tehilim_119_117"
   - "#melajim_alef_18_21"
-  - "#yeshayahu_55_8-9"
-  - "#efesios_6_16-17"
+  - "#santiago_1_8"
+  - "#tehilim_119_81"
+  - "#yeshayahu_55_8"
+  - "#1_pedro_1_23"
+  - "#mateo_4_10"
+  - "#santiago_4_7"
+  - "#vayikra_1_4"
+  - "#1_timoteo_5_22"
+  - "#tehilim_146_5"
+  - "#hebreos_11_13"
 sources:
   - "https://www.youtube.com/watch?v=hh75H_Ii_wA"
   - "docs/scriptures/oe/json/psalms/119.json"
+  - "docs/scriptures/tth/json/tehilim.json"
+  - "docs/scriptures/oe/json/ikings/18.json"
+  - "docs/scriptures/oe/json/isaiah/55.json"
+  - "docs/scriptures/oe/json/leviticus/1.json"
+  - "docs/scriptures/oe/json/psalms/146.json"
+  - "docs/scriptures/delitzsch/json/matthew.json"
+  - "docs/scriptures/delitzsch/json/james.json"
+  - "docs/scriptures/delitzsch/json/peter1.json"
+  - "docs/scriptures/delitzsch/json/timothy1.json"
+  - "docs/scriptures/delitzsch/json/hebrews.json"
 source_ids:
   - "youtube:hh75H_Ii_wA"
-translation: "[OE]"
+translation: "[OE, TTH, Delitzsch]"
 ---
 
 # Tesis
 
-Tehilim 119:113-120 enfrenta dos caminos interiores: las opiniones humanas que cambian y la Torah de יהוה que da estabilidad. En la exposición de Eric de Jesús Rodríguez Mendoza, el salmista no busca ganar debates, sino sostener una visión práctica de la voluntad divina: esconderse en la palabra, perseverar en los mandamientos, esperar ser vivificado y temer el juicio. El texto local confirma la secuencia de odio a la duplicidad, refugio, expulsión de los malhechores, esperanza, disciplina y reverencia; las asociaciones con “opinión”, filosofía o lenguaje apostólico deben conservarse como explicación atribuida, no como equivalencias automáticas.
+La letra Sámej de Tehilim 119 opone las opiniones humanas, que cambian, a la Torah, que da estabilidad. En la clase del hermano Eric de Jesús Rodríguez Mendoza, el orante tiene en menos sus propios pareceres y los ajenos, se esconde en יהוה como en un lugar fijo, se niega a entrar en los desafíos de los provocadores, pide un respaldo que le permita seguir viviendo y pide ser alimentado para no retroceder después de haber sufrido. El corpus local sostiene el núcleo léxico de esa lectura: 1 Melajim 18:21 usa la misma palabra para las «opiniones divididas», y la traducción hebrea de Delitzsch pone **סור ממני** en boca de Yehoshua frente al adversario. Las aplicaciones sobre títulos rabínicos, tentación y sufrimiento son exhortaciones de la clase y se distinguen del texto.
 
 ## Alcance de la nota
 
-La clase corresponde a la letra Samej y comienza en el v. 113. Se sigue la unidad hasta el v. 120 en el orden del salmo. Eric emplea análisis léxico y conexiones con Elías, Yesha’yahu, Yaakov y la armadura de Dios; donde la transcripción presenta una forma difícil, la nota cita la forma hebrea local y marca la interpretación como exacta, aproximada o pedagógica. No se presenta la transcripción automática como cita literal.
+La clase (parte 9 de la serie) empieza la letra Sámej en el v. 113 y se corta a mitad del v. 117, a los 41 minutos, cuando se cae la transmisión. La parte 10 retoma el v. 117 y desarrolla los vv. 118-128. Por eso esta nota estudia los vv. 113-117 y remite los vv. 118-120 a [[tehilim_119_117_128_sostener_discernir_y_temer|Tehilim 119:117-128]], que trabaja la clase siguiente. El hebreo procede del OE local y la traducción del TTH local. Tehilim 119 no tiene sobrescrito y la numeración coincide en ambos. Las marcas de tiempo son aproximadas. La transcripción automática sirve para localizar los argumentos, no como cita literal.
 
 ## Hoja de comparación
 
-| Unidad               | Texto local (OE, hebreo sin nikud)                                      | Función en la exposición                                                             |
-| -------------------- | ----------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
-| #tehilim_119_113-114 | **סעפים שנאתי ותורתך אהבתי סתרי ומגני אתה לדברך יחלתי**                 | Rechazo de pensamientos divididos; יהוה y su palabra son escondite y escudo.         |
-| #tehilim_119_115-116 | **סורו ממני מרעים ואצרה מצות אלהי סמכני כאמרתך ואחיה ואל תבישני משברי** | Separación de malhechores, obediencia, apoyo y vida sin vergüenza.                   |
-| #tehilim_119_117-118 | **סעדני ואושעה ואשעה בחקיך תמיד סלית כל שוגים מחקיך כי שקר תרמיתם**     | Perseverar en los estatutos y reconocer el destino de quienes se desvían.            |
-| #tehilim_119_119-120 | **סגים השבת כל רשעי ארץ לכן אהבתי עדתיך סמר מפחדך בשרי וממשפטיך יראתי** | יהוה desecha la escoria; el salmista ama sus testimonios y tiembla ante sus juicios. |
+| Referencia       | OE (hebreo sin nikud)                     | TTH (ES)                                                                              | Observación                                                                       |
+| ---------------- | ----------------------------------------- | ------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| #tehilim_119_113 | **סעפים שנאתי ותורתך אהבתי**              | Las divisiones he aborrecido, y tu Torah he amado.                                    | Dos verbos opuestos: שנאתי y אהבתי.                                                |
+| #tehilim_119_114 | **סתרי ומגני אתה לדברך יחלתי**            | Mi escondite y mi escudo eres Tú, a tu palabra espero.                                | לדברך יחלתי repite el final del v. 81.                                            |
+| #tehilim_119_115 | **סורו ממני מרעים ואצרה מצות אלהי**       | ¡Apártense de mí, malhechores!, y yo vigilaré los mandamientos de mi Elohim.          | La separación tiene un propósito: guardar los mandamientos.                       |
+| #tehilim_119_116 | **סמכני כאמרתך ואחיה ואל תבישני משברי**   | Sostenme conforme a tu dicho, y viviré, y no me harás avergonzar de mi esperanza.     | שבר, «esperanza», es una palabra rara en el Tanaj.                                 |
+| #tehilim_119_117 | **סעדני ואושעה ואשעה בחקיך תמיד**         | Sostenme y estaré a salvo, y obraré en tus estatutos continuamente.                   | Segundo verbo de sostén después de סמכני.                                          |
 
-## Opiniones divididas frente a una Torah estable (v. 113)
+### Textos que la clase trae a la letra Sámej
 
-Eric explica **סעפים**, _se'afim_, como pensamientos, pareceres u opiniones humanas, y destaca que el salmista los “odia” mientras ama la Torah. El sentido normal de la forma pertenece al campo de ramas, ramificaciones o pensamientos divididos; “opiniones” es una aproximación contextual que la clase justifica comparando la raíz con escenarios de división interior. El verso no manda despreciar a toda persona que piensa distinto: presenta la decisión del orante contra la duplicidad que compite con la instrucción de יהוה.
+| Referencia          | Texto local                                                                                                      | Uso en la clase                                                              |
+| ------------------- | ---------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| #melajim_alef_18_21 | OE: **עד מתי אתם פסחים על שתי הסעפים**; TTH: «¿Hasta cuándo ustedes cojearán sobre dos opiniones divididas?»     | La misma palabra de 119:113 en el desafío de Eliyáhu.                        |
+| #santiago_1_8       | Delitzsch: **איש אשר חלק לבו הפכפך הוא בכלדרכיו**                                                                | El hombre inconstante, como las olas, frente a la estabilidad de la Torah.  |
+| #tehilim_119_81     | OE: **כלתה לתשועתך נפשי לדברך יחלתי**; TTH: «a tu palabra espero»                                                | La misma expresión de 119:114.                                               |
+| #yeshayahu_55_8     | OE: **כי לא מחשבותי מחשבותיכם ולא דרכיכם דרכי**; TTH: «Porque no son mis pensamientos sus pensamientos»          | El punto de partida entre los pensamientos de יהוה y los nuestros.          |
+| #1_pedro_1_23       | Delitzsch: **כנולדים שנית לא מזרע נשחת כי אםמזרע לא ישחת**                                                        | La palabra como semilla que primero echa raíz.                               |
+| #mateo_4_10         | Delitzsch: **סור ממני השטן**; TTH: «Vete, Ha’satán»                                                               | El mismo imperativo de 119:115 en la tentación.                              |
+| #santiago_4_7       | Delitzsch: **התיצבו נגד השטן ויברח מפניכם**                                                                      | Resistir sin entrar en el juego del adversario.                              |
+| #vayikra_1_4        | OE: **וסמך ידו על ראש העלה**; TTH: «Y apoyará su mano sobre la cabeza de la ofrenda»                             | El verbo de סמכני en la imposición de manos sobre el sacrificio.             |
+| #1_timoteo_5_22     | Delitzsch: **אלתהי נבהל לסמוך ידיך עלאדם ולא תשתתף בחטאת אחרים**                                                  | Imponer las manos es compartir responsabilidad.                              |
+| #tehilim_146_5      | OE: **שברו על יהוה אלהיו**; TTH: «su esperanza junto a יהוה su Elohim»                                            | El otro uso de שבר, «esperanza», en Tehilim.                                 |
+| #hebreos_11_13      | Delitzsch: **באמונה מתו כלאלה ולא ראו אתההבטחות רק מרחוק צפו להן**                                                | Los que murieron esperando sin retroceder.                                   |
 
-Eric señala además que esta forma es excepcional y que su propuesta de “opiniones” nace de comparar sus usos relacionados, no de imponer una definición castellana al margen del verso. El texto local mantiene el paralelismo **סעפים שנאתי ותורתך אהבתי**: el objeto rechazado son los pensamientos divididos, mientras que el objeto amado es la Torah. Por eso la relación entre _se'afim_ y “opiniones” es pedagógica-aproximada, pero el contraste ético del verso es directo.
+## Tehilim 119:113: tener en menos las opiniones #tehilim_119_113
 
-La clase usa la escena de Elías en Melajim Alef 18:21 —cojear entre dos opiniones— para explicar que el problema es una mente partida que no se traduce en obediencia coherente. Esa conexión es canónica y pedagógica: ayuda a iluminar “pensamientos divididos”, pero Elías no es una traducción de _se'afim_. Eric insiste además en que amar no es una emoción romántica, sino transmisión práctica de la voluntad divina. El verbo **אהב**, _ahav_, normalmente significa amar; aquí su fuerza se ve en el contraste con “odiar” y en la relación con la Torah, pero reducir toda forma de amor a acción sería una definición demasiado estrecha.
+Eric empieza con **סעפים** y advierte que esa forma aparece una sola vez en la Biblia y que su sentido se discute (00:00:00–00:01:00). Después de confrontar comentaristas concluye que designa los pensamientos u opiniones humanas. Observa además que la palabra «opinión» no aparece como tal en el Tanaj, pero que los escenarios donde aparece la raíz la hacen un buen equivalente (00:01:00–00:02:00). El TTH traduce «Las divisiones».
 
-## Escondite, escudo y expectativa (v. 114)
+El corpus local apoya la propuesta en su punto decisivo. Eric cita a Eliyáhu, que pregunta al pueblo hasta cuándo cojeará entre dos opiniones (00:04:01–00:05:02). #melajim_alef_18_21 dice **שתי הסעפים**, y el TTH lo traduce «dos opiniones divididas». La palabra de 119:113 y la de Eliyáhu comparten la raíz סעף y el sentido de pensamientos partidos. «Opiniones» es entonces una aproximación sostenida por el uso paralelo, no una definición impuesta al verso.
 
-El salmista pasa del rechazo a la seguridad: “Tú eres mi escondite y mi escudo; en tu palabra espero”. **סתר**, _seter_, significa escondite, secreto o lugar oculto. Eric lo presenta como el lugar fijo al que se vuelve para estar seguro. **מגן**, _magen_, es escudo; la imagen exige protección recibida, no una fe fabricada por el individuo. La correspondencia de “escondite” y “escudo” con el hebreo es exacta.
+Sobre **שנאתי** Eric repite su explicación del verbo שנא: no es odio emocional sino «amar menos» o tener en menos, y traduce «he tenido en menos las opiniones» (00:02:00–00:03:00). **אהבתי** es para él la transmisión práctica de la voluntad divina, no un sentimiento. Así el verso opone opiniones subjetivas, propias o ajenas, a la Torah como verdad objetiva. Eric describe la Torah como la visión o la «filosofía» de יהוה, en el sentido moderno de los ideales de una empresa (00:03:00–00:04:01). El TTH dice «he aborrecido», de modo que «tener en menos» es una clarificación pedagógica de la clase, no la traducción del verbo.
 
-El verbo **יחל**, _yajal_, significa esperar, aguardar o tener esperanza. Eric conecta “a tu palabra está mi expectativa” con otros pasajes donde la vida se consume esperando la salvación. La relación entre palabra y estabilidad es contextual directa: el objeto de la espera está nombrado. Yesha’yahu 55:8-9 puede ampliar la distancia entre pensamientos humanos y caminos de יהוה, pero la clase no debe presentarse como si el v. 114 definiera por sí solo una doctrina completa sobre la mente humana.
+La aplicación se apoya en el hombre de doble ánimo, inconstante en todos sus caminos, como las olas del mar (00:05:02). #santiago_1_8 dice en Delitzsch **חלק לבו הפכפך הוא בכלדרכיו**. Eric resume la idea en una frase: no se trata de tener la razón sino de sostener la razón, entendida como la forma de ver las cosas (00:05:02–00:06:02). Quien se arraiga en la Torah se va distinguiendo de su entorno. La santidad es entonces distinción, y se ve en el temor manifestado en la práctica (00:06:02–00:07:03).
 
-## Apartarse para guardar y pedir vida (vv. 115-116)
+## Tehilim 119:114: escondite fijo y palabra esperada #tehilim_119_114
 
-“Apártense de mí, malhechores” no es una invitación a la violencia, sino una separación verbal para que el orante pueda guardar los mandamientos de su Dios. **סור**, _sur_, significa apartarse, retirarse o desviarse. En el v. 115 su fuerza es pedir distancia de quienes obstaculizan la obediencia; en otras unidades del salmo puede describir el desvío del camino. Eric convierte la separación en una disciplina comunitaria: no dejar que opiniones inestables dicten la práctica.
+**סתרי** viene de סתר, «escondite, lugar secreto», y **ומגני** es «mi escudo» (00:07:03–00:08:04). Eric señala que **לדברך יחלתי** repite exactamente el final de #tehilim_119_81, donde el ser se consume esperando la salvación (00:08:04). El corpus lo confirma, pues 119:81 termina con las mismas dos palabras. El giro, según la clase, es que el orante que se sentía acabado entiende ahora que la Torah lo preserva.
 
-En el v. 116, **סמך**, _samakh_, significa sostener, apoyar o afirmar. La oración “sostenme conforme a tu palabra y viviré” vincula vida con apoyo divino, no con autosuficiencia moral. Eric relaciona la petición con la esperanza de no quedar avergonzado. La forma **בוש**, _bosh_, significa avergonzarse o quedar defraudado; la correspondencia es directa, mientras que la aplicación a toda crisis de fe es pastoral.
+Eric lo une a #yeshayahu_55_8, «mis pensamientos no son sus pensamientos», como punto de partida entre יהוה y nosotros. La palabra va formando en el creyente una semilla que primero echa raíz y luego hojas (00:08:04–00:10:06). La imagen procede de #1_pedro_1_23, nacidos de semilla incorruptible, que Delitzsch traduce **מזרע לא ישחת**. El desarrollo botánico, raíz antes que hoja, es una ilustración de la clase.
 
-## Perseverancia, juicio y falsedad (vv. 117-119)
+El escondite es para Eric un lugar fijo al que siempre se vuelve. Recuerda que la literatura judía posterior llama a Dios HaMakom (המקום), «el Lugar», porque sigue existiendo cuando todo lo demás deja de existir, y cita el himno litúrgico Adón Olam (00:10:06–00:12:09). Ninguno de los dos aparece en este verso: son aportes externos que quedan pendientes de localizar. Las aplicaciones siguientes también son exhortaciones de la clase. La pandemia de entonces le sirve de ejemplo de amenaza a la estabilidad. Yosef huye de la mujer de Potifar con la verdad por delante, y los amigos de Daniel rehúsan la «lógica» de postrarse un momento. Las opiniones humanas, dice, siempre ofrecen la salida cómoda (00:12:09–00:18:18). Concluye que el creyente no busca padecer, pero si padece, que sea por el Mashíaj y no por otra causa (00:18:18–00:19:20).
 
-Eric lee “sostenme y seré salvo” como una respuesta a quienes abandonan el camino porque han padecido. La clase insiste en que haber sido rescatado no es motivo para regresar a la destrucción, sino para perseverar en los estatutos. **סעד**, _sa'ad_, significa sostener, apoyar o mantener; **ישועה**, _yeshuah_, significa salvación o liberación. El vínculo entre sostén y salvación es textual en la petición; la idea de que el rescate obliga a perseverar es inferencia pastoral coherente con el imperativo de guardar.
+## Tehilim 119:115: apartarse de los provocadores #tehilim_119_115
 
-El v. 118 dice que יהוה “desprecia” o “allana” a todos los que se desvían de sus estatutos, porque su engaño es falsedad. Eric llama la atención sobre la imagen fuerte de una calzada que aplasta, y la conecta con **סלה**, _salah_, cuya fuerza en este contexto no debe reducirse sin más a una emoción de desprecio. La forma exacta y la variante de traducción requieren cautela. Lo comprobable es el contraste: quienes se apartan de los estatutos quedan bajo juicio, y su **תרמית**, _tarmit_, es engaño o fraude.
+Eric observa que **סורו ממני** es el mismo imperativo que usó Yehoshua cuando el adversario lo desafió a convertir piedras en pan (00:19:20–00:20:20). #mateo_4_10 dice en Delitzsch **סור ממני השטן**, de modo que la coincidencia es exacta en esa traducción hebrea. La enseñanza de la clase es no entrar en el juego del adversario, ni siquiera cuando se podría ganar. Eliyáhu fue quien inició el desafío con los profetas de Baal, no ellos, y Yehoshua negó a los fariseos la señal que pedían, salvo la de Yonáh (00:20:20–00:22:22).
 
-En el v. 119 la “escoria” de toda la tierra es desechada. **סגים**, _sigim_, son escorias o impurezas metálicas; **שבת**, _shavat_, puede expresar quitar, hacer cesar o eliminar. Eric usa la metáfora para describir cómo la lógica humana y el amor fingido se separan de la palabra de יהוה: no toda opinión es una escoria, sino lo que corrompe y pretende pasar por fidelidad. El salmista responde: “por eso amo tus testimonios”. El juicio no termina en cinismo; purifica el objeto del amor.
+Por eso Eric lee **מרעים** en este contexto no solo como delincuentes, sino como quienes ponen desafíos de lógica, pruebas y demostraciones que tocan el ego. La respuesta es quedarse bajo el escudo y resistir, y el adversario es el que huye (00:22:22–00:23:22). #santiago_4_7 dice en Delitzsch **התיצבו נגד השטן ויברח מפניכם**. El TTH traduce «malhechores», de modo que «provocadores» es una contextualización de la clase.
 
-## Carne que tiembla ante el juicio (v. 120)
+**ואצרה** es para Eric «preservaré», del verbo נצר. Preservar significa seguir guardando un mandamiento aunque todavía no se entienda para qué es. Quien lo llame fe ciega está repitiendo, dice, otra opinión humana (00:23:22–00:25:23). El TTH dice «vigilaré», que conserva el sentido de custodia.
 
-El último verso de la unidad dice: “Mi carne se eriza de tu temor, y de tus juicios tengo miedo”. **סמר**, _samar_, significa erizarse, ponerse de punta o estremecerse; la imagen es corporal y no una mera idea abstracta. **פחד**, _pachad_, es temor, terror o reverencia ante algo imponente. Eric explica que el temor de יהוה no es pánico sin dirección: nace de reconocer sus juicios y produce una conducta estable. Esa aplicación ética se ajusta al movimiento del salmo, aunque la palabra por sí sola tiene un campo más amplio.
+## Tehilim 119:116: respaldo que da vida y esperanza que no avergüenza #tehilim_119_116
 
-El cierre corrige dos extremos. La Torah no es opinión privada, pero el temor tampoco es una excusa para abandonar la relación con יהוה. El salmista ama testimonios precisamente después de ver que la escoria es removida. Efesios 6:16-17 puede conectar el escudo y la palabra con la armadura apostólica; esa relación es canónica y pedagógica, no una identificación literal entre el salmo y la carta.
+Eric señala que **סמכני** se pronuncia con o aunque se escribe con qamats, y explica que סמך significa recostar o apoyar el peso (00:25:23–00:26:23). De ahí viene, en su explicación, la semijá (סמיכה), la imposición de manos. Su base es el sacrificio: quien ofrecía apoyaba las manos sobre la cabeza del animal (00:26:23–00:27:24). #vayikra_1_4 dice **וסמך ידו על ראש העלה**. Pablo advierte a Timoteo que no imponga las manos con ligereza para no participar de pecados ajenos (00:27:24–00:28:26), y #1_timoteo_5_22 usa en Delitzsch **לסמוך ידיך**. El verbo es el mismo en los tres textos. La traducción «dame respaldo», que transfiere autoridad, es la aplicación de la clase. El TTH dice «Sostenme».
+
+La clase abre aquí un paréntesis largo sobre la ordenación rabínica (00:28:26–00:31:32). Según Eric, ningún creyente en Yehoshua tiene hoy una semijá rabínica formal. El título de rabino es académico, se obtiene en una yeshivá en cinco o seis años, y en su forma actual data de la época del Talmud de Babilonia. Llamar «rabino» a Yehoshua en ese sentido moderno sería un anacronismo (00:33:35–00:35:40). Estas afirmaciones históricas no se derivan del salmo y quedan pendientes de verificar.
+
+Volviendo al verso, **כאמרתך ואחיה** une el respaldo con la vida: el mandato general de la Torah es la vida y la comunión con יהוה (00:31:32–00:32:35). Eric cita Tehilim 124, «si no fuera porque יהוה estuvo con nosotros», como ejemplo de esa dependencia. Sobre **משברי** dice que שבר, «esperanza», aparece solo unas dos veces en la Biblia. Los comentaristas coinciden en el sentido, pero él todavía no lo distingue de las otras palabras de esperanza (00:32:35–00:33:35). El corpus local muestra el otro uso en #tehilim_146_5, **שברו על יהוה אלהיו**, que el TTH traduce «su esperanza». El recuento exacto de apariciones queda pendiente.
+
+## Tehilim 119:117: alimento para seguir #tehilim_119_117
+
+**סעדני** es para Eric un verbo emparentado con el árabe. Aprovecha para corregir a quienes ven el hebreo como una lengua que no es de este mundo: el hebreo bíblico evolucionó como cualquier idioma y contiene palabras acadias, egipcias, ugaríticas, sumerias y árabes (00:35:40–00:36:40). De la raíz סעד vienen, según él, סעודה, «comida», y la palabra moderna para restaurante. Así parafrasea el verso como «sé tú mi alimento para que yo sea salvo» (00:36:40–00:37:41). El TTH dice «Sostenme». La relación con סעודה es una conexión léxica de la clase que no está en el verso y queda pendiente de cotejo.
+
+**ואושעה** es para Eric refugiarse: al orante le faltan fuerzas para llegar al escondite huyendo de las opiniones y las provocaciones, y pide ser sostenido allí (00:37:41–00:38:42). Insiste en perseverar hasta el final aunque la espera se alargue, recordando de nuevo el v. 81. Recuerda también a los patriarcas, que murieron sin recibir lo prometido y lo saludaron de lejos (00:38:42–00:39:44). #hebreos_11_13 dice eso en Delitzsch. Una persona del mundo, perseguida por su camino, lo abandonaría; el creyente no (00:39:44–00:41:21). La transmisión se corta en este punto. La segunda mitad del v. 117, **ואשעה בחקיך תמיד**, y los vv. 118-120 se desarrollan en la clase siguiente.
 
 ## Hoja léxica
 
-| Forma fuente | Transliteración | Sentido normal                     | Fuerza contextual y relación                                               |
-| ------------ | --------------- | ---------------------------------- | -------------------------------------------------------------------------- |
-| **(סעפים)**  | _se'afim_       | ramas, pensamientos divididos      | “Opiniones” es aproximación contextual; el salmista rechaza duplicidad.    |
-| **(תורה)**   | _torah_         | instrucción, enseñanza, Torah      | Visión y práctica recibidas de יהוה; “doctrina” es aproximación.           |
-| **(אהב)**    | _ahav_          | amar                               | Amor mostrado en apego y obediencia; no equivale exclusivamente a emoción. |
-| **(סתר)**    | _seter_         | escondite, secreto                 | יהוה como lugar de refugio; exacta en v. 114.                              |
-| **(מגן)**    | _magen_         | escudo                             | Protección divina; exacta, conexión con Efesios pedagógica.                |
-| **(יחל)**    | _yajal_         | esperar, aguardar, tener esperanza | La palabra de יהוה es objeto de expectativa; exacta.                       |
-| **(סמך)**    | _samakh_        | sostener, apoyar                   | Petición de apoyo que conduce a vida; contextual directa.                  |
-| **(סגים)**   | _sigim_         | escorias, impurezas                | Imagen de lo que יהוה desecha; exacta, aplicación moral ampliada.          |
-| **(סמר)**    | _samar_         | erizarse, estremecerse             | Temor corporal ante los juicios; exacta en la imagen.                      |
+| Forma (verso)          | Transliteración | Raíz  | Sentido normal                    | Fuerza en la clase                                       | Correspondencia                                                                                   |
+| ---------------------- | --------------- | ----- | --------------------------------- | -------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
+| **(סעפים)** 119:113    | seafim          | סעף   | divisiones, pensamientos partidos | Opiniones humanas, propias o ajenas.                     | Aproximada, con apoyo en **הסעפים** de 1 Melajim 18:21 («opiniones divididas» en el TTH).          |
+| **(שנאתי)** 119:113    | saneti          | שנא   | he aborrecido                     | He tenido en menos.                                      | Pedagógica; el TTH dice «he aborrecido».                                                          |
+| **(אהבתי)** 119:113    | ahavti          | אהב   | he amado                          | Transmisión práctica de la voluntad divina.              | Pedagógica como definición del amor.                                                              |
+| **(סתרי)** 119:114     | sitrí           | סתר   | mi escondite                      | Lugar fijo al que se vuelve.                             | Exacta; el TTH dice «Mi escondite».                                                               |
+| **(יחלתי)** 119:114    | yijalti         | יחל   | he esperado                       | Expectativa puesta en la palabra.                        | Exacta; repite 119:81.                                                                            |
+| **(סורו)** 119:115     | suru            | סור   | apártense                         | Negarse a los desafíos del adversario.                   | Exacta; Delitzsch usa **סור ממני** en Mateo 4:10.                                                 |
+| **(מרעים)** 119:115    | mereim          | רעע   | malhechores                       | Provocadores que desafían con lógicas.                   | Aproximada; contextualización de la clase.                                                        |
+| **(ואצרה)** 119:115    | veetsrá         | נצר   | y guardaré, vigilaré              | Preservar aunque no se entienda.                         | Aproximada; el TTH dice «vigilaré».                                                               |
+| **(סמכני)** 119:116    | somjeni         | סמך   | sostenme                          | Dame respaldo, como la imposición de manos.              | Exacta en la raíz que comparte con **וסמך** de Vayikra 1:4; la transferencia de autoridad es pedagógica. |
+| **(משברי)** 119:116    | misivrí         | שבר   | de mi esperanza                   | Palabra rara de esperanza.                               | Exacta; el TTH dice «de mi esperanza». Se repite en **שברו** de Tehilim 146:5.                    |
+| **(סעדני)** 119:117    | saadeni         | סעד   | sostenme                          | Sé tú mi alimento.                                       | Pedagógica; la relación con סעודה queda pendiente.                                                |
+| **(ואושעה)** 119:117   | veivashea       | ישע   | y estaré a salvo                  | Llegar al refugio.                                       | Aproximada; el TTH dice «estaré a salvo».                                                         |
 
 ## Mapa de la enseñanza de Eric
 
-- **119:113:** Eric explica _se'afim_ como opiniones o pensamientos humanos divididos, en contraste con una Torah que da estabilidad práctica. **Tratamiento:** la división y el amor a la instrucción tienen apoyo textual; “opiniones” es aproximación léxica calificada.
-- **119:114:** la clase presenta a יהוה y su palabra como escondite, escudo y expectativa, y relaciona la estabilidad con una semilla que echa raíces. **Tratamiento:** refugio, escudo y esperanza son textuales; la imagen de la semilla es aplicación pedagógica.
-- **119:115-116:** Eric une apartarse de malhechores, guardar mandamientos, ser sostenido y vivir sin vergüenza. **Tratamiento:** la secuencia verbal recibe apoyo local; la ética comunitaria y la perseverancia son inferencias atribuibles.
-- **119:117-118:** la exposición rechaza abandonar el camino por causa del sufrimiento y explica el juicio contra quienes se desvían mediante la imagen de una calzada que aplasta. **Tratamiento:** sostén, vida y juicio son textuales; la interpretación precisa de la forma difícil de v. 118 queda pendiente.
-- **119:119-120:** Eric compara a los impíos con escoria y entiende el estremecimiento como temor reverente que produce práctica coherente. **Tratamiento:** escoria, testimonios y temor tienen apoyo directo; la aplicación contra el amor fingido y la inconstancia es pastoral.
-
-## Conexiones principales
-
-- #melajim_alef_18_21 ayuda a iluminar la división entre dos opiniones, pero no sustituye el análisis de **סעפים**.
-- #yeshayahu_55_8-9 amplía el contraste entre pensamientos humanos y caminos de יהוה.
-- #efesios_6_16-17 permite una conexión apostólica entre escudo, salvación y palabra; la relación es pedagógica.
-- La secuencia refugio, sostén, vida, escoria y temor muestra que esperar en la palabra produce una forma de obediencia, no solo consuelo interior.
+| Unidad y fuente | Observación concreta de la clase | Tratamiento |
+| --- | --- | --- |
+| #tehilim_119_113; `youtube:hh75H_Ii_wA`, 00:00:00–00:07:03 | סעפים es una forma única y significa «opiniones». Eliyáhu reprocha cojear entre dos. שנאתי es «tener en menos». No se trata de tener la razón sino de sostenerla. | **Apoyo textual**: 1 Melajim 18:21 usa הסעפים y el TTH dice «opiniones divididas». **Clarificación léxica** de שנא. |
+| #tehilim_119_114; 00:07:03–00:19:20 | Escondite y escudo; לדברך יחלתי repite el v. 81. La palabra es semilla que echa raíz. Dios como «el Lugar» y Adón Olam. Yosef y los amigos de Daniel. | **Apoyo textual** para 119:81 y Yeshayahu 55:8. המקום y Adón Olam quedan **pendientes de verificar**. Los ejemplos son exhortación de la clase. |
+| #tehilim_119_115; 00:19:20–00:25:23 | סורו ממני es lo que Yehoshua dijo al adversario. Los מרעים son los que desafían. ואצרה es preservar sin entender. | **Apoyo textual**: Delitzsch de Mateo 4:10 dice סור ממני. «Provocadores» es **inferencia cualificada**. |
+| #tehilim_119_116; 00:25:23–00:35:40 | סמכני comparte raíz con la imposición de manos (Vayikra, Timoteo). Paréntesis sobre la semijá rabínica. La palabra de משברי aparece unas dos veces. | **Clarificación léxica**: la raíz סמך está en Vayikra 1:4 y en Delitzsch de 1 Timoteo 5:22; שבר está en Tehilim 146:5. La historia del título rabínico queda **pendiente de verificar**. |
+| #tehilim_119_117; 00:35:40–00:41:21 | El verbo de סעדני tiene origen árabe y de él viene la palabra para «comida». «Sé tú mi alimento». Perseverar como los patriarcas. | La etimología queda **pendiente de verificar**. **Apoyo textual** en Hebreos 11:13. La clase se corta a mitad del verso. |
 
 ## Pendiente de verificar
 
-- [ ] Cotejar léxicos y versiones antiguas para la forma difícil de 119:118 y distinguir con precisión “desprecias”, “allanas” o “desechas”.
-- [ ] Verificar la propuesta de traducir **סעפים** como “opiniones” frente a “pensamientos divididos” en comentarios hebreos.
-- [ ] Localizar la referencia exacta de la literatura judía posterior que la clase relaciona con “el lugar” y no usarla como definición bíblica del v. 114.
-- [ ] Revisar las conexiones mencionadas con Yaakov y la armadura de Dios sin convertir ecos apostólicos en citas directas del salmo.
+- [ ] Confirmar en una concordancia que la forma סעפים aparece una sola vez y comparar con סעף en 1 Melajim 18:21.
+- [ ] Localizar el uso de המקום como nombre de Dios en la literatura rabínica y la explicación que da la clase.
+- [ ] Verificar las afirmaciones históricas sobre la semijá rabínica: duración de los estudios, título académico y origen del título en la época del Talmud de Babilonia.
+- [ ] Contar las apariciones de שבר con el sentido de «esperanza» en el Tanaj.
+- [ ] Cotejar en léxicos la relación de סעד con el árabe y con סעודה.
+- [ ] Revisar el recuento de préstamos acadios, egipcios, ugaríticos, sumerios y árabes que la clase atribuye al hebreo bíblico.
 
 ## Conclusión
 
-Tehilim 119:113-120 no presenta una espiritualidad de opiniones intercambiables. El salmista rechaza la duplicidad, ama la Torah, se esconde en יהוה, espera su palabra, pide sostén para vivir y tiembla ante sus juicios. Eric acierta al insistir en que la verdad debe sostenerse y practicarse, no solo defenderse en un debate. El texto añade el orden de esa madurez: separación de la maldad, dependencia, perseverancia, purificación y temor reverente.
+La letra Sámej no presenta una espiritualidad de opiniones intercambiables. El orante tiene en menos las divisiones y ama la Torah. Se esconde en יהוה, aparta de sí a quienes lo desafían, pide respaldo para seguir viviendo y pide ser sostenido para no retroceder. La clase de Eric encuentra en el corpus apoyos concretos: Eliyáhu y las dos opiniones, el סור ממני de Yehoshua y la imposición de manos de Vayikra y Timoteo. Sus aplicaciones sobre títulos, tentación y sufrimiento quedan como exhortación atribuida.
+
+## Ver también
+
+- [[tehilim_119_117_128_sostener_discernir_y_temer|Tehilim 119:117-128]], para los vv. 118-120 (la escoria, el temor y los juicios) según la clase siguiente.
+- [[tehilim_119_81_88_esperanza_y_palabra|Tehilim 119:81-88: esperanza y palabra]]
+- [[tehilim_119_torah_palabra_y_camino|Tehilim 119: Torah, palabra y camino]]
 
 ## Créditos
 

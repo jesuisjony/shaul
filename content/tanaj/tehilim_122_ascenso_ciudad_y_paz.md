@@ -1,6 +1,6 @@
 ---
 title: "Tehilim 122: ascenso, ciudad unida y paz de Jerusalén"
-description: "Estudio desarrollado de Tehilim 122 sobre los cánticos de los ascensos, la alegría de ir a la casa de יהוה, la ciudad entretejida y la búsqueda de paz para Jerusalén."
+description: "Estudio de Tehilim 122 sobre la alegría de ir a la casa de יהוה, los pies detenidos en las puertas, la ciudad compuesta de asociados, las varas de Yah, los tronos para el debido proceso y la paz que se pide para la casa de יהוה."
 date: 2026-07-28
 tags:
   - tehilim
@@ -10,102 +10,146 @@ tags:
   - comunidad
   - escatologia
 references:
-  - "#tehilim_122_1-2"
-  - "#tehilim_122_3-5"
+  - "#tehilim_122_1"
+  - "#tehilim_122_2"
+  - "#tehilim_122_3"
+  - "#tehilim_122_4"
+  - "#tehilim_122_4-5"
+  - "#tehilim_122_5"
+  - "#tehilim_122_6"
   - "#tehilim_122_6-9"
-  - "#hebreos_12_22"
+  - "#tehilim_122_7"
+  - "#tehilim_122_8"
+  - "#tehilim_122_9"
+  - "#tehilim_118_20"
+  - "#juan_10_7"
   - "#galatas_4_26"
+  - "#hebreos_12_22"
+  - "#hebreos_12_27"
+  - "#lucas_21_20"
+  - "#bereshit_49_10"
+  - "#bamidbar_17_23"
+  - "#yejezkel_37_17"
+  - "#bamidbar_26_7"
+  - "#shemuel_bet_5_1-5"
+  - "#hechos_1_6"
+  - "#mateo_19_28"
+  - "#juan_14_27"
+  - "#1_pedro_2_5"
+  - "#galatas_6_10"
 sources:
   - "https://www.youtube.com/watch?v=rQhkkbIootg"
   - "docs/scriptures/oe/json/psalms/122.json"
+  - "docs/scriptures/tth/json/tehilim.json"
 source_ids:
   - "youtube:rQhkkbIootg"
-translation: "[OE]"
+translation: "[OE, TTH]"
 ---
 
 # Tesis
 
-Tehilim 122 presenta la subida a Jerusalén como alegría compartida, estabilidad en las puertas, unidad de una ciudad edificada y búsqueda deliberada de paz. Eric desarrolla dos tensiones que el poema deja abiertas: David aparece asociado a los cánticos de los ascensos aunque el templo y sus escaleras fueron construidos después de su vida, y el hebreo permite que la expectativa de «iremos» se escuche con más de una temporalidad. Su lectura lleva la Jerusalén edificada hacia la Jerusalén de arriba y advierte contra convertir el nombre de Israel o una política moderna en un objeto de confianza automática. La nota conserva esa lectura atribuida y la prueba contra cada verso.
+Tehilim 122 presenta la subida a la casa de יהוה como alegría compartida, pies detenidos en las puertas, una ciudad compuesta de asociados, tronos para juicio y una paz que se pide por los hermanos y por la casa de יהוה. La clase del hermano Eric de Jesús Rodríguez Mendoza parte de una tensión: el salmo lleva el nombre de David, pero el templo no existía en sus días. Por eso lo lee como visión profética, deja abierta la temporalidad de los verbos y orienta la ciudad hacia la Jerusalén de arriba, las doce varas reunidas por el Mesías y la casa de יהוה formada por sus hijos. El texto local sostiene la alegría, las puertas, la ciudad unida, la subida de las tribus, los tronos de la casa de David y la búsqueda de paz; la lectura escatológica, la crítica política y las etimologías se conservan como proposiciones de la clase.
 
 ## Alcance de la nota
 
-Se recorren los nueve versos en orden. Eric explica que los quince cánticos de los ascensos pudieron entonarse al subir por las escaleras entre el patio de las mujeres y el atrio de Israel; esa práctica cultual es contexto histórico de su exposición, no una afirmación explícita de cada verso. También compara la puerta de Tehilim 122 con la puerta de las ovejas en Yojanan 10, la Jerusalén de arriba de Gálatas 4 y la ciudad inconmovible de Hebreos 12. Son conexiones canónicas, no sustitutos del texto local. La transcripción automática se usa para atribución y orientación; no se presenta como cita literal.
+Se recorren los nueve versos en orden y se contrastan con el hebreo de OE y la TTH local. El rótulo forma parte del v. 1 de OE; la TTH local no lo traduce, pero la numeración coincide. Las conexiones con Yojanan, Gálatas, Hebreos, Mateo y Kefa son conexiones de la clase, no traducciones del salmo. La transcripción automática sirve para atribuir, no como cita literal.
 
 ## Hoja de comparación
 
-| Unidad textual   | Texto hebreo local normalizado                                                                              | Movimiento del poema                                                                   |
-| ---------------- | ----------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
-| #tehilim_122_1-2 | שיר המעלות לדוד שמחתי באמרים לי בית יהוה נלך; עומדות היו רגלינו בשעריך ירושלם                               | La invitación a subir produce alegría y pies firmes en las puertas.                    |
-| #tehilim_122_3-5 | ירושלם הבנויה כעיר שחברה לה יחדו; ששם עלו שבטים שבטי יה עדות לישראל; כי שמה ישבו כסאות למשפט כסאות לבית דוד | Jerusalén aparece edificada, unida, poblada por las tribus y ordenada para juicio.     |
-| #tehilim_122_6-7 | שאלו שלום ירושלם ישליו אוהביך; יהי שלום בחילך שלוה בארמנותיך                                                | El pueblo debe pedir paz y bienestar para la ciudad.                                   |
-| #tehilim_122_8-9 | למען אחי ורעי אדברה נא שלום בך; למען בית יהוה אלהינו אבקשה טוב לך                                           | La paz se busca por los hermanos y por la casa de יהוה, no por nacionalismo abstracto. |
+| Referencia     | Hebreo (OE, sin nikud)                                | TTH (ES)                                                                                                        | Observación                                                                                         |
+| -------------- | ----------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| #tehilim_122_1 | **שיר המעלות לדוד שמחתי באמרים לי בית יהוה נלך**        | Me alegré cuando me dijeron: A la casa de יהוה iremos.                                                          | El rótulo, con **לדוד**, está en OE y no en la TTH local.                                           |
+| #tehilim_122_2 | **עמדות היו רגלינו בשעריך ירושלם**                      | Parados están nuestros pies en tus puertas, Yerushaláim.                                                        | OE escribe **עמדות**, sin vav; participio con **היו**.                                              |
+| #tehilim_122_3 | **ירושלם הבנויה כעיר שחברה לה יחדו**                     | Yerushaláim, la edificada como ciudad cuya comunión es a una;                                                   | La TTH ya traduce **שחברה** con «comunión».                                                         |
+| #tehilim_122_4 | **ששם עלו שבטים שבטי יה עדות לישראל להדות לשם יהוה**     | donde suben las tribus, las tribus de Yah, para testimonio de Israel, para confesar al Nombre de יהוה.          | **שבטים** es la palabra que Eric quiere traducir «varas».                                           |
+| #tehilim_122_5 | **כי שמה ישבו כסאות למשפט כסאות לבית דויד**              | Porque allí se asentaron tronos para juicio, tronos de la casa de David.                                        | Aquí OE escribe **דויד**, con yod; en el v. 1, **לדוד**.                                            |
+| #tehilim_122_6 | **שאלו שלום ירושלם ישליו אהביך**                         | Pidan la plenitud de Yerushaláim. Estarán seguros los que te aman.                                              | **אהביך** se dirige a Jerusalén en femenino.                                                        |
+| #tehilim_122_7 | **יהי שלום בחילך שלוה בארמנותיך**                        | Habrá plenitud en tus murallas, seguridad en tus palacios.                                                      | Paralelismo de **שלום** y **שלוה**.                                                                 |
+| #tehilim_122_8 | **למען אחי ורעי אדברה נא שלום בך**                       | Por causa de mis hermanos y mis compañeros, pueda yo hablar: Plenitud haya en ti.                               | Primer motivo: hermanos y compañeros.                                                               |
+| #tehilim_122_9 | **למען בית יהוה אלהינו אבקשה טוב לך**                    | Por causa de la casa de יהוה, nuestro Elohim, buscaré el bien para ti.                                          | Segundo motivo: la casa de יהוה.                                                                    |
 
-## 122:1-2: alegría de subir y la tensión de los tiempos #tehilim_122_1-2
+## Léxico clave
 
-El título **שיר המעלות** (_shir hamaalot_) significa «cántico de los ascensos» o «cántico de las subidas». Eric explica que la colección comprende quince himnos que se asociaban con el ascenso por las escaleras del templo. Ese dato ayuda a imaginar el movimiento litúrgico, pero el encabezado no describe por sí solo todo el rito. **מעלות** (_maalot_) tiene el sentido normal de «ascensos, escalones o subidas»; su fuerza contextual es tanto física como espiritual.
+| Forma        | Transliteración | Sentido normal                           | Fuerza en el pasaje                                                                                                     | Equivalencia                                                                        |
+| ------------ | --------------- | ---------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
+| **(לדוד)**   | leDavid         | de David, para David                     | Eric también lo lee «para el amado», por el sentido de **דוד**.                                                         | Exacta para el nombre; «el amado» es lectura de clase.                              |
+| **(שמחתי)**  | samajti         | me alegré                                | Según la clase, cambiando la sílaba tónica se oye futuro: «me alegraré».                                               | Aproximada: la lectura futura es hipótesis de la clase.                             |
+| **(נלך)**    | nelej           | iremos, andaremos                        | Eric subraya ir a pie: «andaremos».                                                                                     | Exacta.                                                                             |
+| **(עמדות)**  | omdot           | estando de pie, detenidas                | «Firmes como una columna» o «detenidos».                                                                                | Exacta para la forma; «columna» es imagen de la clase.                              |
+| **(בשעריך)** | bisharayij      | en tus puertas                           | Un comentarista citado por la clase lee **ב** como «por medio de»; la clase lo lleva a la puerta de las ovejas.          | Aproximada: «por tus puertas» es una opción de la preposición.                      |
+| **(הבנויה)** | habenuyah       | la edificada                             | Algunos comentaristas, según la clase, la oyen como «la llena de hijos».                                                | Exacta para «edificada»; «llena de hijos» es juego pedagógico.                      |
+| **(שחברה)**  | shejubrah       | que está unida, ensamblada               | Ciudad compuesta por **חברים**, asociados en la voluntad divina.                                                        | Aproximada; la TTH dice «comunión».                                                 |
+| **(שבטים)**  | shevatim        | tribus; también vara, cetro, bastón      | Eric prefiere «varas» o «báculos» a «tribus».                                                                           | Exacta en el campo de **שבט**; en este verso el sentido usual es «tribus».          |
+| **(יה)**     | Yah             | forma breve del Nombre                   | Para la clase aparece al final de los nombres compuestos, no al comienzo.                                               | Exacta para la forma; la regla de uso es afirmación de la clase.                    |
+| **(למשפט)**  | lamishpat       | para juicio, para el derecho             | Eric lo traduce «para el debido proceso».                                                                               | Aproximada.                                                                         |
+| **(ורעי)**   | vereí           | y mis compañeros                         | Eric lo trata como sinónimo de **חבר**.                                                                                  | Aproximada.                                                                         |
+| **(אבקשה)**  | avaqshah        | buscaré, procuraré                       | Búsqueda activa del bien por causa de la casa de יהוה.                                                                  | Exacta.                                                                             |
 
-El verso 1 dice **שמחתי באמרים לי בית יהוה נלך** (_samahti beomrim li, Beit יהוה nelekh_): «Me alegré cuando me dijeron: a la casa de יהוה iremos». Eric llama la atención sobre la dificultad de asociar a David con un templo que todavía no existía. Presenta como posibilidades una visión anticipada del templo, el deseo de David que quedó expresado o una datación posterior, y se inclina por la lectura de visión profética. El salmo sí lleva el nombre de David y menciona la casa; la conclusión sobre cómo resolver la tensión histórica queda atribuida y no se convierte en certeza documental.
+## Para el amado y la tensión de los tiempos (122:1) #tehilim_122_1
 
-Eric también observa que el hebreo bíblico no organiza el tiempo como el castellano moderno: el contexto, los complementos y la secuencia verbal orientan la traducción. Por eso deja abierta la resonancia de «me alegré», «me alegraré» y «iremos» en vez de fingir que una traducción castellana agota el efecto del hebreo. La forma **נלך** (_nelekh_) es imperfecta y puede expresar una acción no cerrada o proyectada; la relación exacta con un futuro castellano es aproximada y depende del contexto. El texto, sin embargo, sí expresa una alegría vinculada a una marcha comunitaria hacia la casa de יהוה.
+Eric recuerda que los quince cánticos de los peldaños se entonaban, según la tradición que expuso en Tehilim 120, en las escaleras entre el patio de las mujeres y el atrio de Israel. Tehilim 122 añade **לדוד**, que la clase lee «de David», «para David» o «para el amado». Aquí surge la dificultad: en vida de David había un tabernáculo, no un templo con escaleras; la casa la construyó Shelomoh. Eric expone tres posturas. La mayoría de comentaristas rabínicos habla de una visión. Los escépticos fechan el salmo después del regreso de Babilonia. Otros dicen que David lo escribió cuando quiso edificar la casa, antes de saber que no le correspondía. Eric se identifica con la primera y lo trata como profecía auténtica. El texto confirma el rótulo con **לדוד** y la mención de **בית יהוה**; la manera de resolver la tensión histórica es una decisión de la clase.
 
-En el verso 2 los pies están en las puertas de Jerusalén. La traducción de **עומדות היו רגלינו** (_omdot hayu raglenu_) puede comunicar «estuvieron» o «están firmes», y Eric usa esa oscilación para mantener juntos llegada, presente y expectativa. El texto local afirma que los pies están en las puertas; la extensión escatológica pertenece a su lectura. **שער** (_shaar_) significa «puerta» o «portón», y **רגל** (_regel_) «pie»; la imagen es concreta antes de ser espiritualizada.
+La segunda observación es temporal. Para Eric, el hebreo bíblico no marca el tiempo como el castellano y se orienta por el contexto. **שמחתי** con acento en la penúltima sería pasado, «me alegré»; con acento en la última, futuro. **באמרים** es participio, presente, y **נלך** es futuro. Por eso propone traducir provisionalmente: «me alegraré con los que ahora me están diciendo: a la casa de יהוה andaremos». La TTH local traduce «me alegré cuando me dijeron: A la casa de יהוה iremos». La nota conserva la propuesta de Eric como lectura atribuida: la combinación de participio y futuro es textual, pero leer **שמחתי** como futuro depende de su hipótesis sobre el acento.
 
-## 122:3-5: una ciudad unida, no un nombre mágico #tehilim_122_3-5
+## Pies detenidos en las puertas (122:2) #tehilim_122_2
 
-«Jerusalén, la edificada como ciudad que está unida a sí misma». Eric destaca la palabra **חברה** (_jubb rah_, «unida, asociada o entretejida») y la relaciona con la idea de personas copartícipes, asociadas y firmes en una unidad irrompible. El sentido normal de la raíz ח ב ר es unión o asociación; «comunión» es una equivalencia pedagógica, no la única traducción. El verso sí presenta a Jerusalén como una ciudad cohesionada, pero la aplicación a una comunidad mesiánica debe demostrarse con otros pasajes.
+**עמדות היו רגלינו בשעריך ירושלם** combina, según la clase, nociones verbales difíciles: pies firmes como columna, parados o detenidos. Si se va a ir a la casa, ¿cómo estuvieron ya detenidos en las puertas? Eric deja la tensión abierta y traduce «detenidos estarán nuestros pies».
 
-Eric considera que «Jerusalén llena de hijos» o «edificada» puede abrir una conexión con la Jerusalén de arriba de Gálatas 4:26 y con Hebreos 12:22. Es una lectura canónica: el verso de Tehilim habla de una ciudad unida y el texto apostólico aporta la categoría de la Jerusalén celestial. No se debe afirmar que **הבנויה** (_habenuyah_) traduzca literalmente «madre con hijos»; su sentido normal es «edificada, construida». La relación entre ciudad, hijos y pertenencia es aproximada y pedagógica.
+Luego cita a un rabino comentarista, al que la grabación no permite identificar con seguridad, para quien **בשעריך** puede leerse «en tus puertas» o «por tus puertas», porque la preposición **ב** admite ambos sentidos. Para ese comentarista las puertas serían los sabios de Israel, gracias a los cuales el pueblo permanece firme. Eric juzga la idea presuntuosa, pero útil si se filtra por la Besorah: el Mesías dijo ser la puerta de las ovejas (#juan_10_7), y #tehilim_118_20 dice **זה השער ליהוה צדיקים יבאו בו**. Añade que **שער** es masculino en hebreo, lo que facilita la conexión con el Mesías, y que los **צדיקים** son los que han recibido la justicia divina. El doble valor de **ב** es real; la lectura de las puertas como sabios y luego como el Mesías es una cadena interpretativa de la clase.
 
-La frase «allí subieron las tribus, las tribus de יה» puede leerse, según Eric, con una expectativa todavía abierta: «allí subirán». **שבטים** (_shevatim_) significa «tribus» y también se relaciona con cetro o vara en otros contextos. Eric insiste en que «tribu» viene del latín y no debe borrar el campo hebreo de **שבט** (_shevet_): vara, bastón, cetro o clan/tribu según el contexto. La observación léxica es útil, pero en Tehilim 122 el sentido inmediato es el de los grupos de Israel que suben para dar gracias al nombre de יהוה.
+## Una ciudad edificada y entretejida (122:3) #tehilim_122_3
 
-El propósito de la subida es testimonio para Israel y los tronos de juicio, los tronos de la casa de David. Eric usa este orden para rechazar una lectura basada únicamente en población, territorio o bandera. El poema une culto, juicio y casa davídica; no dice que todo gobierno que adopte el nombre de Israel sea automáticamente fiel. La aplicación contemporánea de Eric —no confundir promesas divinas con una política moderna ni promover sionismo ciego— es una advertencia pastoral; el criterio del salmo es la casa de יהוה, la justicia y la paz.
+La pregunta de Eric es qué Jerusalén tiene en mente el salmo: la terrenal o la celestial. Recuerda a Felipe preguntando al eunuco si entendía lo que leía. **ירושלם הבנויה** significa «la edificada», pero algunos comentaristas, dice, la oyen como «la llena de hijos». Eso lo lleva a Gálatas 4, donde Shaul distingue dos Jerusalén (#galatas_4_26), y a Hebreos, que según la clase cierra el dilema al mostrar que la tierra prometida a Avraham apuntaba a la Jerusalén celestial (#hebreos_12_22). Añade que la literatura rabínica conoce una «Jerusalén de arriba». La forma **הבנויה** es «edificada»; «llena de hijos» es un juego entre edificar e hijos que la nota mantiene como pedagógico.
 
-## 122:6-9: pedir paz por los hermanos #tehilim_122_6-9
+**שחברה לה יחדו** es, para Eric, una expresión rara. En hebreo moderno **חבר** es amigo; en el bíblico, asociado, persona que está en una unidad, lo que algunos llaman comunión. La ciudad estaría compuesta de **חברים**, unidos en una trama que la vuelve infranqueable. Eric explica que cuando usa la palabra «javer» quiere decir hermano en la fe y copartícipe en la voluntad divina. La TTH traduce «cuya comunión es a una», cercana a su lectura; la composición de la ciudad por asociados es inferencia de la clase.
 
-«Pregunten por la paz de Jerusalén; prosperen los que te aman». Eric subraya que la paz no es decoración religiosa ni eslogan nacional: debe ser solicitada activamente. **שלום** (_shalom_) significa paz, integridad, bienestar o plenitud; su fuerza aquí incluye el bienestar de la ciudad y de quienes la aman. Traducirlo solo como ausencia de guerra es demasiado estrecho, mientras convertirlo en respaldo de cualquier política también excede el verso.
+De ahí Eric deriva un criterio: no basta que una ciudad tenga muchos hijos, sino hijos que permanezcan. Cita #hebreos_12_27, la remoción de lo movible para que quede lo inconmovible, y advierte que una ola de migración o de conversiones al judaísmo no prueba por sí sola el cumplimiento de una profecía: hay que preguntar cuántos son fieles al Mesías. Recuerda que el Maestro mandó huir cuando vieran a Jerusalén rodeada de ejércitos (#lucas_21_20), no defender un territorio. Critica luego el apoyo incondicional al Estado moderno de Israel: no se debe mezclar la política del siglo XXI con las promesas divinas, Israel no es un nombre mágico y el criterio es si algo procede del Mesías y permanece. Esta crítica es una advertencia pastoral de la clase, no contenido del salmo. El texto pide paz para Jerusalén y la funda en la casa de יהוה, no en un Estado.
 
-El deseo continúa: «Haya paz en tu fortaleza y tranquilidad en tus palacios». **חיל** (_jail_) puede significar fuerza, ejército, riqueza o fortaleza según el contexto; aquí la pareja con **ארמנות** (_armonot_, «palacios») sostiene la imagen de defensa y espacios de gobierno. Eric conecta esta oración con la responsabilidad de discernir qué permanece y qué es temporal. El poema pide bienestar, pero no manda al creyente a defender una estructura política sin examinar su fidelidad.
+## Las varas de Yah suben (122:4) #tehilim_122_4
 
-Los versos 8-9 explican la razón: «Por mis hermanos y mis compañeros hablaré ahora de paz en ti; por la casa de יהוה nuestro Elohim buscaré el bien para ti». **אח** (_aj_) significa «hermano» y **רע** (_rea_) «compañero o prójimo». Eric usa **חבר** como imagen del asociado o copartícipe en la fidelidad, y presenta la paz como una obligación hacia personas concretas. El texto respalda el motivo comunitario: hermanos, compañeros y la casa de יהוה; no permite sustituirlos por una abstracción territorial.
+**ששם עלו שבטים שבטי יה** suele traducirse en pasado o en presente; la TTH dice «donde suben las tribus». Eric lo lee en futuro, «allí subirán», en relación con la alegría del v. 1. Aprovecha para una observación léxica: **שבט** significa originalmente báculo, bastón o vara, y «tribu», del latín, evoca una división en tres que no corresponde a Israel. Lo apoya en **לא יסור שבט מיהודה** de #bereshit_49_10, donde se traduce «cetro», y en el **מטה** de Aharón que floreció (#bamidbar_17_23). Recuerda que Yaakov se apoyó sobre su vara y que una enseñanza sobre ese pasaje vio en ella al Mesías. Menciona además las dos varas de Yejezkel unidas en una mano; el corpus usa allí **עץ**, «madera», no **שבט** (#yejezkel_37_17). Eric anuncia que dirá «varas» en lugar de «tribus», sin condenar a quien siga usando la palabra usual.
 
-La expresión «buscaré el bien» es activa: **אבקשה טוב לך** (_avakshah tov lakh_). **בקש** (_baqash_) significa «buscar, pedir o procurar», y **טוב** (_tov_) «bien, bondad o bienestar». La relación con servicio, intercesión y acciones de paz es exacta como aplicación del verbo; el salmo no especifica un programa político. Eric insiste en que la verdadera Jerusalén debe reconocerse por los hijos que perseveran en el testimonio del Mesías y llevan su vituperio, no por un nombre que funcione como amuleto.
+Sobre **יה**, la clase rechaza las pronunciaciones populares formadas a partir de esa sílaba y sostiene que la forma aparece al final de los nombres compuestos, nunca al principio. Cita también a un comentarista según el cual **ה** e **י** coronan los nombres de las familias de Israel, como en **הראובני** (#bamidbar_26_7), y que así Yah se presenta como padre de todas las varas. Eric añade que el pueblo hebreo integró desde el principio gente de otras etnias, por lo que no cabe racismo.
 
-## Hoja léxica
+Para confirmar que el salmo mira al futuro, Eric acude a #shemuel_bet_5_1-5: todas las **שבטי ישראל** vinieron a David en Hebrón, Elohim lo llamó a ser **נגיד**, el que va al frente como pastor, y reinó siete años y medio sólo sobre Yehudah antes de reinar sobre todo Israel. Las varas estaban apenas confederadas. Por eso la clase relaciona la reunión de las varas con la pregunta de los discípulos sobre la restauración del reino (#hechos_1_6) y con el único rebaño bajo un único pastor. **עדות לישראל להדות לשם יהוה** es, para Eric, testimonio para confesar y reconocer el Nombre. El sentido inmediato de **שבטים** en el verso es «tribus», y la TTH lo traduce así; las demás conexiones son inferencias cualificadas de la clase.
 
-| Forma | Transliteración | Sentido normal             | Fuerza contextual                               | Relación                                        |
-| ----- | --------------- | -------------------------- | ----------------------------------------------- | ----------------------------------------------- |
-| מעלות | _maalot_        | ascensos, escalones        | Cántico para subir hacia la casa de יהוה        | Exacta; contexto litúrgico es histórico         |
-| שמחתי | _samahti_       | me alegré                  | Alegría ante la invitación a subir              | Exacta; futuro castellano es aproximado         |
-| נלך   | _nelekh_        | iremos, andaremos          | Marcha comunitaria todavía abierta              | Exacta como forma; temporalidad es contextual   |
-| שער   | _shaar_         | puerta, portón             | Lugar de llegada y estabilidad                  | Exacta                                          |
-| בנויה | _benuyah_       | edificada, construida      | Ciudad formada y estable                        | Exacta; «llena de hijos» es ampliación          |
-| חברה  | _jubb rah_      | unida, asociada            | Ciudad entretejida y cohesionada                | Exacta; «comunión» es pedagógica                |
-| שבטים | _shevatim_      | tribus, clanes             | Grupos que suben para dar gracias               | Exacta en este contexto                         |
-| שלום  | _shalom_        | paz, integridad, bienestar | Bienestar de Jerusalén y sus habitantes         | Exacta; no equivale a propaganda política       |
-| חברים | _javerim_       | compañeros, asociados      | Hermanos y copartícipes por quienes se pide paz | Aproximada: asociación desarrolla la exposición |
-| אבקשה | _avakshah_      | buscaré, procuraré         | Acción perseverante por el bien                 | Exacta                                          |
+## Tronos para el debido proceso (122:5) #tehilim_122_5
+
+**כי שמה ישבו כסאות למשפט כסאות לבית דויד**. Eric traduce **משפט** como «debido proceso» más que «juicio» y propone leer «la casa del amado» en lugar de «la casa de David». Lo conecta con #mateo_19_28: los que siguieron al Maestro se sentarán sobre doce tronos para juzgar a las doce tribus. Observa que el pueblo judío actual representa básicamente dos varas, Yehudah y Binyamín, y que faltan diez. Aclara además que el ciento por uno de Mateo 19:29 no se refiere a multiplicar cónyuges, sino a la recompensa de lo sacrificado. El plural de **כסאות** y su relación con la casa de David son textuales; la identificación con los doce tronos apostólicos es una conexión canónica de la clase.
+
+## Pedir la paz de la Jerusalén de arriba (122:6-9) #tehilim_122_6-9
+
+**שאלו שלום ירושלם** se entiende usualmente como orar por la paz de la Jerusalén terrenal. Eric lee otra cosa: pidan que la paz de la Jerusalén de arriba, que es el Mesías, venga sobre ustedes (#juan_14_27). No niega que se deba orar por los gobernantes, por la propia ciudad y por cualquier país, Jerusalén incluida, pero sostiene que el salmo pide otra cosa. Nota que **אהביך** se dirige a Jerusalén en femenino y lo aplica a la celestial. El hebreo admite que **שאלו שלום** signifique pedir o desear el bienestar de la ciudad; la identificación con la Jerusalén celestial es una inferencia escatológica.
+
+En los vv. 8-9, **למען אחי ורעי** y **למען בית יהוה אלהינו** dan los dos motivos de la paz. Eric trata **רע** como sinónimo de **חבר**: compañeros, copartícipes, no cualquier amigo secular. Pregunta quién es hoy la casa de יהוה y responde que la casa son los creyentes, edificados como piedras vivas (#1_pedro_2_5). **אבקשה טוב לך** se asemeja, para la clase, a la exhortación a hacer el bien, sobre todo a los de la familia de la fe (#galatas_6_10), y a la palabra del Maestro sobre quiénes son su madre y sus hermanos. El salmo vincula de forma directa la paz con hermanos, compañeros y la casa de יהוה; leer esa casa como la comunidad de creyentes es una aplicación de la clase.
 
 ## Mapa de la enseñanza de Eric
 
-| Unidad textual | Observación concreta de Eric                                                                                                                                                                                            | Evaluación frente al texto                                                                                                                                 |
-| -------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 122:1-2        | Los cánticos de los ascensos acompañaban una subida al templo; la asociación con David plantea una tensión porque el templo y sus escaleras llegaron después. La alegría puede resonar entre pasado, presente y futuro. | El encabezado, la casa, la alegría y las puertas son textuales; el contexto del templo, la visión profética y la datación son reconstrucciones atribuidas. |
-| 122:2-3        | Las puertas y la ciudad unida pueden leerse con una riqueza que no cabe en una sola traducción: pies firmes en las puertas, ciudad edificada y comunidad asociada.                                                      | La polisemia de las formas es real; «ciudad entretejida» y comunidad mesiánica son desarrollo interpretativo.                                              |
-| 122:3-5        | Jerusalén no debe medirse solo por población, territorio o nombre. La ciudad relevante se reconoce por unidad, juicio, culto y lo que permanece; la Jerusalén de arriba ilumina la lectura.                             | El salmo menciona unidad, tribus, nombre de יהוה y juicio; la aplicación a la Jerusalén celestial es canónica mediante Gálatas 4:26 y Hebreos 12:22.       |
-| 122:6-9        | Pedir paz por Jerusalén no justifica sionismo ciego ni la defensa de una política moderna. La paz se busca por hermanos, compañeros y la casa de יהוה.                                                                  | Los motivos fraternales y cultuales son directos; la crítica política es aplicación pastoral y debe mantenerse atribuida.                                  |
+| Unidad textual   | Observación concreta de la clase                                                                                                                        | Tratamiento en esta nota                                                                                                                   |
+| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| #tehilim_122_1   | David no tuvo templo: el salmo es una visión profética; la frase mezcla pasado, presente y futuro y puede leerse «me alegraré».                          | **Apoyo textual e inferencia cualificada**: rótulo y formas confirmadas; la lectura futura y la datación quedan atribuidas.                |
+| #tehilim_122_2   | Las puertas pueden leerse «por tus puertas»; un comentarista las identifica con los sabios y la clase con el Mesías, puerta de las ovejas.               | **Clarificación léxica e inferencia cualificada**: la preposición es ambigua; la cadena hasta el Mesías es conexión canónica de la clase. |
+| #tehilim_122_3   | La edificada puede oírse como «la llena de hijos»; la ciudad está compuesta de asociados; importan los hijos que permanecen, no la población ni el Estado. | **Clarificación léxica y aplicación**: «edificada» y «unida» son textuales; la crítica política es advertencia de la clase.                 |
+| #tehilim_122_4-5 | Las tribus son varas; Yah corona las familias; el reino de David apenas reunió las varas; los tronos son los doce tronos apostólicos.                   | **Inferencia cualificada y pendiente de verificar**: el campo de **שבט** es real; las etimologías y la regla de Yah quedan pendientes.      |
+| #tehilim_122_6-9 | Pedir la paz de Jerusalén es pedir la paz de la Jerusalén de arriba; la casa de יהוה son hoy los hermanos.                                              | **Apoyo textual e inferencia cualificada**: los motivos de hermanos y casa son textuales; la lectura celestial es de la clase.             |
 
 ## Pendiente de verificar
 
-- [ ] Cotejar la referencia exacta del comentario rabínico que Eric menciona al discutir «en tus puertas» o «por tus puertas».
-- [ ] Revisar por separado los usos de **שבט** como tribu, vara y cetro antes de trasladar la observación a otros pasajes.
-- [ ] Comparar las lecturas de Jerusalén terrenal y celestial en Hebreos y Gálatas sin convertir una conexión canónica en traducción de Tehilim 122.
+- [ ] Verificar la tradición de los quince escalones entre el patio de las mujeres y el atrio de Israel en m. Middot 2:5 y m. Sukkah 5:4.
+- [ ] Identificar al comentarista que, según la clase, lee **בשעריך** como «por tus puertas» y las identifica con los sabios de Israel.
+- [ ] Localizar a los comentaristas que leen **הבנויה** como «la llena de hijos».
+- [ ] Contrastar con gramáticas hebreas la afirmación de que **שמחתי** cambia a futuro al desplazar el acento sin vav.
+- [ ] Verificar la etimología latina de «tribu» que da la clase y la supuesta procedencia distinta de **שבט** y **מטה**.
+- [ ] Localizar al comentarista que explica las letras **ה** e **י** de los nombres de familia como el nombre Yah, y comprobar la afirmación de que Yah sólo aparece al final de los nombres compuestos.
+- [ ] Comprobar la enseñanza, citada sin fuente en la clase, que identifica la vara de Yaakov con el Mesías.
 
 ## Conclusión
 
-Tehilim 122 comienza con una alegría que nace de una invitación comunitaria y termina con una búsqueda activa del bien. Los pies llegan a las puertas, Jerusalén aparece unida, las tribus suben para dar testimonio y los tronos de juicio recuerdan que la casa de יהוה no se separa de la justicia. La paz se pide por hermanos y compañeros, y por la casa de יהוה, no por un nombre mágico ni por una política sin discernimiento. Eric lleva la ciudad edificada hacia la Jerusalén de arriba y hacia la permanencia del Mesías; el poema aporta el criterio: unidad, culto, juicio, hermanos y paz que puedan permanecer.
+Tehilim 122 comienza con una alegría que nace de una invitación comunitaria y termina con una búsqueda activa del bien. Los pies llegan a las puertas, Jerusalén aparece edificada y unida, las tribus suben para confesar el Nombre y los tronos recuerdan que la casa de יהוה no se separa del juicio. La paz se pide por hermanos y compañeros y por causa de la casa de יהוה. Eric lleva la ciudad hacia la Jerusalén de arriba, las varas reunidas por el Mesías y la casa formada por los creyentes; el poema aporta el criterio: unidad, testimonio, juicio, hermanos y la casa de יהוה.
 
 ## Ver también
 
+- [[tehilim_121_guardian_ayuda_y_camino]]
 - [[tehilim_117_118_misericordia_piedra_y_alabanza|Tehilim 117–118: misericordia, rescate y piedra angular]]
 - [[hebreos_12_disciplina_santidad_y_monte_tziyon|Hebreos 12: disciplina, santidad y monte Tziyón]]
 - [[juan_10_abba_obras_y_morada|Yojanan 10: obras, puerta y morada]]
@@ -113,5 +157,5 @@ Tehilim 122 comienza con una alegría que nace de una invitación comunitaria y 
 ## Créditos
 
 - Expositor: **hermano Eric de Jesús Rodríguez Mendoza**.
-- Video: «Tehilim/Himnos/Salmo Cap 122» — <https://www.youtube.com/watch?v=rQhkkbIootg> — `source_id`: `youtube:rQhkkbIootg`.
+- Video: [Tehilim/Himnos/Salmo Cap 122](https://www.youtube.com/watch?v=rQhkkbIootg) (`source_id`: `youtube:rQhkkbIootg`).
 - Esta nota organiza y contrasta la exposición; no presenta la transcripción automática como cita literal.

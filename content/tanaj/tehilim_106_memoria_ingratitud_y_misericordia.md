@@ -1,6 +1,6 @@
 ---
 title: "Tehilim 106: memoria, ingratitud y misericordia"
-description: "Estudio canónico de Tehilim 106 sobre la alabanza, la confesión colectiva, la repetición del pecado de Israel y la fidelidad de יהוה a su pacto."
+description: "Estudio de Tehilim 106: la alabanza que confiesa, el pecado compartido con los padres, la fidelidad aparente que olvida y la bondad de יהוה que recuerda su pacto."
 date: 2026-07-28
 tags:
   - tehilim
@@ -10,130 +10,209 @@ tags:
   - misericordia
   - pacto
 references:
+  - "#tehilim_106_1"
+  - "#tehilim_106_1-2"
   - "#tehilim_106_1-5"
-  - "#tehilim_106_6-12"
-  - "#tehilim_106_13-23"
+  - "#tehilim_106_3"
+  - "#tehilim_106_3-5"
+  - "#tehilim_106_5"
+  - "#tehilim_106_6"
+  - "#tehilim_106_6-11"
+  - "#tehilim_106_7"
+  - "#tehilim_106_12"
+  - "#tehilim_106_12-15"
+  - "#tehilim_106_13"
+  - "#tehilim_106_15"
+  - "#tehilim_106_16-23"
+  - "#tehilim_106_16-33"
+  - "#tehilim_106_19"
+  - "#tehilim_106_20"
+  - "#tehilim_106_23"
+  - "#tehilim_106_24"
+  - "#tehilim_106_24-25"
   - "#tehilim_106_24-33"
-  - "#tehilim_106_34-46"
-  - "#tehilim_106_47-48"
+  - "#tehilim_106_27"
+  - "#tehilim_106_28"
+  - "#tehilim_106_30"
+  - "#tehilim_106_34-35"
+  - "#tehilim_106_34-43"
+  - "#tehilim_106_35"
+  - "#tehilim_106_36"
+  - "#tehilim_106_44-48"
+  - "#tehilim_106_45"
+  - "#tehilim_106_45-46"
+  - "#tehilim_106_46"
+  - "#tehilim_106_47"
+  - "#tehilim_106_48"
+  - "#1_pedro_2_9"
+  - "#2_corintios_11_20"
+  - "#bereshit_2_15"
+  - "#bereshit_12_2"
+  - "#daniel_9_5"
+  - "#eijah_3_26-27"
+  - "#habakuk_3_17-18"
+  - "#hechos_17_26"
+  - "#lucas_10_20"
+  - "#mateo_23_23"
+  - "#romanos_1_21"
+  - "#shemot_14_31"
+  - "#shemot_19_6"
+  - "#yehoshua_5_12"
+  - "#yejezkel_23_11"
 sources:
   - "https://www.youtube.com/watch?v=TT0ah0CeMJ0"
   - "https://www.youtube.com/watch?v=247PHlRgPLY"
   - "docs/scriptures/oe/json/psalms/106.json"
+  - "docs/scriptures/tth/json/tehilim.json"
 source_ids:
   - "youtube:TT0ah0CeMJ0"
   - "youtube:247PHlRgPLY"
-translation: "[OE]"
+translation: "[OE, TTH]"
 ---
 
 # Tesis
 
-Tehilim 106 comienza con «aleluya» y termina con otra alabanza, pero entre ambos extremos coloca una confesión sin maquillaje: «hemos pecado con nuestros padres». La clase de Eric lee el salmo como una memoria nacional que atraviesa el éxodo, el desierto, la tierra y el exilio; no como una historia en la que un grupo pueda declararse moralmente superior a otro. En su exposición, la ingratitud aparece cuando se olvidan las obras de יהוה, la idolatría cuando se cambian su gloria por figuras y la misericordia cuando יהוה recuerda su pacto aun después de repetidas rebeliones. Esta nota sigue el recorrido textual y prueba esas observaciones contra el texto local.
+Tehilim 106 comienza y termina con **הללו יה**, pero entre ambos extremos coloca una confesión sin maquillaje: «Hemos pecado con nuestros padres» (#tehilim_106_6). La clase del hermano Eric de Jesús Rodríguez Mendoza lo lee como una memoria contra la ingratitud, la constante del ser humano natural: el pueblo vio maravillas, mostró una fidelidad pasajera, olvidó, codició, cambió su honra por una figura y se mezcló con las naciones. Lo que sostiene la historia no es la constancia del pueblo, sino que יהוה «recordó para ellos su pacto» (#tehilim_106_45). Esta nota sigue el recorrido del salmo y prueba contra el texto local las observaciones de la clase.
 
 ## Alcance de la nota
 
-Las dos sesiones públicas forman una sola exposición: la primera recorre la apertura, el éxodo, el desierto, el becerro y la intercesión de Moshe; la segunda retoma la memoria en el v. 34 y llega a la confesión final y la petición de reunir al pueblo. La transcripción automática orienta la reconstrucción de los argumentos, pero no se presenta como cita literal. Las aplicaciones de Eric a la ingratitud contemporánea, a la fascinación por figuras públicas y a la vida del creyente se conservan como aplicaciones atribuidas, no como si fueran datos adicionales del salmo.
+Las dos sesiones publicadas forman una sola exposición. La primera recorre la apertura, la confesión, el mar, el desierto, el becerro, la intercesión de Moshéh, Baal Peor, Pinjás y Meribá; la segunda retoma en los vv. 33-34 y llega a la mezcla con las naciones, la compasión del pacto, la súplica final y la bendición. La transcripción automática orienta la atribución, pero no se presenta como cita literal. Las aplicaciones de Eric a la fe contemporánea, a las figuras públicas y a la autoridad religiosa se conservan como suyas, separadas de lo que el salmo dice.
 
 ## Hoja de comparación
 
-| Unidad             | Texto hebreo local (OE, sin segmentación)                                                   | Movimiento del salmo                                                              |
-| ------------------ | ------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
-| #tehilim_106_1-5   | **הללו יה הודו ליהוה כי טוב כי לעולם חסדו**; **אשרי שמרי משפט עשה צדקה בכל עת**             | Alabanza, bondad perdurable y deseo de participar en el bien del pueblo escogido. |
-| #tehilim_106_6-12  | **חטאנו עם אבותינו העוינו הרשענו**; **לא זכרו את רב חסדיך**; **ויאמינו בדבריו ישירו תהלתו** | Confesión colectiva, olvido en Egipto y salvación en el mar.                      |
-| #tehilim_106_13-23 | **מהרו שכחו מעשיו**; **ויעשו עגל בחרב**; **לולי משה בחירו עמד בפרץ**                        | Olvido, deseo desordenado, becerro e intercesión.                                 |
-| #tehilim_106_24-33 | **לא האמינו לדברו**; **ויצמדו לבעל פעור**; **ויעמד פינחס ויפלל**                            | Rechazo de la tierra, murmuración, Baal Peor y detención de la plaga.             |
-| #tehilim_106_34-46 | **ויתערבו בגוים וילמדו מעשיהם**; **ויזכר להם בריתו**                                        | Mezcla con las naciones, prácticas destructivas, juicio y recuerdo del pacto.     |
-| #tehilim_106_47-48 | **הושיענו יהוה אלהינו וקבצנו מן הגוים**; **ברוך יהוה אלהי ישראל**                           | Petición de reunión, acción de gracias y cierre litúrgico.                        |
+| Referencia       | Texto local                                                                                                                                                         | Función en la lectura                                                 |
+| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
+| #tehilim_106_1   | OE: **הללו יה הודו ליהוה כי טוב כי לעולם חסדו**; TTH: «Confiesen a יהוה, porque es bueno, porque para siempre es su bondad.»                                        | Apertura: confesar la bondad perdurable.                              |
+| #tehilim_106_3   | OE: **אשרי שמרי משפט עשה צדקה בכל עת**; TTH: «¡Felices los que guardan el juicio, el que hace justicia en todo tiempo!»                                             | Base de la lectura de «guardar» y del equilibrio entre juicio y gracia. |
+| #tehilim_106_5   | OE: **לראות בטובת בחיריך לשמח בשמחת גויך להתהלל עם נחלתך**; TTH: «para ver la bonanza de tus escogidos, para alegrar me en la alegría de tu nación»                | **גויך** aplicado al pueblo de יהוה.                                  |
+| #tehilim_106_6   | OE: **חטאנו עם אבותינו העוינו הרשענו**; TTH: «Hemos pecado con nuestros padres, nos hemos torcido, hemos sido malvados.»                                            | Confesión colectiva que incluye al orante.                            |
+| #tehilim_106_7   | OE: **לא השכילו נפלאותיך לא זכרו את רב חסדיך וימרו על ים**; TTH: «no entendieron tus maravillas, no recordaron la multitud de tus bondades, y fueron amargos junto al mar» | Falta de discernimiento y de memoria.                                 |
+| #tehilim_106_12  | OE: **ויאמינו בדבריו ישירו תהלתו**; TTH: «Y se afirmaron en sus palabras, cantaron su alabanza.»                                                                    | La «fidelidad» que la clase considera aparente.                       |
+| #tehilim_106_13  | OE: **מהרו שכחו מעשיו לא חכו לעצתו**; TTH: «Pronto ellos se olvidaron de sus obras; no esperaron a su consejo.»                                                     | La recaída inmediata.                                                 |
+| #tehilim_106_15  | OE: **ויתן להם שאלתם וישלח רזון בנפשם**; TTH: «Y Él les dio su petición, pero envió flaqueza en sus personas.»                                                      | Petición concedida y flaqueza.                                        |
+| #tehilim_106_19  | OE: **יעשו עגל בחרב וישתחוו למסכה**; TTH: «Hicieron un becerro en Joreb, y se postraron a una imagen fundida;»                                                      | El becerro.                                                           |
+| #tehilim_106_20  | OE: **וימירו את כבודם בתבנית שור אכל עשב**; TTH: «e intercambiaron la honra de ellos por una estructura de buey que come hierba.»                                   | El intercambio de la honra.                                           |
+| #tehilim_106_23  | OE: **לולי משה בחירו עמד בפרץ לפניו להשיב חמתו מהשחית**; TTH: «si no se hubiera puesto Moshéh, su escogido, en la brecha delante de Él»                            | La intercesión en la brecha.                                          |
+| #tehilim_106_24  | OE: **וימאסו בארץ חמדה לא האמינו לדברו**; TTH: «Y despreciaron la tierra deseada, no se afirmaron en su palabra,»                                                  | Confirma la lectura del v. 12.                                        |
+| #tehilim_106_28  | OE: **ויצמדו לבעל פעור ויאכלו זבחי מתים**; TTH: «Y se unieron a Baal Peor, y comieron sacrificios para los muertos.»                                               | Unión a otra autoridad y sacrificios de muertos.                      |
+| #tehilim_106_30  | OE: **ויעמד פינחס ויפלל ותעצר המגפה**; TTH: «Y se puso de pie Pinjas y medió (O, juzgó), y fue retenida la pestilencia»                                            | Pinjás interviene en juicio.                                          |
+| #tehilim_106_35  | OE: **ויתערבו בגוים וילמדו מעשיהם**; TTH: «y se mezclaron con las naciones y aprendieron sus obras,»                                                                | Mezcla y aprendizaje de prácticas.                                    |
+| #tehilim_106_36  | OE: **ויעבדו את עצביהם ויהיו להם למוקש**; TTH: «y sirvieron a sus ídolos, y fueron para ellos por trampa»                                                          | La clase discute qué son **עצביהם**.                                  |
+| #tehilim_106_45  | OE: **ויזכר להם בריתו וינחם כרב חסדו**; TTH: «Y recordó para ellos su pacto, y se compadeció según la multitud de sus bondades.»                                   | El giro del pacto.                                                    |
+| #tehilim_106_46  | OE: **ויתן אותם לרחמים לפני כל שוביהם**; TTH: «Y los dio para compasiones delante de todos sus captores.»                                                          | **לרחמים** distinto de **חסדו**.                                      |
+| #tehilim_106_47  | OE: **הושיענו יהוה אלהינו וקבצנו מן הגוים להדות לשם קדשך להשתבח בתהלתך**; TTH: «para confesar al Nombre de tu santidad, para tener calma en tu alabanza.»        | La súplica de reunión.                                                |
+| #tehilim_106_48  | OE: **ברוך יהוה אלהי ישראל מן העולם ועד העולם ואמר כל העם אמן הללו יה**; TTH: «¡Bendito יהוה, Elohim de Israel, desde tiempo antiguo hasta tiempo futuro!»       | Cierre litúrgico.                                                     |
 
-## Aleluya y confesión compartida: vv. 1-5
+## Aleluya, bondad y solidaridad — 106:1-2 #tehilim_106_1-2
 
-El salmo abre con **הללו יה**, _halelu Yah_, una invitación a alabar, y la une inmediatamente con **הודו**, _hodu_, «den gracias» o «confiesen». Eric insiste en que la alabanza no es una emoción desligada de la memoria: el fundamento es que יהוה es bueno y que su **חסד**, _jesed_, permanece para siempre. La relación con «piedad» o «solidaridad» que la clase desarrolla es pedagógica; el sentido normal de **חסד** incluye bondad leal, misericordia y amor constante, y aquí describe una fidelidad que no se agota.
+La clase presenta el salmo como un poema sin autor identificado, guardado para la memoria de Israel, y lo resume como una insistencia en que el pueblo no olvide. Desde ahí conecta la ingratitud con #romanos_1_21: dejar de reconocer a Elohim lleva a envanecerse en los razonamientos. El salmo, por su parte, abre con **הללו יה**, y Eric aprovecha la forma breve del Nombre para observar que en los nombres bíblicos aparece al final, y no como prefijo, de modo que rechaza formas inventadas que empiezan por «Ya-». La observación vale para la forma breve final; los nombres que comienzan con el Nombre usan otras formas, como Yeho- en Yehoshua, y la discusión sobre nombres modernos queda fuera de este salmo.
 
-El v. 2 pregunta quién puede contar las **גבורות**, _gevurot_, «obras poderosas», y hacer oír toda la alabanza. Eric relaciona la alabanza con los hechos concretos que preservaron la vida del pueblo, no con una admiración abstracta. El texto sostiene esa relación: la grandeza se narrará en los vv. 7-46. El v. 3 llama dichosos a los que guardan **משפט**, _mishpat_, justicia o juicio, y hacen **צדקה**, _tsedaqah_, justicia o rectitud en todo tiempo. Cuando Eric amplía «guardar» hacia vigilar, cultivar y practicar el debido proceso, ofrece una aplicación de la imagen; la frase hebrea sí vincula felicidad con conducta justa perseverante.
+El primer imperativo, **הודו ליהוה**, se explica otra vez como «confiesen» o «reconozcan», y la TTH traduce «Confiesen a יהוה». Lo central de la apertura es **חסדו**. Eric prefiere «piedad» o «solidaridad» a «misericordia»: el sustantivo jesed (forma base de **חסדו**) sería el favor incondicional que Elohim administra aun sobre justos e injustos, mientras que rajamim (forma base de **לרחמים**, v. 46) sería el amor entrañable que adopta y concede el estado de heredero. La distinción ayuda a leer el final del salmo, donde ambos términos aparecen por separado (#tehilim_106_45-46). Como regla general es pedagógica: el sentido normal de jesed es bondad leal, y la TTH lo traduce «bondad». Eric lee también **לעולם** como un tiempo escondido que sólo Él conoce y administra; la TTH, en otros versos, glosa «olam» como «tiempo oculto», lo que da base a la idea, aunque aquí traduce «para siempre».
 
-En vv. 4-5 el orante pide ser recordado con el favor del pueblo, ver el bien de los escogidos, alegrarse con la alegría de la nación y gloriarse con la heredad. Eric observa que el hablante no se coloca fuera de Israel para juzgarlo: la memoria desemboca en «hemos pecado». La petición de participar en la alegría colectiva apoya una espiritualidad comunitaria; no autoriza a apropiarse de la elección como mérito individual.
+El v. 2 pregunta quién podrá hablar las **גבורות** de יהוה y hacer oír toda su alabanza. La clase subraya que la alabanza queda ligada a hechos poderosos concretos que preservaron la vida del pueblo, y el resto del salmo confirma esa unión al narrar esos hechos.
 
-## Egipto, mar y memoria olvidada: vv. 6-12
+## Guardar el juicio, hacer justicia y la nación de יהוה — 106:3-5 #tehilim_106_3-5
 
-El v. 6 cambia a la confesión: **חטאנו עם אבותינו**, _jatanu im avoteinu_, «hemos pecado con nuestros padres», y añade «hemos hecho perversamente, hemos obrado mal». Eric recalca que el «nosotros» abarca al pueblo entero. La forma del texto impide convertir el salmo en una acusación contra una sola tribu o generación. La clase usa esta inclusión contra la autojustificación religiosa: pertenecer a una historia santa no elimina la responsabilidad presente.
+El v. 3 declara felices a **שמרי משפט**. Eric toma **שמר** del uso de #bereshit_2_15, donde el hombre es puesto en el jardín «para trabajarlo y para guardarlo»: guardar no es vigilancia pasiva, sino cuidado que hace crecer. Traduce **משפט** como «debido proceso» y **צדקה** como la justicia que nace de la gracia. Su ejemplo es el juicio de Shlomó ante las dos madres: el procedimiento lógico de partir al niño sirvió para que la verdad saliera a la luz, y entonces se actuó con compasión. Lo relaciona también con #mateo_23_23, donde se reprocha abandonar lo más pesado de la Torah. El verso sí une juicio y justicia como práctica constante; la equivalencia de **צדקה** con gracia y el «debido proceso» son glosas pedagógicas de la clase. Eric lee **בכל עת** como «en toda circunstancia», matiz que la TTH no fija («en todo tiempo»).
 
-El v. 7 identifica el primer fallo: los padres en Egipto no entendieron las maravillas de יהוה, **לא זכרו את רב חסדיך**, «no recordaron la abundancia de tus bondades», y se rebelaron junto al mar. **זכר**, _zakhar_, significa recordar, traer a memoria o tener presente. Eric lo presenta como una memoria activa que debe mantener las obras de יהוה en primer plano. Esa ampliación es pedagógica, pero el contraste entre no recordar y rebelarse es textual. La incredulidad no aparece como simple falta de información; se manifiesta en una respuesta desleal frente a obras ya vistas.
+En el v. 4, **זכרני יהוה ברצון עמך**, la clase traduce «en la reconciliación de tu pueblo», donde la TTH dice «en favor de tu pueblo». Para **בישועתך** Eric explica el campo de la salvación como refugio que protege de una catástrofe, y distingue ese sustantivo del nombre Yehoshua, que significa que la salvación es de יהוה. La distinción es útil para no confundir un término común con el nombre; la imagen del refugio es una aproximación pedagógica.
 
-Los vv. 8-11 responden que יהוה los salvó por causa de su nombre, mostró su poder, reprendió el mar y condujo al pueblo por las profundidades. La frase **למען שמו**, _lema'an shemo_, «por causa de su nombre», sostiene la observación de Eric de que la liberación revela quién es יהוה y no la capacidad moral del pueblo. El v. 12 dice: **ויאמינו בדבריו ישירו תהלתו**, «creyeron en sus palabras y cantaron su alabanza». La fe y el canto aparecen como respuesta a una palabra y una obra concretas; el siguiente bloque mostrará lo rápido que puede deshacerse esa respuesta cuando la memoria se abandona.
+El v. 5 contiene una de las observaciones más concretas de la clase: **לשמח בשמחת גויך**, «la alegría de tu nación». Eric insiste en que el sustantivo goy (forma base de **גויך**) no significa «pagano». Lo define como grupo humano sin genealogía o identidad ancestral propia, y lo prueba con #bereshit_12_2, donde Elohim promete a Abraham hacerlo **לגוי גדול**, y con #shemot_19_6, donde Israel será **וגוי קדוש**. El salmo mismo llama **גויך** al pueblo de יהוה, de modo que el texto confirma que el término no es peyorativo por sí mismo. La taxonomía completa que propone Eric entre pueblos, naciones e imperios, su aplicación a las diez tribus dispersas y su apoyo en #hechos_17_26 son desarrollo de la clase. El mismo verso termina con **להתהלל עם נחלתך**; Eric explica la herencia como algo que fluye de generación en generación, asociación con el torrente que queda como pedagógica.
 
-## Deseo, becerro e intercesión: vv. 13-23
+## Hemos pecado: memoria que no discierne — 106:6-11 #tehilim_106_6-11
 
-El v. 13 marca el ritmo de la recaída: **מהרו שכחו מעשיו**, «se apresuraron, olvidaron sus obras», y no esperaron su consejo. Eric usa la rapidez del verbo para advertir que la ingratitud no siempre comienza con una negación frontal; puede comenzar con impaciencia ante la espera de la dirección de יהוה. El texto apoya ambas partes: olvidar las obras y no esperar el consejo forman una misma desviación.
+El v. 6 pasa a la confesión. Eric observa que el autor, sin ser necesariamente un practicante del pecado, se incluye, como Daniel en #daniel_9_5. Ilustra la responsabilidad compartida con el padre que asume la culpa de un hijo descuidado y con el silencio que no advierte al otro. Distingue además los tres verbos: pecar, torcerse por omisión y rebelarse hasta justificar el mal. El «nosotros» del verso apoya la inclusión; la gradación de los verbos es una explicación de la clase.
 
-En vv. 14-15 el pueblo codicia **תאוה**, _taavah_, deseo o anhelo, en el desierto y prueba a Elohim en la soledad. יהוה les concede lo que piden, pero envía **רזון בנפשם**, _razon benafsham_, «flaqueza en su alma». Eric distingue entre recibir una petición y recibir vida verdadera: la concesión no demuestra que el deseo sea bueno. El sentido normal de **נפש**, _nefesh_, es vida, persona o ser; «alma debilitada» comunica la fuerza contextual, pero no debe convertirse en una antropología completa desligada del verso.
+En el v. 7, **לא השכילו נפלאותיך**, Eric explica el verbo como discernir: las maravillas en Mitzráim enseñaban que no hay otro como יהוה, y quien no las discierne no reconocerá ninguna otra. Recuerda una frase atribuida a Einstein y una enseñanza de un rabino de Jabad según la cual el man cesó al entrar en la tierra para enseñar que lo cotidiano también es maravilla. El cese del man está en #yehoshua_5_12; la interpretación es de la fuente oral que Eric menciona. Para **וימרו על ים**, la clase dice «cambiaron». La TTH traduce «fueron amargos», y la forma del v. 7 no es la del v. 20 (**וימירו**, intercambiaron); la lectura de Eric funde dos verbos parecidos, y aquí se conserva la diferencia.
 
-Los vv. 16-18 narran la envidia contra Moshe y Aharon, y el juicio sobre Datán y Abiram. Eric subraya que el celo por el liderazgo no es una preocupación abstracta: produce ruptura y rebelión en la comunidad. El texto menciona la tierra que traga y el fuego que consume; la nota conserva el juicio sin usarlo como permiso para etiquetar a cualquier adversario contemporáneo como Datán.
+Los vv. 8-11 responden que יהוה los salvó «por causa de su Nombre». Eric pide leer cada «salvación» como «les dio refugio», y explica **ויגאלם** como reclamarlos de vuelta de la mano del enemigo. El texto sostiene que la liberación revela el Nombre y su poder, no la capacidad del pueblo.
 
-Los vv. 19-23 llegan al becerro: **ויעשו עגל בחרב**, «hicieron un becerro en Horeb», y cambiaron su gloria por la figura de un buey que come hierba. **וימירו**, _vayamiru_, significa cambiar, sustituir o trocar. Eric lee este verbo como el centro de la idolatría: no es solamente añadir una imagen, sino reemplazar la gloria recibida por una representación creada. El texto local lo confirma con el paralelismo entre «su gloria» y «la figura».
+## Una fidelidad aparente — 106:12-15 #tehilim_106_12-15
 
-El v. 21 vuelve a la raíz de todo: olvidaron a Elohim, su salvador, que había hecho grandes cosas en Egipto, maravillas en la tierra de Jam y actos terribles en el mar. La memoria perdida precede al cambio de gloria. Pero el v. 23 introduce a Moshe: si no hubiera estado en la brecha ante יהוה para apartar su ira, los habría destruido. **עמד בפרץ**, _amad ba-perets_, «estar de pie en la brecha», es una imagen directa de intercesión defensiva. La aplicación de Eric al «mayor poder» como que יהוה vuelve su rostro y circuncida el corazón es desarrollo teológico; el salmo afirma aquí el poder de la intercesión y la gravedad del juicio.
+Aquí la clase presenta un argumento que el texto local permite comprobar. El v. 12 dice **ויאמינו בדבריו ישירו תהלתו**, y muchas versiones traducen «creyeron en sus palabras». Eric objeta que, si creyeron de verdad, el v. 13 sería contradictorio: «Pronto ellos se olvidaron de sus obras». Por eso propone leer que exhibieron una fidelidad aparente, sostenida por lo que acababan de ver, y la compara con #shemot_14_31, donde el pueblo ve la gran mano y teme. La TTH local ya traduce «se afirmaron en sus palabras», no «creyeron», y el v. 24 confirma el contraste con **לא האמינו לדברו**, «no se afirmaron en su palabra». La lectura de Eric tiene así apoyo textual en la secuencia, aunque la oposición entre dos construcciones del verbo que menciona necesita estudio gramatical.
 
-## Tierra despreciada y rebelión repetida: vv. 24-33
+Los vv. 14-15 describen el deseo en el desierto y la respuesta de יהוה: **ויתן להם שאלתם וישלח רזון בנפשם**. Eric advierte que Elohim puede conceder lo que se le exige con desafío y, al mismo tiempo, alejarse; eso es la flaqueza. Lo aplica contra los mensajes que prometen vivir como príncipes y contra el afán de títulos religiosos, y lo contrasta con #eijah_3_26-27: es bueno esperar en silencio y llevar el yugo. La concesión con flaqueza está en el verso; las aplicaciones a la predicación contemporánea son de la clase.
 
-En vv. 24-27 el pueblo desprecia la tierra deseable, no cree en la palabra de יהוה y murmura en sus tiendas. Eric enlaza la incredulidad con el rechazo de una promesa ya hablada. **מאסו**, _maasu_, significa despreciar o rechazar; **לא האמינו לדברו**, _lo he'eminu lidvaro_, niega confianza en su palabra. El texto no presenta el problema como una mera dificultad logística, sino como una evaluación negativa de lo que יהוה había prometido.
+## Envidia, becerro e intercesión — 106:16-23 #tehilim_106_16-23
 
-Los vv. 28-31 recuerdan Baal Peor. El pueblo se une a **בעל פעור**, come sacrificios de muertos y provoca la ira; entonces Pinjás se levanta y detiene la plaga. Eric advierte que la memoria debe incluir tanto la bondad de יהוה como la seriedad de la mezcla idolátrica. La expresión **זבחי מתים**, _zivjei metim_, se relaciona normalmente con sacrificios ofrecidos a muertos o a poderes de muerte; la discusión de la clase contra traducir automáticamente toda referencia como «ídolos» es una precisión léxica útil, aunque el contexto sí describe culto prohibido.
+En los vv. 16-18 el pueblo envidia a Moshéh y a Aharón, y la tierra traga a Datán. Eric observa que el ser humano resiste la autoridad que hace lo correcto, pero tolera a quien lo domina, y lo prueba con #2_corintios_11_20, donde se soporta al que esclaviza. Aplica la escena a maestros actuales que atraen con apariencia religiosa. El salmo afirma la envidia y el juicio; la ley general sobre la autoridad es una observación pastoral.
 
-El v. 31 dice que la acción de Pinjás le fue contada por justicia para generación tras generación. La nota no convierte este relato judicial en un modelo para violencia privada. Su fuerza local es que la plaga cesó y la crisis fue tratada como una ruptura grave del pacto. En vv. 32-33 el pueblo provoca a יהוה en las aguas de Meribá y Moshe sufre por causa de ellos, porque amargaron su espíritu y él habló precipitadamente con sus labios. Eric conserva la responsabilidad comunitaria sin borrar la responsabilidad personal del líder: el texto dice ambas cosas.
+El v. 19 dice **יעשו עגל בחרב**, «Hicieron un becerro en Joreb», y el v. 20 lo interpreta: **וימירו את כבודם בתבנית שור אכל עשב**. Eric relaciona **כבודם** con el peso de la honra que יהוה les había dado: el pueblo cambió esa honra por la figura de un buey. La TTH traduce «intercambiaron la honra de ellos», de modo que la idea de sustitución está en el texto. Los vv. 21-22 dan la raíz: «Olvidaron a El, su Salvador».
 
-## Mezcla, sangre y compasión del pacto: vv. 34-46
+En el v. 23 Moshéh se pone **בפרץ**, en la brecha, para hacer volver el ardor de יהוה. Eric precisa que Elohim no revocó lo que había determinado: el juicio se cumplió de otro modo, dosificado en cuarenta años de desierto, como en otros casos de condena repartida en el tiempo. Advierte, por tanto, que la ausencia de un juicio espectacular no significa que no haya juicio. El verso afirma la intercesión y su efecto inmediato; la relación con los cuarenta años es una lectura canónica de la clase.
 
-La segunda sesión retoma el relato con el mandato que no obedecieron: **לא השמידו את העמים**, «no destruyeron a los pueblos» que יהוה había indicado. En vv. 35-39 la secuencia es explícita: se mezclaron con las naciones, aprendieron sus obras, sirvieron a sus ídolos y estos se volvieron trampa; sacrificaron hijos e hijas a demonios, derramaron sangre inocente y contaminaron la tierra. **ויתערבו**, _vayit'arvu_, significa mezclarse o entreverarse. Eric aplica esta imagen a aprender prácticas de las figuras y ambientes que dominan una cultura; esa extensión contemporánea es su aplicación, mientras el texto concreta la mezcla en obras, culto y sangre.
+## Tierra despreciada, otra autoridad y el celo de Pinjás — 106:24-33 #tehilim_106_24-33
 
-El v. 36 llama a los objetos de culto **עצביהם**, _atsaveihem_, «sus ídolos» o imágenes dolorosas. La corrección de Eric sobre los «grandes difuntos» de las naciones puede ayudar a discutir el campo de referencia, pero no debe borrar que el salmo denuncia servicio idolátrico. La expresión **למוקש**, _lemokes_, «por trampa», explica la fuerza contextual: aquello a lo que sirven termina capturándolos.
+El pueblo desprecia la tierra deseada, no se afirma en la palabra, murmura y no escucha la voz de יהוה (#tehilim_106_24-25). Por eso Él levanta la mano para hacer caer su simiente **בגוים** (#tehilim_106_27). Eric deduce que las tribus dispersas pasaron a ser naciones sin genealogía y rechaza la búsqueda de ascendencia hebrea como requisito. El verso habla de dispersión; la conclusión sobre las diez tribus es histórica y teológica, y queda pendiente.
 
-Los vv. 40-43 describen la respuesta de יהוה: ira contra su pueblo, entrega en manos de naciones y opresión por enemigos. Sin embargo, el v. 43 repite la tensión del salmo: muchas veces los libró, pero ellos se rebelaban contra su consejo y se hundían en su iniquidad. Eric insiste en que la paciencia no debe confundirse con aprobación. El texto une rescate repetido y rebelión repetida sin diluir ninguno de los dos.
+En el v. 28, **ויצמדו לבעל פעור**, Eric formula un principio: rechazar una autoridad es siempre obedecer a otra, y no se deja de escuchar a Elohim para luego caer, sino que se deja de escucharlo porque ya se oye otra voz. Atribuye la idea a Erich Fromm y la ilustra con la infidelidad en la pareja. El verbo «se unieron» apoya la imagen de adhesión; la cita del autor moderno queda pendiente. Para **זבחי מתים** la clase menciona tres lecturas posibles: sacrificios a dioses muertos o inertes, una práctica literal con muertos, o un eufemismo para demonios. La TTH traduce «sacrificios para los muertos» y deja abierta la cuestión.
 
-Los vv. 44-46 contienen el giro de misericordia. יהוה vio la angustia, oyó el clamor, **ויזכר להם בריתו**, «recordó para ellos su pacto», y se arrepintió conforme a la abundancia de su **חסד**. Eric distingue aquí la misericordia leal del pacto de una simple tolerancia. **ברית**, _berit_, es pacto o alianza; la relación con una restauración de la relación es exacta en fuerza contextual. **נחם**, _najam_, puede expresar compadecerse, lamentar o cambiar de disposición; «volvió su rostro por compasión» es una paráfrasis pastoral, no una traducción única. El v. 46 añade que יהוה les dio compasión ante quienes los llevaban cautivos: la misericordia produce una situación histórica visible.
+El v. 30 dice **ויעמד פינחס ויפלל**. Eric explica el verbo como intervenir en un juicio, y la TTH ofrece «medió (O, juzgó)». Junto con Moshéh en el v. 23, Pinjás es para la clase un ejemplo del celo de יהוה. El v. 31 añade que «le consideró a él justicia»: Eric observa que aquí la **צדקה** produce un juicio contundente, y lee **עד עולם** como un tiempo que Elohim mismo determina, no necesariamente perpetuo, por lo que relaciona el sacerdocio de Pinjás con el sacerdocio más amplio de #1_pedro_2_9. El texto afirma la justicia contada por generaciones; la reinterpretación del sacerdocio es desarrollo de la clase.
 
-## Reunión, confesión y aleluya final: vv. 47-48
+Los vv. 32-33 recuerdan Meribá: amargaron el espíritu de Moshéh y habló imprudentemente. Eric extrae una advertencia personal: no permitir que los demás cambien el propio ánimo. El texto atribuye el daño a ambos lados, al pueblo que provoca y al líder que habla.
 
-El cierre pide: **הושיענו יהוה אלהינו וקבצנו מן הגוים**, «sálvanos, יהוה nuestro Elohim, y reúnenos de entre las naciones». Eric relaciona esta súplica con el final del salmo anterior y con el deseo de volver a confesar o agradecer el nombre santo. El verbo **קבץ**, _qavats_, significa reunir o recoger; el texto convierte la memoria histórica en oración por una comunidad dispersa. La petición no niega el juicio sufrido, sino que pide una restauración para que el pueblo pueda dar gracias y gloriarse en la alabanza de יהוה.
+## Mezcla, ídolos y sangre — 106:34-43 #tehilim_106_34-43
 
-El v. 48 bendice a יהוה, Elohim de Israel, desde la eternidad hasta la eternidad, y el pueblo responde «amén, aleluya». El salmo que empezó confesando bondad termina confesando soberanía y pertenencia. Eric observa que el cierre no es una salida triunfalista que borra los pecados narrados: la alabanza final se vuelve creíble precisamente porque recuerda el pecado, el juicio, la intercesión y el pacto.
+La segunda sesión retoma con el mandato no cumplido: no destruyeron a los pueblos, **ויתערבו בגוים וילמדו מעשיהם** (#tehilim_106_34-35). Eric insiste en que esto no se dice sólo de las diez tribus: el «hemos pecado» del v. 6 abarca a todo el pueblo, y recuerda que Yejezkel presenta a la hermana menor como más corrompida (#yejezkel_23_11). La inclusión de todo el pueblo está en el salmo; la comparación entre casas es una conexión profética de la clase.
+
+En el v. 36, **ויעבדו את עצביהם**, Eric corrige la traducción «ídolos»: propone que se trata de los grandes difuntos, figuras humanas veneradas por las naciones, y lo aplica a quienes hoy siguen a figuras del espectáculo o de la política. La TTH traduce «ídolos» y el v. 38 habla de **לעצבי כנען** a quienes se sacrificaron hijos, de modo que el texto denuncia culto, no sólo admiración. La propuesta de la clase queda como lectura discutible. Lo que sí resalta el verso es **למוקש**: aquello a lo que sirven se vuelve trampa.
+
+Los vv. 37-39 no suavizan nada: hijos e hijas sacrificados **לשדים**, sangre inocente, tierra contaminada y fornicación con sus acciones. Los vv. 40-43 describen la ira, la entrega en manos de naciones y la repetición: «Muchas veces los rescató; pero ellos fueron amargos en su propio consejo».
+
+## El pacto recordado, la súplica y el amén — 106:44-48 #tehilim_106_44-48
+
+El giro llega en el v. 44: Él miró su estrechez y escuchó su grito. Eric dice que ahí se manifiesta el mayor acto del poder de Elohim: no la resurrección de un muerto ni la sujeción de espíritus, sino volver su rostro hacia el pueblo y circuncidar el corazón para que no repita a sus padres; lo conecta con #lucas_10_20. El salmo afirma que miró, escuchó y recordó; la circuncisión del corazón es una conexión teológica de la clase.
+
+En el v. 45, **ויזכר להם בריתו וינחם כרב חסדו**, Eric explica **וינחם** como volver a restablecer la relación original conforme a la abundancia de su bondad, y en el v. 46 subraya **לרחמים**: los dio para compasiones delante de sus captores. Aquí su distinción entre jesed y rajamim encuentra base en el texto, porque los dos términos aparecen en versos sucesivos con funciones distintas, aunque la definición exacta de cada uno sigue siendo de la clase.
+
+La súplica del v. 47 pide salvación y reunión desde las naciones **להדות לשם קדשך להשתבח בתהלתך**. Eric lee el último verbo como participar de la tranquilidad, y la TTH lo traduce «para tener calma en tu alabanza», lo que respalda su lectura. Relaciona el cierre con el salmo estudiado en la sesión anterior, cuyo deseo final también era confesar el Nombre. El v. 48 bendice a יהוה «desde tiempo antiguo hasta tiempo futuro», y todo el pueblo responde **אמן הללו יה**. Eric cierra con #habakuk_3_17-18: aunque falte lo necesario, alegrarse en el Elohim de la salvación, sin afanarse, porque Él tiene el control.
 
 ## Léxico clave
 
-| Forma fuente | Transliteración | Sentido normal                            | Fuerza contextual                                 | Relación                                                                 |
-| ------------ | --------------- | ----------------------------------------- | ------------------------------------------------- | ------------------------------------------------------------------------ |
-| **חסד**      | _jesed_         | bondad leal, misericordia, amor constante | Base de la alabanza y de la restauración          | Exacta; «solidaridad» es glosa pedagógica de Eric.                       |
-| **זכר**      | _zakhar_        | recordar, traer a memoria                 | La memoria activa de las obras y del pacto        | Exacta; darle «preeminencia» es explicación aproximada.                  |
-| **גבורות**   | _gevurot_       | obras poderosas, actos de fuerza          | Hechos que deben ser narrados en alabanza         | Exacta; «preservar la vida» es aplicación contextual.                    |
-| **תאוה**     | _taavah_        | deseo, anhelo, apetito                    | Deseo que se vuelve prueba en el desierto         | Exacta; distinguir concesión de bendición es aplicación de Eric.         |
-| **וימירו**   | _vayamiru_      | cambiaron, sustituyeron                   | Reemplazo de la gloria por una figura             | Exacta en la acción; la crítica a imágenes contemporáneas es aplicación. |
-| **ברית**     | _berit_         | pacto, alianza                            | Motivo por el que יהוה recuerda y tiene compasión | Exacta; restauración de relación es fuerza contextual.                   |
-| **קבץ**      | _qavats_        | reunir, recoger                           | Petición de retorno desde las naciones            | Exacta; aplicación escatológica requiere otros textos.                   |
+| Forma            | Transliteración | Sentido normal                            | Fuerza en el pasaje                                                                                     | Equivalencia                                                        |
+| ---------------- | --------------- | ----------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------- |
+| **(חסדו)**       | jasdó           | su bondad leal, su favor                  | En 106:1 y 106:45 sostiene la alabanza y el giro final; Eric lo llama «piedad» o «solidaridad».        | Aproximada: «solidaridad» es glosa pedagógica.                      |
+| **(לרחמים)**     | lerajamim       | para compasiones, amor entrañable         | En 106:46 describe el trato que reciben ante los captores; la clase lo distingue de **חסדו** (v. 1 y v. 45).           | Aproximada; la distinción entre ambos es de la clase.               |
+| **(שמרי)**       | shomrei         | los que guardan, custodian                | En 106:3 Eric lo explica con el guardar y cultivar del jardín.                                         | Aproximada: «cultivar» procede del paralelo con Bereshit.           |
+| **(גויך)**       | goyeja          | tu nación                                 | En 106:5 designa al pueblo de יהוה; la clase niega que goy signifique «pagano».                    | Exacta en el uso del verso.                                         |
+| **(השכילו)**     | hiskilu         | entendieron, comprendieron                | En 106:7 la clase lo explica como discernir las maravillas.                                            | Exacta.                                                             |
+| **(ויאמינו)**    | vayaamínu       | se afirmaron, creyeron                    | En 106:12 la TTH traduce «se afirmaron»; Eric lo lee como fidelidad aparente frente al v. 13.          | Aproximada: «creer» y «afirmarse» comparten el campo de la firmeza. |
+| **(רזון)**       | razón           | flaqueza, consunción                      | En 106:15 es la consecuencia de la petición concedida.                                                 | Exacta.                                                             |
+| **(וימירו)**     | vayamiru        | intercambiaron                            | En 106:20 la honra se cambia por una figura; no debe confundirse con **וימרו** del v. 7.               | Exacta.                                                             |
+| **(ויפלל)**      | vayefalel       | medió, juzgó                              | En 106:30 la TTH da ambas opciones; Eric lo explica como intervenir en juicio.                         | Exacta en sus dos opciones.                                         |
+| **(עצביהם)**     | atsabeihem      | sus ídolos, sus imágenes                  | En 106:36 la clase propone «grandes difuntos»; el v. 38 los asocia con sacrificios.                    | Pedagógica: la propuesta de la clase no se adopta.                  |
+| **(להשתבח)**     | lehishtabeaj    | gloriarse, tener calma                    | En 106:47 la TTH traduce «para tener calma», como la clase.                                            | Aproximada; el verbo admite ambos sentidos.                         |
 
 ## Mapa de la enseñanza de Eric
 
-| Unidad textual     | Observación concreta de la clase                                                                                                                   | Evaluación frente al texto local                                                                                                                     |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| #tehilim_106_1-5   | La alabanza nace de reconocer la bondad y los hechos de יהוה; guardar el juicio implica cultivar y practicar lo correcto.                          | Apoyo directo para bondad, obras, justicia y vida comunitaria; cultivar es ampliación pedagógica.                                                    |
-| #tehilim_106_6-12  | «Hemos pecado con nuestros padres» incluye a todo el pueblo; la ingratitud comienza al olvidar las obras y termina enfrentando la palabra de יהוה. | El pronombre colectivo y **לא זכרו** lo sostienen; la aplicación a comunidades actuales pertenece a Eric.                                            |
-| #tehilim_106_13-23 | El pueblo se apresura, desea, fabrica el becerro y cambia la gloria; Moshe se coloca en la brecha.                                                 | Apoyo textual directo para olvido, deseo, sustitución e intercesión; el lenguaje del mayor poder es desarrollo teológico.                            |
-| #tehilim_106_24-33 | Rechazar la tierra, mezclarse con cultos y rebelarse en Meribá muestra que la pertenencia tribal no produce superioridad moral.                    | El salmo confiesa fallos de generaciones y líderes; la aplicación contra el orgullo religioso es pedagógica.                                         |
-| #tehilim_106_34-46 | Aprender las obras de las naciones y seguir figuras o prácticas ajenas puede convertir la cultura en trampa; aun así, יהוה recuerda su pacto.      | El texto habla de mezcla, ídolos, sangre y pacto; figuras públicas modernas son aplicación, mientras **ברית** es fundamento directo de la compasión. |
-| #tehilim_106_47-48 | La memoria termina pidiendo salvación y reunión para volver a agradecer el nombre santo.                                                           | Apoyo textual directo; las conexiones con reunión final y restauración más amplia son intertextuales.                                                |
+| Unidad textual     | Observación concreta de la clase                                                                                                                                 | Tratamiento en esta nota                                                                                                                                  |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| #tehilim_106_1-5   | La forma breve del Nombre va al final; **חסדו** es solidaridad, distinta de la compasión del v. 46; guardar es cultivar; **גויך** muestra que goy no significa pagano.                            | **Clarificación léxica y apoyo textual**: el v. 5 llama **גויך** al pueblo; la distinción entre bondad y compasión se apoya en los vv. 45-46; el resto es pedagógico. |
+| #tehilim_106_6-11  | El orante se incluye en el pecado como Daniel; no discernir las maravillas impide ver cualquier otra; la salvación como refugio.                                 | **Apoyo textual e inferencia cualificada**: el «nosotros» y **לא השכילו** están en el texto; la lectura de **וימרו** como «cambiaron» se corrige.           |
+| #tehilim_106_12-15 | «Creyeron» debe leerse como fidelidad aparente, porque enseguida olvidaron; la petición concedida trae flaqueza.                                                  | **Apoyo textual**: la TTH dice «se afirmaron» y el v. 24 confirma el contraste; las aplicaciones contemporáneas son de la clase.                          |
+| #tehilim_106_16-33 | Se resiste la autoridad justa y se tolera la que domina; el juicio se dosificó en cuarenta años; rechazar una autoridad es obedecer a otra; Pinjás interviene en juicio. | **Inferencia cualificada y pendiente de verificar**: envidia, brecha, adhesión y mediación están en el texto; las citas modernas y la lectura de **עולם** quedan pendientes. |
+| #tehilim_106_34-43 | Todo el pueblo, no sólo las diez tribus, se mezcló; **עצביהם** serían grandes difuntos venerados.                                                               | **Apoyo textual y propuesta no adoptada**: la inclusión de todo el pueblo se sostiene; el v. 38 vincula **לעצבי כנען** con sacrificios, contra la reducción a figuras humanas. |
+| #tehilim_106_44-48 | El mayor acto de poder es volver el rostro y circuncidar el corazón; la súplica busca tranquilidad en la alabanza.                                               | **Apoyo textual e inferencia cualificada**: «para tener calma» está en la TTH; la circuncisión del corazón es conexión teológica.                         |
 
 ## Pendiente de verificar
 
-- [ ] Cotejar los matices de **חסד**, **נחם** y **זבחי מתים** en léxicos y comentarios antes de convertir las glosas en conclusiones exclusivas.
-- [ ] Comparar la intercesión de Moshe en el v. 23 y la acción de Pinjás en el v. 30 sin borrar la diferencia entre intercesión y juicio.
-- [ ] Estudiar la relación literaria entre el cierre de Tehilim 105 y la petición de Tehilim 106:47 antes de hacer de la reunión desde las naciones una interpretación única.
+- [ ] Verificar la taxonomía que propone la clase entre goy, am, leom y otras designaciones de pueblos, y la aplicación a las diez tribus dispersas.
+- [ ] Cotejar en léxicos la distinción entre jesed y rajamim antes de convertirla en regla general.
+- [ ] Estudiar la diferencia gramatical que la clase señala entre dos construcciones de la raíz אמן en 106:12 y #shemot_14_31.
+- [ ] Localizar la enseñanza de Jabad sobre el cese del man y la frase atribuida a Einstein que la clase cita de memoria.
+- [ ] Localizar la referencia de Erich Fromm sobre la rebelión como obediencia a otra autoridad.
+- [ ] Verificar el uso del título «padres del mundo» para maestros antiguos que la clase menciona al hablar de 106:15.
+- [ ] Cotejar las lecturas de **זבחי מתים** y la propuesta de leer **עצביהם** como grandes difuntos en léxicos y comentarios.
+- [ ] Contrastar la lectura de **עד עולם** en 106:31 como tiempo determinado por Elohim con otros usos de la expresión.
 
 ## Conclusión
 
-Tehilim 106 no permite una memoria selectiva. Recuerda el mar abierto y el becerro, la palabra creída y la tierra despreciada, la rebelión y la intercesión, la mezcla con las naciones y la sangre derramada. Eric acierta al llevar la exposición hacia la confesión colectiva y contra la superioridad religiosa: el salmista dice «hemos pecado con nuestros padres». Pero el último recuerdo no es solo el pecado; es que יהוה vio la angustia, oyó el clamor y recordó su pacto. Por eso la oración puede pedir salvación y reunión, y por eso el pueblo termina respondiendo: amén, aleluya.
+Tehilim 106 no permite una memoria selectiva. Recuerda el mar abierto y el becerro, la palabra en la que se afirmaron y la tierra despreciada, la brecha y la plaga, la mezcla con las naciones y la sangre derramada. Eric acierta al leer el v. 12 a la luz del v. 13: una fidelidad que dura lo que dura la impresión del milagro no sostiene a nadie. Lo que sostiene al pueblo es que יהוה miró su estrechez, escuchó su grito y recordó su pacto. Por eso la súplica puede pedir reunión y calma en la alabanza, y por eso todo el pueblo responde: amén, aleluya.
 
 ## Ver también
 
-- [[tehilim_105_memoria_pacto_exodo|Tehilim 105: memoria, pacto y éxodo]]
-- [[tehilim_112_temor_generosidad_y_luz|Tehilim 112: temor, generosidad y luz]]
+- [[tehilim_105_memoria_pacto_y_exodo|Tehilim 105: memoria del pacto, Yosef y la salida de Mitzráim]]
+- [[tehilim_107_redencion_clamor_y_ciudad_de_habitacion|Tehilim 107: redención, clamor y ciudad de habitación]]
 
 ## Créditos
 

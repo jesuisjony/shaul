@@ -1,6 +1,6 @@
 ---
 title: "Tehilim 19: del testimonio de los cielos al retorno por la Torah"
-description: "Estudio desarrollado de Tehilim 19 sobre la creación que anuncia, la Torah que restaura y la oración que pide una vida limpia."
+description: "Estudio de Tehilim 19: los cielos que cuentan como figura del pueblo que anuncia, la tienda del sol, la Torah que hace volver y la oración por limpieza y reconciliación."
 date: 2026-07-28
 tags:
   - tehilim
@@ -12,116 +12,148 @@ tags:
 references:
   - "#tehilim_19_1"
   - "#tehilim_19_2"
+  - "#tehilim_19_3"
+  - "#tehilim_19_4"
   - "#tehilim_19_5"
+  - "#tehilim_19_6"
+  - "#tehilim_19_7"
   - "#tehilim_19_8"
+  - "#tehilim_19_9"
+  - "#tehilim_19_10"
+  - "#tehilim_19_11"
   - "#tehilim_19_12"
+  - "#tehilim_19_13"
+  - "#tehilim_19_14"
   - "#tehilim_19_15"
+  - "#bereshit_1_6"
+  - "#romanos_10_18"
+  - "#filipenses_2_15"
+  - "#daniel_12_3"
+  - "#yeshayahu_60_21"
+  - "#tehilim_84_12"
+  - "#hechos_17_30"
+  - "#marcos_5_19"
+  - "#hoshea_8_12"
+  - "#2_timoteo_3_15"
 sources:
   - "https://www.youtube.com/watch?v=dyO6rpptfMk"
   - "docs/scriptures/oe/json/psalms/19.json"
+  - "docs/scriptures/tth/json/tehilim.json"
 source_ids:
   - "youtube:dyO6rpptfMk"
-translation: "[OE]"
+translation: "[OE, TTH]"
 ---
 
 # Tesis
 
-Tehilim 19 presenta un movimiento deliberado: los cielos y el ciclo del día proclaman la gloria de יהוה; la Torah interpreta esa gloria como palabra que devuelve la vida, hace sabio al sencillo y alumbra los ojos; finalmente, el siervo pide que esa palabra gobierne también sus faltas ocultas y sus palabras interiores. La clase del hermano Eric de Jesús Rodríguez Mendoza insiste en que el salmo no debe quedar reducido a una descripción cosmológica: los que han recibido luz tienen que declarar la grandeza de יהוה con una vida que corresponda a su palabra. El texto sostiene esa dirección práctica, aunque algunas conexiones de la clase con Bereshit, Filipenses e Isaías son aplicaciones intertextuales y no explicaciones únicas del salmo.
+Tehilim 19 pasa de los cielos que cuentan la gloria de El a la Torah que hace volver la vida y termina en la oración del siervo que pide ser limpiado y aceptado. La clase del hermano Eric de Jesús Rodríguez Mendoza lee la primera mitad desde el uso que hace Pablo del v. 5 en Romanos 10: los cielos que anuncian no son sólo los astros, sino el pueblo que, como luminarias, cuenta lo que יהוה hizo. Desde allí, la Torah es la palabra que produce el retorno y el testimonio se demuestra con la vida. Esta nota conserva esa lectura y la distingue del sentido poético inmediato del salmo.
 
 ## Alcance de la nota
 
-Esta nota sigue Tehilim 19 en orden textual y contrasta las observaciones concretas de la clase con el texto hebreo local de OE. La transcripción automática se usó para localizar el desarrollo de Eric, no se presenta como cita literal. Cuando se menciona una conexión externa, se distingue entre lo que el salmo afirma y la inferencia que la clase propone.
+La clase recorre el salmo completo en orden y ubica Tehilim 19 en su serie: el 16 se estudió entre los *mijtam*, el 17 entre las oraciones y el 18 entre los cánticos. El hebreo procede del corpus OE local, normalizado sin barras; la TTH local no tiene superscripción y numera un verso por debajo del OE (TTH 19:1 corresponde a OE 19:2), por lo que cada celda indica su número. La transcripción automática se usa para reconstruir la enseñanza, no como cita literal. Las conexiones de la clase con Bereshit, Romanos, Filipenses, Daniel, Isaías y Hechos se marcan como lecturas intertextuales.
 
 ## Hoja de comparación
 
-| Referencia        | Texto hebreo local (OE, sin nikud)                                                                                                                                                                          | Función en la enseñanza                                                                                                                                             |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| #tehilim_19_1     | למנצח מזמור לדוד                                                                                                                                                                                            | Encabezado: composición atribuida a David y dirigida al victorioso.                                                                                                 |
-| #tehilim_19_2-5   | השמים מספרים כבוד אל ומעשה ידיו מגיד הרקיע; יום ליום יביע אמר ולילה ללילה יחוה דעת; אין אמר ואין דברים בלי נשמע קולם; בכל הארץ יצא קום ובקצה תבל מליהם לשמש שם אהל בהם                                      | Los cielos y el ritmo del día anuncian sin discurso audible y su testimonio alcanza toda la tierra.                                                                 |
-| #tehilim_19_6-7   | והוא כחתן יצא מחפתו ישיש כגבור לרוץ ארח; מקצה השמים מוצאו ותקופתו על קצותם ואין נסתר מחמתו                                                                                                                  | El sol se describe como esposo y corredor; su recorrido hace visible la extensión de su alcance.                                                                    |
-| #tehilim_19_8-11  | תורת יהוה תמימה משיבת נפש עדות יהוה נאמנה מחכימת פתי; פקודי יהוה ישרים משמחי לב מצות יהוה ברה מאירת עינים; יראת יהוה טהורה עומדת לעד משפטי יהוה אמת צדקו יחדו; הנחמדים מזהב ומפז רב ומתוקים מדבש ונפת צופים | La segunda mitad nombra la Torah, el testimonio, los preceptos, el mandamiento, el temor y los juicios de יהוה como palabra completa, fiel, recta, pura y deseable. |
-| #tehilim_19_12-15 | גם עבדך נזהר בהם בשמרם עקב רב; שגיאות מי יבין מנסתרות נקני; גם מזדים חשך עבדך אל ימשלו בי אז איתם ונקיתי מפשע רב; יהיו לרצון אמרי פי והגיון לבי לפניך יהוה צורי וגאלי                                       | El orante pasa de alabar la palabra a pedir discernimiento, limpieza y aceptación de sus palabras y pensamientos.                                                   |
+| Referencia | Hebreo (OE, sin nikud) | TTH (ES, numeración propia) | Función en la enseñanza |
+| --- | --- | --- | --- |
+| #tehilim_19_1 | למנצח מזמור לדוד | — | Encabezado; la TTH local no lo contiene. |
+| #tehilim_19_2 | השמים מספרים כבוד אל ומעשה ידיו מגיד הרקיע | TTH 19:1: «Los cielos cuentan la gloria de El⁶¹, y la obra de sus manos da a conocer la expansión.» | Los cielos y el *raquía* anuncian. |
+| #tehilim_19_3 | יום ליום יביע אמר ולילה ללילה יחוה דעת | TTH 19:2: «El día al día hace fluir palabra, y la noche a la noche le muestra conocimiento.» | Día y noche transmiten. |
+| #tehilim_19_4 | אין אמר ואין דברים בלי נשמע קולם | TTH 19:3: «No hay dicho ni hay palabras, sin que se escuche su voz.» | Sintaxis discutida en la clase. |
+| #tehilim_19_5 | בכל הארץ יצא קום ובקצה תבל מליהם לשמש שם אהל בהם | TTH 19:4: «Por toda la tierra salió la voz de ellos, y por el extremo del Tevel⁶² sus palabras.» … «Para el sol puso tienda en ellos.» | Verso citado en Romanos 10:18. |
+| #tehilim_19_6 | והוא כחתן יצא מחפתו ישיש כגבור לרוץ ארח | TTH 19:5: «Y él como esposo sale de su cama nupcial, se regocija como fuerte al correr por el camino.» | El esposo que sale de la *jupá*. |
+| #tehilim_19_7 | מקצה השמים מוצאו ותקופתו על קצותם ואין נסתר מחמתו | TTH 19:6: «Desde un extremo de los cielos es su salida, y su circuito hasta los extremos de ellos; y no hay quien se esconda de su calor.» | Recorrido de extremo a extremo. |
+| #tehilim_19_8 | תורת יהוה תמימה משיבת נפש עדות יהוה נאמנה מחכימת פתי | TTH 19:7: «La Torah de יהוה es completa, hace volver el aliento⁶³; el testimonio de יהוה es firme, hace sabio al simple;» | La Torah hace volver. |
+| #tehilim_19_9 | פקודי יהוה ישרים משמחי לב מצות יהוה ברה מאירת עינים | TTH 19:8: «los estatutos de יהוה son rectos, alegran el corazón; el mandamiento de יהוה es puro, ilumina los ojos.» | Encargos que alegran; mandamiento transparente. |
+| #tehilim_19_10 | יראת יהוה טהורה עומדת לעד משפטי יהוה אמת צדקו יחדו | TTH 19:9: «el temor de יהוה es limpio, permanece para siempre; los juicios de יהוה son verdad, son justos juntamente;» | Temor compatible con la santidad. |
+| #tehilim_19_11 | הנחמדים מזהב ומפז רב ומתוקים מדבש ונפת צופים | TTH 19:10: «¡deseables más que el oro y más que mucho oro puro, y más dulces que la miel y el destilar de los panales!» | Valor de la palabra. |
+| #tehilim_19_12 | גם עבדך נזהר בהם בשמרם עקב רב | TTH 19:11: «También tu siervo es advertido⁶⁴ por ellos, en guardarlos hay mucha recompensa.» | Eric lee **נזהר** como «iluminado». |
+| #tehilim_19_13 | שגיאות מי יבין מנסתרות נקני | TTH 19:12: «¿Quién discernirá sus errores? De los que son ocultos, límpiame.» | Errores y faltas ocultas. |
+| #tehilim_19_14 | גם מזדים חשך עבדך אל ימשלו בי אז איתם ונקיתי מפשע רב | TTH 19:13: «También de los insolentes retén a tu siervo, no dominarán en mí.» … «Entonces seré completo, y seré limpio de gran transgresión.» | Soberbia que no debe gobernar. |
+| #tehilim_19_15 | יהיו לרצון אמרי פי והגיון לבי לפניך יהוה צורי וגאלי | TTH 19:14: «Serán para deleite los dichos de mi boca y la meditación de mi corazón delante de ti, יהוה, mi Roca y mi Redentor.» | Boca y corazón aceptados. |
 
-## Los cielos cuentan: testimonio sin voz, 19:1-7 #tehilim_19_1-7
+## Los cielos que cuentan y el pueblo que anuncia: vv. 2-4
 
-Eric lee el inicio como una oda a la creación y a la palabra de יהוה. Observa que el verbo de “contar” no describe un simple ruido, sino un anuncio ordenado: los cielos declaran la gloria y el firmamento comunica la obra de sus manos. El salmo confirma esa personificación poética. Día a día brota un dicho y noche a noche se transmite conocimiento, pero el versículo 4 aclara la paradoja: no hay “dicho” ni “palabras” cuyo sonido se oiga. El testimonio es universal sin depender de una voz humana audible.
+Eric parte de una pregunta que atribuye a los comentaristas judíos: ¿cómo pueden contar unos cielos inanimados? Cuando la lectura literal no encaja, se pasa a la metáfora. El verbo **מספרים** lo explica como enumerar y registrar para luego hacer público, no como un simple ruido. Advierte además contra la enseñanza medieval de los siete cielos: la Escritura usa varias palabras para el cielo según sus funciones, pero eso no prueba siete niveles.
 
-La clase conecta esta imagen con Bereshit 1:6-18. Eric explica **(רקיע)**, _raqia_, como una pantalla o extensión que separa y distingue, y rechaza usar el pasaje para defender una teoría física de la tierra plana. La conexión ayuda a escuchar la función de separación y de gobierno que él ve en Bereshit; sin embargo, Tehilim 19 no define por sí solo toda la cosmología de Bereshit. El dato firme del salmo es que el _raqia_ anuncia la obra de יהוה y que el alcance del mensaje sale por toda la tierra.
+Para **הרקיע** vuelve a Bereshit 1:6-18 (#bereshit_1_6). Lo entiende como una pantalla de separación que distingue unas aguas de otras y en la que se colocan las luminarias para separar el día de la noche, ser señales, marcar los tiempos fijados y gobernar. Rechaza usar el término para sostener una tierra plana bajo una cúpula: se puede creer lo que se quiera, dice, pero sin forzar la Escritura. La TTH traduce «la expansión»; la explicación como pantalla separadora es la lectura funcional de la clase.
 
-Eric también cuestiona la tradición medieval de los “siete cielos”. La clase observa que la existencia de varias palabras bíblicas relacionadas con cielo no demuestra por sí misma siete niveles celestiales. Esa cautela es metodológicamente correcta: el salmo usa **(שמים)**, _shamayim_, en plural, pero la forma plural no constituye una descripción técnica de grados invisibles. La imagen central es testimonio y alcance, no un mapa astronómico.
+El paso decisivo de la clase es Filipenses 2:15 (#filipenses_2_15): los hijos de Elohim resplandecen como luminares en medio de una generación torcida. Si las luminarias del firmamento gobiernan y distinguen, el pueblo cumple esa función de contar el peso de honra de El. Eric refuerza la lectura con **מעשה ידי** de Yeshayahu 60:21 (#yeshayahu_60_21), donde «la obra de mis manos» es el pueblo, y con Daniel 12:3 (#daniel_12_3), donde los entendidos resplandecen **כזהר הרקיע**, «como el resplandor del firmamento». El salmo no nombra al pueblo; la identificación es una lectura intertextual que la clase apoya en el uso apostólico del v. 5.
 
-El sol recibe una comparación doble: sale como un novio de su cámara y corre como un héroe. Eric relaciona su gobierno de día y noche con la función de distinguir, y después aplica la imagen al pueblo que debe resplandecer en medio de la generación. Filipenses 2:15-16 puede iluminar esa aplicación, donde los creyentes resplandecen como luminarias y sostienen la palabra de vida, pero no reemplaza el sentido poético de los versículos 6-7. La creación anuncia; la comunidad, por analogía apostólica, debe hacer visible en su conducta lo que anuncia.
+Eric baja la metáfora a la vida diaria: contar la gloria empieza por la propia vida. Retoma el «ocupaos en vuestra salvación» de Filipenses 2:12 y recuerda al hombre liberado en Gadara, a quien el Mesías no dejó seguirlo, sino que envió a contar a los suyos lo que יהוה había hecho con él (#marcos_5_19). Para la clase, cada discípulo cuenta como las estrellas no solo el día en que fue rescatado, sino las transformaciones que יהוה sigue haciendo. Es aplicación pastoral; el salmo habla de los cielos.
 
-## La Torah como palabra que hace volver, 19:8-11 #tehilim_19_8-11
+En el v. 3, Eric distingue **אמר** de **דברים**: *ómer* sería el dicho con carácter de orden, de quien tiene autoridad, y *devarim* las palabras que otro comunica. Propone además que el día representa la vida eterna y la noche la muerte: el sol gobierna de día, y la luna, «versión disminuida» del sol, gobierna de noche, figura del que se humilló para reinar donde no había eternidad. Con esa base lee el difícil v. 4 como una condición: si no hubiera orden de parte de יהוה, no habría palabras que comunicar ni voz que se oyera. Lo conecta con la cadena de Romanos 10:14-15 (invocar, creer, oír, predicar, ser enviado). La TTH traduce el v. 4 de otro modo, «no hay dicho ni hay palabras, sin que se escuche su voz»; la lectura condicional y el simbolismo de día y noche son propuestas de la clase.
 
-El giro del salmo no abandona la creación para tratar un asunto distinto. La gloria anunciada por los cielos se vuelve inteligible y practicable en la Torah de יהוה. Eric insiste en que “Torah” no debe estrecharse automáticamente al Pentateuco entendido como un listado aislado de leyes; en la clase representa la doctrina, instrucción, promesa y voluntad comunicada por יהוה. El salmo mismo da el marco: esa palabra es completa, fiel, recta, pura y verdadera, y produce efectos concretos en la persona.
+## Romanos 10, la tienda del sol y el esposo: vv. 5-7
 
-La primera afirmación es que la Torah es **(תמימה)**, _temimah_, íntegra o completa, y **(משיבת נפש)**, _meshivat nefesh_: devuelve, restaura o hace volver la vida. Eric desarrolla la raíz de “volver” como retorno del que se apartó; lo contrasta con una idea de arrepentimiento reducida a penitencia o sufrimiento. La observación es una aplicación lexical útil, pero el verso local no exige que cada uso español de “arrepentimiento” sea incorrecto. Sí permite afirmar que la instrucción de יהוה no solo informa: restaura al _nefesh_, la vida o persona expuesta.
+Pablo cita el v. 5 en Romanos 10:18 (#romanos_10_18): «por toda la tierra salió la voz de ellos». Eric subraya que el apóstol lo aplica a quienes anuncian la Besorah, y toma esa cita como la clave de lectura de todo el salmo. El dato es firme: Romanos cita el verso y lo refiere a la proclamación. Eric añade que **תבל** alude primero al dominio habitado por el pueblo; esa precisión geográfica es pedagógica.
 
-La forma completa del versículo mantiene juntas las dos partes: **תורת יהוה תמימה משיבת נפש** y **עדות יהוה נאמנה מחכימת פתי**. Eric no trata «Torah» como una etiqueta de un sistema separado de la vida, sino como la palabra que vuelve al ser humano y hace sabio al sencillo. Esa observación material queda probada por los participios de efecto del texto: la Torah restaura y el testimonio hace sabio. La relación entre **נפש**, _nefesh_, y «vida» es aproximada pero contextual: puede señalar la persona viviente y no solo una parte inmaterial. La aplicación de la clase contra sustituir la instrucción por técnicas humanas es pastoral; el salmo sí atribuye la restauración y la sabiduría a la palabra de יהוה.
+**לשמש שם אהל בהם** («para el sol puso tienda en ellos») le resulta a Eric una metáfora impresionante. Con Tehilim 84:12 (#tehilim_84_12), **כי שמש ומגן יהוה אלהים**, entiende el sol como figura de יהוה; si los cielos son el pueblo, el verso diría que יהוה puso su tienda en medio de quienes declaran su gloria. Relaciona **אהל** con el *ohel moed* del tabernáculo y propone que el Mesías reveló la primera parte de esa tienda, mientras falta la manifestación de la segunda; rechaza reducir esa venida a una fecha de Sukot. El texto dice que יהוה puso una tienda para el sol; la lectura encarnacional es teología de la clase.
 
-El testimonio fiel hace sabio al sencillo; los preceptos rectos alegran el corazón; el mandamiento puro alumbra los ojos. Eric advierte contra sustituir la palabra por técnicas humanas, estrategias de comunicación o una presentación diseñada para agradar. Su argumento se apoya en el propio encadenamiento del salmo: la sabiduría, el gozo y la visión vienen de los mandatos de יהוה, no de la habilidad del expositor. La clase relaciona esto con 2 Timoteo 3:15 y Hechos 17:30, donde la Escritura y el llamado divino al arrepentimiento tienen prioridad. Son conexiones apostólicas coherentes con el uso que Eric hace del salmo, pero siguen siendo conexiones; no deben presentarse como si Tehilim 19 citara esos pasajes.
+En el v. 6, **כחתן יצא מחפתו** describe al esposo que sale de la *jupá*, el palio nupcial, ya casado y llevando a la esposa; Eric lo lee como יהוה que sale con Israel. **כגבור** recuerda que יהוה es llamado *guibor*, y **לרוץ ארח** lo explica como recorrer un itinerario, tal como lo había hecho en Tehilim 119. En el v. 7, la salida desde un extremo de los cielos y el retorno al otro extremo los aplica al pueblo hebreo y a los gentiles, y **מחמתו** al calor de la proclamación y del juicio: nadie queda sin oír. El verso describe el circuito solar; la distribución entre Israel y las naciones es aplicación de la clase.
 
-## Temor, obediencia y un testimonio visible, 19:10-14 #tehilim_19_10-14
+## La Torah que hace volver: vv. 8-11
 
-El salmo llama **(יראת יהוה)**, _yirat יהוה_, al temor de יהוה: es puro y permanece para siempre. Eric aplica esta frase contra una religiosidad que confiesa temor mientras justifica una conducta opuesta a la palabra. Su punto concreto es que el temor no puede separarse de la santidad y de los juicios que el salmo acaba de llamar verdaderos. El texto respalda la unidad entre confesión y práctica, aunque la clase introduce ejemplos contemporáneos que no son necesarios para probar la afirmación.
+El giro hacia la Torah es, para Eric, el lugar donde la metáfora se vuelve práctica: el pueblo cuenta la gloria de יהוה manifestando las grandezas de su Torah. Lo apoya en Hoshea 8:12 (#hoshea_8_12), donde יהוה escribió **רבו תורתי** y Efraim lo tuvo por cosa extraña. Insiste en que **תורת יהוה** no es sólo el Pentateuco como pliego de leyes, sino la doctrina, la vida, los mandamientos, las promesas y los juramentos de יהוה.
 
-La palabra es más deseable que el oro y más dulce que la miel. Por eso el siervo dice: “también tu siervo es advertido por ellos; al guardarlos hay gran recompensa”. Eric entiende la recompensa como el fruto integral de caminar en la instrucción, no como una técnica para comprar favor. Después distingue entre errores que uno reconoce y faltas ocultas: el orante pide ser limpiado de lo que no alcanza a comprender y ser guardado de los pecados soberbios para que no gobiernen sobre él. Esta secuencia impide convertir la obediencia en orgullo espiritual: la misma Torah que instruye también revela la necesidad de limpieza.
+**תמימה** la explica como completa, y **משיבת נפש** como la que hace volver a la persona, de la raíz de *teshuvá*. Eric contrasta esa idea de regresar al camino con el «arrepentimiento» castellano asociado a penitencia y sufrimiento. Añade que el retorno lo produce יהוה: la oveja extraviada no vuelve sola, el pastor la llama, como en el final de Tehilim 119. Por eso quien comunica la Torah participa, pero no controla la salvación de otro. Cita Hechos 17:30 (#hechos_17_30), donde Elohim ordena a todos los hombres volver, y el encargo de Yosef a sus hermanos de hablar a su padre «conforme a estas palabras»: lo que hace volver es la palabra de יהוה, no la amabilidad ni la habilidad del que habla. La TTH traduce «hace volver el aliento⁶³»; la relación con *teshuvá* tiene apoyo en el verbo, y la soteriología es desarrollo de la clase.
 
-La clase desemboca en el deber de comunicar la Torah. Eric dice que el creyente participa diligentemente anunciando la palabra, pero no controla la salvación ni produce por amabilidad propia el retorno de otra persona. La analogía del pastor que llama a la oveja expresa bien la soberanía que Eric quiere preservar. El salmo confirma que la palabra es la que hace sabio, restaura y alumbra; no afirma de manera explícita toda la doctrina de responsabilidad evangelística que la clase deriva de ella.
+**עדות יהוה נאמנה מחכימת פתי** lleva a Eric a rechazar las estrategias para atraer, por ejemplo, introducir el mundo en la congregación para ganar a los jóvenes: lo que hace sabio es el testimonio, no la oratoria. Cita 2 Timoteo 3:15 (#2_timoteo_3_15) sobre las Escrituras que hacen sabio para la salvación, y añade que el testimonio se demuestra con hechos, no con saberse la Torah de memoria.
 
-El orden verbal evita una lectura triunfalista del testimonio. El siervo primero dice **גם עבדך נזהר בהם** («también tu siervo es advertido por ellos») y solo después pide limpieza de **שגיאות**, _shegigot_, errores o faltas inadvertidas, y protección frente a **מזדים**, _mezidim_, actos presuntuosos. Eric emplea esta confesión para enseñar que comunicar la Torah no coloca al expositor por encima del juicio de la palabra. La correspondencia entre _shegigot_ y «errores ocultos» es cercana en el contexto; presentar toda falta como meramente inconsciente sería más amplio que el contraste del salmo, que también distingue la presunción deliberada.
+**פקודי יהוה ישרים משמחי לב** lo traduce «los encargos rectos de יהוה», que traen el contentamiento de quien está completo en Él. **מצות יהוה ברה מאירת עינים** lo explica con la imagen de unos anteojos: *bará* sería perfectamente transparente y nítido, y por eso aclara la vista. Son glosas pedagógicas; el verso afirma que el mandamiento es puro e ilumina los ojos.
 
-## La oración final: boca, corazón y redentor, 19:15 #tehilim_19_15
+**יראת יהוה טהורה** la entiende como un temor compatible con la santidad: no hay temor de יהוה donde la conducta contradice sus mandamientos. Da como ejemplo a maestros que justifican tener dos esposas con argumentos bíblicos, cosa que él llama concupiscencia disfrazada. **משפטי יהוה אמת צדקו יחדו** lo lee como procedimientos que, juntos, portan la justicia: aplicar uno y omitir otro falta a la justicia.
 
-El cierre pide que sean aceptables ante יהוה tanto los “dichos de la boca” como la meditación del corazón. Eric subraya que el anuncio no puede ser mera palabrería: el testimonio empieza por una vida transformada y debe concordar con la Torah que se comunica. El paralelismo del verso sí une lo pronunciado con lo interior. La clase lleva esa unión hacia la práctica comunitaria; esa aplicación es pertinente, siempre que no se olvide que el salmista termina suplicando, no presumiendo, que su vida sea aceptable.
+## Iluminado, declarado sin culpa y reconciliado: vv. 12-15
 
-Llama a יהוה “mi roca y mi redentor”. Después de los cielos, el sol, la Torah y la conciencia, la última palabra es relacional: el que habla depende del que lo sostiene y rescata. Así, la obediencia no se presenta como autosalvación. El mismo que da la instrucción debe limpiar al siervo de lo oculto y guardarlo del dominio de la soberbia.
+En el v. 12, Eric entiende **נזהר** no tanto como «advertido», lectura del hebreo moderno y de la TTH, sino como «iluminado», porque es la misma palabra que **יזהרו** en el resplandor de Daniel 12:3. Admite que el matiz de advertencia existe, pero lo explica como la luz que cae sobre algo. Las dos formas comparten las consonantes זהר; si se trata de una sola raíz o de dos raíces homónimas, una «advertir» y otra «resplandecer», queda pendiente. La preferencia por «iluminado» en este verso es propuesta de la clase.
 
-Este recorrido en tres movimientos explica el énfasis de Eric sin borrar las divisiones del texto: 19:2-7 anuncia desde la creación, 19:8-11 interpreta ese anuncio mediante la Torah, y 19:12-15 deja que el oyente sea juzgado por la palabra que acaba de escuchar. La exhortación de la clase a un testimonio visible nace especialmente de ese giro final: quien comunica la gloria no queda fuera de la petición por limpieza de errores, faltas ocultas y pecados soberbios. El salmo no autoriza a presumir que el testigo ya está limpio; lo conduce a pedir que su boca y el pensamiento de su corazón sean aceptables ante יהוה.
+**שגיאות מי יבין** lo aplica a los errores, olvidos y fallas que a veces ni se entienden, propios de un medio corruptible, sin que eso autorice a acomodarse al mundo. **נקני** lo explica como «declárame sin culpa», el lenguaje de quien es absuelto, de lo que está oculto. En el v. 14, **מזדים** son para Eric las cosas de soberbia, egoísmo y egocentrismo que no deben gobernar; la culpa no corregida se acumula hasta una gran rebelión. La TTH dice «los insolentes»; el texto distingue errores ocultos de actos presuntuosos, y la clase mantiene esa diferencia.
 
-## Hoja léxica
+En el v. 15, **יהיו לרצון** lo relaciona con la reconciliación: que lo que se dice y lo que se piensa sean una misma cosa, y que ambas expresen lo que Elohim hizo al reconciliar consigo al mundo. Llama a יהוה **צורי וגאלי**, roca y redentor: la obediencia no termina en autosalvación, sino en la súplica del siervo que depende de quien lo rescata.
 
-| Forma        | Transliteración | Sentido normal                        | Fuerza contextual y relación                                                                                                                                                         |
-| ------------ | --------------- | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **(מספרים)** | _mesapperim_    | cuentan, relatan, enumeran            | En 19:2 personifica los cielos como anunciadores; relación aproximada con “proclamar”, no una voz audible literal.                                                                   |
-| **(רקיע)**   | _raqia_         | extensión, firmamento; algo extendido | En el salmo es el ámbito que comunica la obra de las manos de יהוה. La explicación de “pantalla separadora” es una aplicación intertextual a Bereshit, no una definición científica. |
-| **(תורה)**   | _Torah_         | instrucción, enseñanza, dirección     | En 19:8 la Torah es completa y restaura la vida. Traducirla solo como “ley” es una aproximación que puede perder su fuerza instructiva.                                              |
-| **(משיבת)**  | _meshivat_      | hace volver, restaura                 | Su relación con “arrepentimiento” es pedagógica y aproximada: conserva la idea de retorno, pero no agota todos los usos de arrepentirse en español.                                  |
-| **(יראת)**   | _yirat_         | temor reverente                       | En 19:10 describe una respuesta pura y permanente ante יהוה, vinculada a su palabra; no es solo miedo emocional.                                                                     |
-| **(שגיאות)** | _shegigot_      | errores, faltas inadvertidas          | El salmista reconoce límites de conocimiento y pide limpieza de lo oculto; no se trata de negar responsabilidad, sino de pedir discernimiento.                                       |
+## Léxico clave
+
+| Forma | Transliteración | Sentido normal | Fuerza en la clase | Equivalencia |
+| --- | --- | --- | --- | --- |
+| **(מספרים)** | mesaperim | cuentan, relatan, enumeran | Registrar y hacer público | Aproximada |
+| **(הרקיע)** | haraquía | la expansión, el firmamento | Pantalla de separación con función de distinguir | Aproximada; no es una definición científica |
+| **(אמר)** | ómer | dicho, palabra | Dicho con carácter de orden, frente a **דברים** | Pedagógica |
+| **(אהל)** | ohel | tienda | Tienda de יהוה en medio del pueblo; *ohel moed* | Exacta como forma; la lectura encarnacional es de la clase |
+| **(מחפתו)** | mejupató | de su cámara nupcial | La *jupá* de la que sale el esposo | Exacta |
+| **(משיבת נפש)** | meshívat néfesh | hace volver la vida o el aliento | Retorno, *teshuvá* | Aproximada; no agota «arrepentimiento» |
+| **(פקודי)** | pikudéi | preceptos | «Encargos» | Aproximada |
+| **(ברה)** | bará | pura, limpia | Transparente, como lentes nítidos | Pedagógica |
+| **(יראת)** | yirat | temor | Temor compatible con la santidad | Aproximada |
+| **(נזהר)** | nizhar | advertido, cuidadoso | Eric prefiere «iluminado» | Propuesta pendiente |
+| **(שגיאות)** | shegiot | errores, desvíos | Fallas propias de un medio corruptible | Aproximada |
+| **(נקני)** | nakéni | límpiame, absuélveme | «Declárame sin culpa» | Aproximada |
+| **(לרצון)** | leratsón | para agrado, aceptables | Reconciliación | Pedagógica |
 
 ## Mapa de la enseñanza de Eric
 
-| Unidad textual | Observación concreta de la clase                                                                                                                        | Tratamiento en esta nota                                                                                                                                      |
-| -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 19:1-7         | Los cielos cuentan la gloria; _raqia_ separa y distingue, pero no debe usarse para fabricar una cosmología de tierra plana o siete niveles celestiales. | **Apoyo textual e inferencia calificada**: el testimonio universal está en el salmo; la conexión con Bereshit y la tradición medieval queda delimitada.       |
-| 19:2-5         | “Contar” implica anunciar o registrar, y la creación comunica aunque no se escuche una voz humana.                                                      | **Aclaración léxica**: _mesapperim_ sostiene la idea de relatar; la personificación sigue siendo poesía.                                                      |
-| 19:6-7         | El sol gobierna y distingue; el pueblo puede ser leído como luminaria que declara la honra de יהוה con sus obras.                                       | **Aplicación apostólica calificada**: Filipenses 2:15-16 ilumina la analogía, pero no sustituye la imagen solar del salmo.                                    |
-| 19:8-11        | Torah es más que un listado abolido: es palabra completa que devuelve la vida, hace sabio, alegra y alumbra.                                            | **Apoyo textual con precisión léxica**: se conserva la amplitud de _Torah_ sin afirmar que todos sus matices sean una traducción exacta de “ley”.             |
-| 19:12-14       | La palabra produce retorno y el siervo debe comunicarla, aunque no controla la salvación de quien escucha.                                              | **Inferencia calificada**: la restauración y la petición de limpieza son textuales; la responsabilidad evangelística se presenta como desarrollo de la clase. |
-| 19:15          | La boca y el corazón deben concordar; la vida del testigo empieza en una transformación real delante de יהוה.                                           | **Apoyo textual**: el verso final une palabra interior y expresión pública bajo la dependencia de la Roca y Redentor.                                         |
+| Unidad textual | Observación concreta de la clase | Tratamiento en esta nota |
+| --- | --- | --- |
+| #tehilim_19_2-4 | Los cielos que cuentan son metáfora; *raquía* como pantalla separadora, sin tierra plana ni siete cielos; el pueblo como luminarias (Filipenses 2, Isaías 60:21, Daniel 12:3); **אמר** como orden; lectura condicional del v. 4. | **Clarificación léxica e inferencia cualificada**: la personificación es textual; la identificación con el pueblo y la sintaxis del v. 4 son propuestas de la clase. |
+| #tehilim_19_5-7 | Romanos 10:18 aplica el v. 5 a los que anuncian; el sol como יהוה (Tehilim 84:12) que pone su tienda entre el pueblo; el esposo que sale de la *jupá*; extremos como Israel y las naciones. | **Apoyo textual** para la cita de Romanos; **inferencia cualificada** para la lectura encarnacional y la distribución de los extremos. |
+| #tehilim_19_8-11 | La Torah como doctrina completa que hace volver; *teshuvá* frente a penitencia; el pastor que llama; Hechos 17:30; testimonio y no estrategias; *bará* transparente; temor compatible con la santidad. | **Apoyo textual y clarificación léxica**: los efectos de la palabra están en el verso; las aplicaciones pastorales se atribuyen a la clase. |
+| #tehilim_19_12-15 | **נזהר** como «iluminado»; errores de un medio corruptible; **נקני** como absolución; soberbia que gobierna; **לרצון** como reconciliación. | **Clarificación léxica y pendiente de verificar**: «iluminado» se deja como propuesta frente a «advertido». |
 
 ## Pendiente de verificar
 
-- [ ] Cotejar las fuentes exactas de la tradición medieval sobre los siete cielos mencionada en la clase.
-- [ ] Revisar con una gramática hebrea más amplia los matices de _mesapperim_, _meshivat_ y _shegigot_.
-- [ ] Verificar las citas intertextuales que Eric evoca de Isaías 60:21, Filipenses 2:15-16, Hechos 17:30 y 2 Timoteo 3:15 antes de desarrollar una nota enlazada sobre ellas.
-
-## Prueba del movimiento creación–Torah–oración
-
-El texto local confirma que las tres partes no son temas yuxtapuestos. Primero, **השמים מספרים כבוד אל** («los cielos cuentan la gloria de El», 19:2) y **יום ליום יביע אמר** («día a día expresa un dicho», 19:3) presentan un testimonio universal; después, **תורת יהוה תמימה משיבת נפש** («la Torah de יהוה es íntegra, restaura la vida», 19:8) convierte ese testimonio en instrucción que transforma; por último, **שגיאות מי יבין מנסתרות נקני** («¿quién entiende los errores? límpiame de los ocultos», 19:13) somete al propio testigo a la palabra que anuncia. La insistencia de Eric en una vida visible no sustituye la exégesis: nace del giro interno del salmo.
-
-La conclusión también limita la aplicación. **גם מזדים חשך עבדך** («también de los presuntuosos guarda a tu siervo», 19:14) muestra que comunicar la Torah no coloca al expositor por encima de ella. Solo después aparece **יהיו לרצון אמרי פי והגיון לבי** («sean aceptables los dichos de mi boca y la meditación de mi corazón», 19:15). Así, la conexión de la clase entre enseñanza y testimonio es pedagógicamente fuerte, mientras que la afirmación textual exacta es más humilde: el salmista pide que יהוה, su roca y redentor, haga aceptables su palabra y su interior.
+- [ ] Localizar las fuentes medievales de la enseñanza de los siete cielos que la clase menciona y descarta.
+- [ ] Verificar la distinción de la clase entre **אמר** como orden y **דברים** como comunicación, y su lectura condicional del v. 4.
+- [ ] Cotejar en léxicos si **נזהר** (advertir) y **יזהרו** (resplandecer) pertenecen a una sola raíz o a dos homónimas, y evaluar con ello la propuesta de leer «iluminado».
+- [ ] Evaluar por separado la identificación de los extremos del v. 7 con Israel y las naciones, y del sol con יהוה a partir de Tehilim 84:12.
 
 ## Conclusión
 
-Tehilim 19 no deja la gloria en el cielo ni la Torah en una definición abstracta. El anuncio de la creación conduce a una palabra que restaura, instruye y alumbra; esa palabra conduce a una confesión humilde sobre errores, faltas ocultas y pecado soberbio. Eric acierta al exigir que el testimonio se vea en una vida que comunica la Torah, pero el salmo también recuerda que la limpieza y la aceptación dependen de יהוה. Por eso la oración final es la respuesta adecuada: que la boca, el corazón y la conducta sean recibidos por la Roca y Redentor.
+Tehilim 19 no deja la gloria en el cielo ni la Torah en una definición abstracta. Los cielos cuentan sin voz humana, el sol recorre su circuito y la Torah hace volver, hace sabio, alegra e ilumina; al final, el siervo pide limpieza de lo oculto y que su boca y su corazón sean aceptables ante su Roca y Redentor. La enseñanza de Eric, guiada por la cita de Romanos 10, convierte el himno en un llamado a que el pueblo cuente con su vida lo que יהוה hizo; el texto sostiene el anuncio, la eficacia de la palabra y la súplica final, y las identificaciones simbólicas quedan como lectura de la clase.
 
 ## Ver también
 
+- [[tehilim_18_lectura_oracion_y_alabanza|Tehilim 18: el cántico del amado, rescate y reino]]
 - [[tehilim_1_dos_caminos_torah_y_fruto|Tehilim 1: dos caminos, Torah y fruto]]
-- [[tehilim_2_naciones_rey_ungido_y_refugio|Tehilim 2: naciones, rey ungido y refugio]]
 
 ## Créditos
 

@@ -1,6 +1,6 @@
 ---
 title: "Tehilim 79: lamento, nombre y pueblo después de la ruina"
-description: "Estudio canónico de Tehilim 79 sobre la profanación de Jerusalén, la disciplina, la compasión de יהוה y la esperanza del pueblo que confiesa su nombre."
+description: "Estudio de Tehilim 79: la profanación de Yerushalayim, la disciplina que no fue gratuita, la compasión que se adelanta, el Nombre que reconcilia y el pueblo que sigue confesando."
 date: 2026-07-29
 tags:
   - tehilim
@@ -10,15 +10,41 @@ tags:
   - jerusalen
   - reconciliacion
 references:
-  - "#tehilim_79_1-4"
-  - "#tehilim_79_5-9"
-  - "#tehilim_79_10-12"
+  - "#tehilim_79_1"
+  - "#tehilim_79_2-4"
+  - "#tehilim_79_5"
+  - "#tehilim_79_6-7"
+  - "#tehilim_79_8"
+  - "#tehilim_79_9"
+  - "#tehilim_79_10"
+  - "#tehilim_79_11-12"
   - "#tehilim_79_13"
-  - "#melajim_bet_25_8-10"
-  - "#yirmeyahu_52_12-14"
+  - "#melajim_bet_25_8"
+  - "#yirmeyahu_52_12"
+  - "#melajim_bet_25_9"
+  - "#yirmeyahu_52_13"
+  - "#mateo_24_2"
+  - "#mateo_12_6"
+  - "#tehilim_137_7"
+  - "#yejezkel_21_3"
+  - "#yejezkel_21_8"
+  - "#juan_2_17"
+  - "#yirmeyahu_7_4"
+  - "#jaggai_2_9"
+  - "#hebreos_10_4"
+  - "#amos_3_2"
   - "#yeshayahu_1_18"
-  - "#qohelet_3_7"
+  - "#tehilim_32_3"
+  - "#hechos_4_12"
+  - "#hebreos_6_10"
+  - "#tehilim_79_11"
   - "#hechos_16_25"
+  - "#daniel_3_17-18"
+  - "#tehilim_79_12"
+  - "#eijah_3_26"
+  - "#tehilim_79_5-7"
+  - "#tehilim_79_8-9"
+  - "#tehilim_79_10-12"
 sources:
   - "https://www.youtube.com/watch?v=IdyilEbAq74"
   - "docs/scriptures/oe/json/psalms/79.json"
@@ -30,106 +56,130 @@ translation: "[OE, TTH]"
 
 # Tesis
 
-Tehilim 79 es un lamento de Asaf situado ante la ruina de Jerusalén: las naciones entran en la herencia, profanan el santuario, derraman sangre y convierten al pueblo en burla. Eric de Jesús Rodríguez Mendoza lee la catástrofe en diálogo con la destrucción babilónica y la destrucción romana, y sostiene que el juicio no fue gratuito: los profetas habían advertido y el templo no podía funcionar como garantía de comunión mientras el pueblo persistía en su maldad. La oración no niega la disciplina; pide que la compasión se adelante, que el nombre de יהוה sea honrado, que la sangre de los siervos no sea olvidada y que el pueblo vuelva a confesar su identidad. El texto local confirma el lamento y la súplica, pero no permite convertir cada detalle histórico o talmúdico de la clase en una afirmación del salmo.
+Tehilim 79 es un lamento de Asaf ante la ruina de Yerushalayim: las naciones entran en la herencia de Elohim, profanan el santuario, derraman sangre y convierten al pueblo en burla. La clase del hermano Eric de Jesús Rodríguez Mendoza lee la catástrofe junto a la destrucción babilónica y la romana, y sostiene que el juicio no fue gratuito: los profetas habían advertido durante generaciones y el templo no podía servir de garantía mientras el pueblo no invocaba el Nombre. La oración no niega la disciplina; pide que las compasiones se adelanten, que la reconciliación llegue por causa del Nombre, que la sangre de los siervos no sea olvidada y que el pueblo vuelva a confesar su identidad. El texto confirma el lamento y la súplica; las fechas, la tradición judía y varias lecturas de la clase quedan cualificadas.
 
 ## Alcance de la nota
 
-La exposición usa 2 Reyes 25, Jeremías 52, Salmo 137, Ezequiel 21, Isaías 1 y otros pasajes. Aquí se siguen primero los cuatro movimientos del propio Tehilim 79 y luego se prueban esas conexiones. La fuente pública de Eric se atribuye en forma de paráfrasis, no como cita literal; el TTH y el hebreo OE local tienen prioridad para el texto. Las asociaciones sobre fechas tradicionales, el Talmud y la cronología del segundo templo quedan marcadas como históricas o pendientes cuando el pasaje no las afirma.
+En Tehilim 79 la inscripción **מזמור לאסף** forma parte del v. 1 tanto en OE como en la TTH local, de modo que los números coinciden. La nota sigue el salmo en orden y contrasta las observaciones de la clase con el hebreo de OE sin nikud y con la TTH local. Eric enlaza el salmo con Melajim Bet 25, Yirmeyahu 52, Tehilim 137, Yejezkel 21 y Yeshayahu 1; esas conexiones se prueban contra el texto local. Lo que pertenece a la tradición posterior, como la fecha común de las dos destrucciones, se marca como pendiente. La transcripción automática no se cita como edición literal.
 
 ## Hoja de comparación
 
-| Unidad            | Texto local TTH                                                                                                                                                                      | Función en el argumento                                                                         |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------- |
-| #tehilim_79_1-4   | «Elohim, han entrado las naciones en tu herencia; impurificaron el Hejal de tu santidad; pusieron a Yerushaláim en ruinas»; «no hubo quien los entierre»; «la burla y el desprecio». | El lamento nombra profanación, muerte, vergüenza y una ciudad destruida.                        |
-| #tehilim_79_5-7   | «¿Hasta cuándo, יהוה? ¿Estarás enojado para siempre?»; «Derrama tu ardor hacia las naciones»; «se han comido a Yaakov».                                                              | La pregunta reconoce el fuego del celo y pide que el juicio no quede sin límite.                |
-| #tehilim_79_8-9   | «No recordarás para con nosotros las torceduras de los primeros»; «se anticiparán a nosotros tus compasiones»; «ayúdanos… por causa de la honra de tu Nombre».                       | La comunidad confiesa debilitamiento y apela al nombre y a la compasión de יהוה.                |
-| #tehilim_79_10-12 | «¿Dónde está su Elohim?»; «llegue delante de ti el gemido del atado»; «devuelve… siete veces su insulto».                                                                            | La oración pide vindicación pública y liberación, sin convertir la venganza en licencia humana. |
-| #tehilim_79_13    | «Nosotros somos tu pueblo y el rebaño de tu pastoreo; te confesaremos… de generación en generación contaremos tu alabanza».                                                          | El cierre responde a la ruina con identidad, confesión y transmisión generacional.              |
+| Referencia | Hebreo (OE, sin nikud) | TTH (ES) | Observación |
+| --- | --- | --- | --- |
+| #tehilim_79_1 | **מזמור לאסף אלהים באו גוים בנחלתך טמאו את היכל קדשך שמו את ירושלם לעיים** | «Elohim, han entrado las naciones en tu herencia; impurificaron el Hejal de tu santidad; pusieron a Yerushaláim en ruinas.» | **מזמור לאסף** forma parte del v. 1; herencia invadida, santuario impurificado, ciudad **לעיים**. |
+| #tehilim_79_2-4 | **נתנו את נבלת עבדיך מאכל לעוף השמים בשר חסידיך לחיתו ארץ שפכו דמם כמים סביבות ירושלם ואין קובר היינו חרפה לשכנינו לעג וקלס לסביבותינו** | «Han dado el cadáver de tus siervos como comida al ave de los cielos, la carne de tus benevolentes al animal de la tierra. Derramaron su sangre como aguas alrededor de Yerushaláim; y no hubo quien los entierre. Hemos sido el insulto de nuestros vecinos, la burla y el desprecio de los que nos rodean.» | Cadáveres sin sepultura, **חסידיך** y la burla de los vecinos. |
+| #tehilim_79_5 | **עד מה יהוה תאנף לנצח תבער כמו אש קנאתך** | «¿Hasta cuándo, יהוה? ¿Estarás enojado para siempre? ¿Se encenderá como fuego tu celo?» | **עד מה יהוה**: la pregunta por el límite del celo. |
+| #tehilim_79_6-7 | **שפך חמתך אל הגוים אשר לא ידעוך ועל ממלכות אשר בשמך לא קראו כי אכל את יעקב ואת נוהו השמו** | «Derrama tu ardor hacia las naciones que no te conocen, y sobre los reinos que en tu Nombre no llamaron. Porque se han comido a Yaakov, y su morada han desolado.» | Naciones que no conocen y reinos que no invocan el Nombre. |
+| #tehilim_79_8 | **אל תזכר לנו עונת ראשנים מהר יקדמונו רחמיך כי דלונו מאד** | «No recordarás para con nosotros las torceduras de los primeros; rápidamente se anticiparán a nosotros tus compasiones, porque nos hemos debilitado mucho.» | Que las compasiones se adelanten a las iniquidades de antes. |
+| #tehilim_79_9 | **עזרנו אלהי ישענו על דבר כבוד שמך והצילנו וכפר על חטאתינו למען שמך** | «¡Ayúdanos, Elohim de nuestra salvación, por causa de la honra de tu Nombre! Y rescátanos y cubre sobre nuestros pecados por tu Nombre.» | Ayuda, rescate y **וכפר** por causa del Nombre. |
+| #tehilim_79_10 | **למה יאמרו הגוים איה אלהיהם יודע בגיים בגוים לעינינו נקמת דם עבדיך השפוך** | «¿Por qué dirán las naciones: Dónde está su Elohim? Sea conocida en las naciones, a nuestros ojos, la venganza de la sangre derramada de tus siervos.» | OE imprime **בגיים בגוים**; la burla y la sangre de los siervos. |
+| #tehilim_79_11-12 | **תבוא לפניך אנקת אסיר כגדל זרועך הותר בני תמותה והשב לשכנינו שבעתים אל חיקם חרפתם אשר חרפוך אדני** | «Llegue delante de ti el gemido del atado; conforme a la grandeza de tu brazo conserva a los hijos de muerte. Y devuelve a nuestros vecinos siete veces en su seno su insulto con que te han insultado, Adonai.» | Gemido del preso, **זרועך** y retribución **שבעתים**. |
+| #tehilim_79_13 | **ואנחנו עמך וצאן מרעיתך נודה לך לעולם לדר ודר נספר תהלתך** | «Y nosotros, pueblo tuyo y el rebaño de tu prado, te alabaremos para siempre; a generación y generación contaremos tu alabanza.» | Pueblo, rebaño, confesión y alabanza **לדר ודר**. |
 
-## Ruina, santuario y una disciplina que no fue gratuita
+## Una ruina que no fue gratuita
 
-El v. 1 dice: «han entrado las naciones en tu herencia; impurificaron el Hejal de tu santidad; pusieron a Yerushaláim en ruinas». Eric comienza con 2 Reyes 25:8-10 y Jeremías 52:12-14, donde la casa de יהוה y la ciudad son quemadas y las murallas derribadas. La correspondencia histórica es fuerte para la destrucción babilónica, aunque Tehilim 79 no nombra a Babilonia ni ofrece una fecha. **(נחלה)**, _najalah_, significa herencia o posesión heredada; la frase «tu herencia» hace que la devastación sea una afrenta contra la pertenencia de Elohim, no sólo una derrota geopolítica.
+Eric abre la clase con la fecha. #melajim_bet_25_8 sitúa la llegada de Nebuzaradán **ובחדש החמישי בשבעה לחדש**, y #yirmeyahu_52_12 dice **בעשור לחדש**. Para él, entre el día siete y el diez se produjo la quema del Templo, en el 586 a. e. c., y la tradición judía sitúa en la misma fecha la destrucción del segundo Templo. Los dos versos locales confirman la diferencia de días y que **וישרף את בית יהוה** (#melajim_bet_25_9, #yirmeyahu_52_13); la fecha común de las dos destrucciones es tradición posterior y queda pendiente.
 
-La clase insiste en que la destrucción no fue «de gratis»: los profetas habían advertido idolatría, violencia, inmoralidad y la negativa a liberar a los siervos y dejar descansar la tierra. Esa lectura es una aplicación canónica apoyada por la lógica profética, pero no debe borrar el dolor del lamento. En #tehilim_79_1-4 la comunidad sigue llamando a la ciudad «tu» santuario y a los muertos «tus siervos» y «tus benevolentes». **(טמא)**, \_tame*, significa impurificar o hacer impuro; el verbo señala profanación cultual, no una simple ocupación militar.
+La insistencia de la clase es que nada de eso fue «de gratis». Elohim había enviado profetas durante unos ciento cincuenta años, y Yirmeyahu exhortó a liberar a los siervos al séptimo año y a dejar descansar la tierra; el pueblo lo ignoró una y otra vez. Eric ve el mismo patrón en el segundo Templo: el Mesías anunció que no quedaría piedra sobre piedra (#mateo_24_2), y hay aquí uno mayor que el Templo (#mateo_12_6). Concluye que Elohim junta a veces la reprensión del pecado con su propósito: la destrucción del segundo Templo llegó cuando el sistema de sacrificios ya daba paso a otro. Esta lectura es una síntesis canónica de la clase; Tehilim 79 no nombra a Babilonia, a Roma ni una fecha.
 
-Eric conecta esta escena con la destrucción romana del segundo templo y con la advertencia de que no quedaría piedra sobre piedra. Esa relación con los Evangelios es canónica y aproximada: muestra una repetición temática de juicio sobre un sistema que no produce obediencia, pero no prueba que el salmista estuviera describiendo directamente Roma. La mención de una fecha tradicional común para las destrucciones pertenece a la historia y a la tradición posterior, no al texto de Tehilim 79; debe verificarse aparte.
+## Las naciones en la herencia
 
-## Cadáveres, piadosos y el cuerpo del pueblo
+#tehilim_79_1 dice **אלהים באו גוים בנחלתך טמאו את היכל קדשך שמו את ירושלם לעיים**. Eric lo lee menos como exclamación de sorpresa que como lamento e introspección: que extranjeros entraran y profanaran el santuario significaba que Elohim se había apartado, aunque fuera por un tiempo, de la comunión con Israel. **בנחלתך** hace de la devastación una afrenta contra lo que pertenece a Elohim, y **טמאו** describe profanación cultual, no una mera ocupación militar.
 
-Los vv. 2-4 describen cadáveres dados como alimento a las aves y a los animales, sangre derramada alrededor de Jerusalén y ausencia de sepultura. Eric subraya la humillación: no ser enterrado significa quedar expuesto, y la burla de los vecinos añade vergüenza a la muerte. La observación está directamente anclada en el texto. También advierte contra una idea simplista de que estar dentro del pueblo hace invencible a cada individuo: el salmo llama «tus benevolentes» a quienes sufren dentro del juicio colectivo.
+Sobre **לעיים**, Eric remite a #tehilim_137_7: **ערו ערו עד היסוד בה**. Explica que tanto Babilonia como Roma quisieron arrasar la ciudad hasta los cimientos para que no se levantara más, y que Nejemiah tuvo que volver a ponerlos. Tehilim 137 sí habla de descubrir hasta el cimiento; la intención simbólica que la clase atribuye a ambos imperios es lectura histórica pendiente.
 
-**(חסיד)**, _jasid_, puede significar piadoso, benevolente o fiel; TTH dice «benevolentes». La equivalencia con «santo» o «perfecto» sería demasiado fuerte. El punto de Eric —que personas fieles pueden padecer junto con un pueblo disciplinado— es una inferencia pastoral coherente con la pluralidad del salmo. La comunidad no se separa orgullosamente diciendo «ellos pecaron, yo no»: ora como un cuerpo. Esa lectura se puede comparar con Daniel en el exilio, pero Tehilim 79 no explica la culpabilidad individual de cada muerto.
+## Cadáveres sin sepultura y los piadosos dentro del juicio
 
-La exposición relaciona la falta de sepultura con Salmo 137:7 y con la imagen de Jerusalén arrasada hasta sus cimientos. La conexión literaria es aproximada y amplía el cuadro de la memoria del exilio. No se debe presentar una frase de Salmo 137 como si fuese el texto de Tehilim 79. El lamento permanece concreto: sangre, cuerpos, animales, vecinos y burla.
+#tehilim_79_2-4 describe el cadáver de los siervos como comida de las aves, **בשר חסידיך לחיתו ארץ**, sangre derramada como agua alrededor de Yerushalayim, **ואין קובר**, y al pueblo como burla de sus vecinos. Eric subraya la humillación: no ser sepultado es una muerte deshonrosa, y la vergüenza ante los vecinos es uno de los sentimientos más profundos del ser humano.
 
-## «¿Hasta cuándo?» y el fuego del celo
+Se detiene en **חסידיך**: en medio del juicio murió también gente piadosa. Lo ilustra con una noticia reciente de jóvenes que, convencidos de que Elohim respaldaría una acción ilegal, quedaron traumatizados cuando fueron desalojados: estar dentro del pueblo no hace invencible a nadie. Lo apoya en #yejezkel_21_3, la palabra **ליער הנגב**, que él lee como los hombres fuertes que huyeron al sur, y en #yejezkel_21_8: **והכרתי ממך צדיק ורשע**. El texto de Yejezkel sí dice que la espada cortaría al justo y al culpable; la identificación del «bosque» con los fugitivos es lectura de la clase.
 
-El v. 5 pregunta: «¿Hasta cuándo, יהוה? ¿Estarás enojado para siempre? ¿Se encenderá como fuego tu celo?». Eric no trata la pregunta como una acusación incrédula, sino como la forma comedida de pedir el límite de la disciplina. **(קנאה)**, _qinah_, puede significar celo, ardor o celo protector; la traducción «celos» puede ser demasiado estrecha. El fuego no describe un capricho explosivo, sino la intensidad de una respuesta santa dentro de la oración.
+Eric añade que Daniel y sus compañeros fueron llevados cautivos sin decir «los malos son ellos», y que en el desierto todos caminaron cuarenta años aunque sólo algunos habían pecado: el pueblo es un cuerpo. Los piadosos que murieron sin sepultura sabían que su porción iba más allá de la tierra prometida; esperaban una patria celestial. Contrasta la frase de un economista, «a largo plazo todos estaremos muertos», con la esperanza del pueblo: a largo plazo todos estaremos vivos. Es aplicación pastoral de la clase; el salmo no explica la culpa individual de cada muerto.
 
-El pedido de derramar el ardor sobre las naciones y los reinos que no conocen a יהוה (vv. 6-7) requiere cuidado. Eric propone que «los que no te conocen» puede apuntar especialmente a quienes dentro de Israel se comportaron como naciones y no invocaron el nombre. Esa lectura exhortativa conserva la responsabilidad del pueblo, pero gramaticalmente el verso sí habla de naciones y reinos. Es una inferencia cualificada, no una sustitución del referente explícito.
+## ¿Hasta cuándo? El celo que quema lo que engaña
 
-La clase usa Juan 2:17, «el celo de tu casa», para iluminar el celo por el santuario y la honra divina. Es una conexión canónica aproximada: el Evangelio interpreta una acción de Yehoshua, mientras el salmo expresa una oración comunitaria después de la devastación. La relación ayuda a comprender que el celo puede buscar la restauración de la comunión; no convierte el fuego del v. 5 en una orden para que los creyentes ejerzan violencia.
+#tehilim_79_5 pregunta **עד מה יהוה תאנף לנצח תבער כמו אש קנאתך**. Eric la llama «la pregunta más comedida» que se puede hacer. Explica **קנאתך** como el celo de quien procura lo correcto, con el ejemplo de Pinjás y de Yehoshua, cuando sus discípulos recordaron **קנאת ביתך אכלתני** (#juan_2_17, Delitzsch). Para él, el fuego no expresa un deseo de destruir: el pueblo decía **היכל יהוה היכל יהוה היכל יהוה המה** (#yirmeyahu_7_4), como si el edificio probara que todo estaba bien, y Elohim mostró que un templo, un sacerdocio y unos sacrificios sin obediencia no tenían sentido. Si no lo hubiera mostrado, morirían engañados.
 
-## Compasión antes que memoria de las torceduras
+Elohim, dice Eric, no es reaccionario: avisó durante generaciones, y sólo actuó así cuando no hubo otra forma, sabiendo que podía edificar algo mejor. Cita **גדול יהיה כבוד הבית הזה האחרון מן הראשון** (#jaggai_2_9) y la obra interior que ningún sacrificio animal lograba, porque **דם הפרים והשעירים לא יוכל להסיר חטאים** (#hebreos_10_4, Delitzsch). Yirmeyahu 7:4 respalda la crítica al templo como garantía; la transición hacia la obra del Mesías es teología de la clase.
 
-En #tehilim_79_8-9 el pueblo pide: «No recordarás para con nosotros las torceduras de los primeros; rápidamente se anticiparán a nosotros tus compasiones, porque nos hemos debilitado mucho». Eric explica que «recordar» puede significar poner algo por encima o darle prevalencia. **(רחמים)**, \_rajamim*, significa compasiones o misericordias profundas; la traducción «amor maternal» es una aproximación pedagógica que preserva la imagen de ternura, no una definición exclusiva. La oración no niega el pecado: pide que la compasión llegue antes de que la culpa consuma a la comunidad.
+## Las naciones que no te conocen y los reinos que no invocan
 
-El v. 9 centra la súplica en el nombre: «Ayúdanos, Elohim de nuestra salvación, por causa de la honra de tu Nombre; y rescátanos y cubre sobre nuestros pecados por tu Nombre». Eric entiende el nombre como la revelación de la voluntad reconciliadora de Elohim y enlaza esa obra con el nombre de Yehoshua. La relación mesiánica es canónica y pedagógica; el salmo afirma directamente que la ayuda y el rescate son «por causa de la honra» del nombre. No afirma que el templo, los sacrificios o una fórmula vocal sean el poder salvador.
+#tehilim_79_6-7 pide **שפך חמתך אל הגוים אשר לא ידעוך ועל ממלכות אשר בשמך לא קראו**, porque **אכל את יעקב**. Eric propone que esos **הגוים** son los que se portaban como naciones dentro de Yerushalayim, y que las **ממלכות** son las dos casas, Yehudah e Israel, los únicos de quienes se esperaba que invocaran el Nombre. Apoya la idea en una frase que atribuye al Talmud, basada en los profetas: Elohim sólo conoce a Israel y sólo a él pide cuentas, como en **רק אתכם ידעתי מכל משפחות האדמה על כן אפקד עליכם** (#amos_3_2). Concluye que no invocar el Nombre en la crisis es lo que devora a Yaakov.
 
-La expresión «cubre sobre nuestros pecados» no debe usarse como permiso para ocultar el mal. El conjunto de la clase llama a confesar y a volver a la comunión; Isaías 1:18 funciona como paralelo exhortativo: «Vengan ahora, y razonemos…». La cita es una conexión externa al salmo, no una traducción de **(כפר)**, _kafar_, cuya fuerza normal incluye cubrir, expiar o hacer reconciliación según el contexto. La nota mantiene la diferencia entre explicación léxica y aplicación doctrinal.
+La gramática del verso habla de naciones y reinos, y el v. 1 llamó **גוים** a los invasores; la aplicación al pueblo es inferencia cualificada. Amós 3:2 sí sostiene que el conocimiento elige y también hace responsable, y la frase talmúdica queda pendiente de localizar. Eric ilustra la salida con Aharón, que cuando Mosheh preguntó quién estaba por יהוה volvió a su lado, y con el niño que, después de un desastre, corre a su padre en vez de esconder la evidencia.
 
-## El nombre, la burla y el gemido del prisionero
+## Confesar en vez de esconder
 
-Los vv. 10-12 preguntan qué dirán las naciones: «¿Dónde está su Elohim?». Eric observa que la burla no es sólo un problema de reputación humana; pone en cuestión la honra pública del Dios que el pueblo invoca. La oración pide que la venganza de la sangre derramada sea conocida «a nuestros ojos», y que llegue delante de Elohim el gemido del atado. **(נקם)**, _naqam_, significa vengar o ejecutar retribución; en un salmo de súplica, la voz deja la justicia en manos de Elohim. El texto no autoriza al lector a cobrar venganza por su cuenta.
+Antes del v. 8, Eric explica que la justicia humana valora que quien comete un delito se entregue y confiese, y que ese principio procede de la Escritura. Elohim no corta cabezas a la primera falta: **לכו נא ונוכחה יאמר יהוה** (#yeshayahu_1_18), vengan y debatamos. Quien lo dice todo no deja raíces pendientes que vuelvan a brotar, y quien calla se consume, como en **כי החרשתי בלו עצמי** (#tehilim_32_3). Es exhortación de la clase, apoyada en los textos citados.
 
-Eric enlaza «el atado» con Pablo y Silas cantando himnos en prisión (Maaseh 16:25). La correspondencia es pedagógica: ambos presentan cautiverio, gemido o presión y una respuesta dirigida a Elohim; no son el mismo acontecimiento. La frase «conforme a la grandeza de tu brazo conserva a los hijos de muerte» es una petición, no una garantía de que toda persona condenada será librada de la muerte física. La clase conserva el ejemplo de Daniel 3: Elohim puede librar, pero sigue siendo Elohim aunque el justo muera.
+#tehilim_79_8 dice **אל תזכר לנו עונת ראשנים מהר יקדמונו רחמיך כי דלונו מאד**. Eric explica que «recordar» es poner algo por encima, darle prevalencia: no pongas por encima las iniquidades de antes, y que tus **רחמיך** se nos adelanten. Describe **רחמיך** como amor incondicional, casi maternal, y **דלונו** como haber quedado empobrecidos, como mendigos. «Amor maternal» es aproximación pedagógica; la TTH local traduce «tus compasiones». La oración no niega el pecado: pide que la compasión llegue antes de que la culpa consuma.
 
-El «siete veces» del v. 12 recibe en la exposición el sentido de plenitud o todas las veces necesarias. Esa interpretación numérica es tradicional y pedagógica; el texto sí intensifica la medida de la retribución, pero no entrega una fórmula matemática para que la comunidad calcule castigos. También queda abierta la cuestión de si la oración pide retribución exacta o justicia plenamente manifiesta.
+## Reconciliación por causa del Nombre
 
-## El pueblo y el rebaño que todavía confiesa
+#tehilim_79_9: **עזרנו אלהי ישענו על דבר כבוד שמך והצילנו וכפר על חטאתינו למען שמך**. Eric prefiere «auxílianos» por la urgencia y explica **כבוד** como el peso de la obra. Para él, el Nombre es la revelación de la voluntad de Elohim, la reconciliación que Él mismo realiza; por eso el salmista apela a algo superior al Templo. Traduce **וכפר על חטאתינו** como «efectúa la reconciliación por encima de nuestros pecados». Recorre los nombres revelados, El Shaddai, El Olam y el nombre de Yehoshua, y concluye que cada revelación del Nombre marca un punto de reconciliación, como en **כי לא נתן תחת השמים שם אחר** (#hechos_4_12, Delitzsch).
 
-El v. 13 cambia la atmósfera: «Nosotros somos tu pueblo y el rebaño de tu pastoreo». Después de ruina, cadáveres, fuego, burla y súplica, la comunidad no abandona su identidad. **(מרעה)**, _mar‘eh_, se relaciona con pastoreo o lugar de pasto; la imagen pone al pueblo bajo cuidado y autoridad de יהוה. Eric subraya que confesar «somos tu pueblo» no significa negar la reprensión: significa volver a la relación que la oración busca restaurar.
+El verso sí funda la ayuda y la expiación **למען שמך**. **כפר** tiene el campo normal de cubrir, expiar y reconciliar; la TTH local traduce «cubre sobre nuestros pecados». El recorrido por los nombres divinos y la conexión con Yehoshua son teología de la clase. La nota retiene la observación textual central: la mayoría del pueblo pensaba que el asunto era el edificio, y el salmo apela al Nombre.
 
-La promesa «te confesaremos… de generación en generación contaremos tu alabanza» retoma Tehilim 78. **(ידה)**, _yadah_, puede significar confesar, reconocer o dar gracias; TTH traduce «confesaremos». La relación con «alabar» es aproximada pero estrecha en el cierre: reconocer quién es יהוה y contar su obra forman una respuesta pública. Eric conecta esto con la educación de las generaciones: una generación que no vivió la ruina debe conocerla para no repetir la confianza falsa en edificios, sistemas o méritos propios. Esa aplicación está apoyada por la repetición de generación en generación, aunque el salmo no prescribe un programa pedagógico detallado.
+## La burla, el prisionero y el siete
 
-La esperanza del cierre no depende de que el templo vuelva a ser un amuleto. La clase afirma que hay alguien mayor que el templo y que la comunión debe volverse interior y verdadera. Esa dirección puede enlazarse con las palabras de Yehoshua, pero Tehilim 79 termina explícitamente en pueblo, rebaño, confesión y alabanza. La nota conserva esos cuatro términos como centro textual.
+#tehilim_79_10 pregunta **למה יאמרו הגוים איה אלהיהם**, y pide que sea conocida **נקמת דם עבדיך השפוך**. OE imprime aquí dos formas, **בגיים בגוים**, la escrita y la leída. Eric observa que el salmista ya no cuestiona: acepta la burla en silencio y deja la venganza en manos de Elohim, que no es injusto para olvidar lo que su pueblo padece, como dice #hebreos_6_10.
+
+#tehilim_79_11, **תבוא לפניך אנקת אסיר כגדל זרועך הותר בני תמותה**. Eric recuerda a Pablo y Silas, que en la cárcel **מתפללים ומזמרים לאלהים** (#hechos_16_25, Delitzsch). Sugiere que **זרועך**, «tu brazo», puede oírse también como «tu simiente», y la nota lo marca como juego pedagógico. Subraya que es una súplica, no una orden: si Elohim no libra, sigue siendo grande, como respondieron los compañeros de Daniel, **הן איתי אלהנא די אנחנא פלחין יכל לשיזבותנא** (#daniel_3_17-18). Recuerda a Yaakov decapitado y a Esteban apedreado; lo que pasa en este mundo tiene una segunda parte.
+
+#tehilim_79_12 pide devolver a los vecinos **שבעתים אל חיקם**. Eric lee el siete como «todas las veces que sea necesario», hasta el último cuadrante. La interpretación numérica es tradicional y pedagógica; el texto intensifica la retribución y la entrega a Adonai. Eric añade que el salmo es una visión anticipada o una composición posterior a la destrucción; el texto no permite decidirlo.
+
+## Pueblo y rebaño que todavía confiesa
+
+#tehilim_79_13 cambia la atmósfera: **ואנחנו עמך וצאן מרעיתך נודה לך לעולם לדר ודר נספר תהלתך**. Eric lo llama «mucho carácter»: a pesar de toda la reprensión, el pueblo sabe quién es. **נודה** es confesar y reconocer; la TTH local traduce «te alabaremos». Para Eric, la mayor alabanza es la obra del Mesías: su sacrificio, su resurrección y la vida que saca a la luz. Advierte que «por su herida fuimos sanados» no es una fórmula mágica contra la enfermedad, sino la sanidad mayor de la muerte, que llega con el tiempo.
+
+Concluye con lo que hay que hacer cuando las cosas parecen confusas: revisar, pedir perdón, dejar que las compasiones se adelanten y esperar en silencio la salvación. Atribuye la frase a Qohelet, pero el texto local es **טוב ויחיל ודומם לתשועת יהוה** (#eijah_3_26). Y lee **לדר ודר** como proceso educativo: las generaciones que no vivieron la dificultad deben conocerla para seguir adelante contando las maravillas. El verso sostiene la transmisión de generación en generación; el programa formativo es aplicación de la clase.
 
 ## Léxico clave
 
-| Forma       | Transliteración | Sentido normal                 | Fuerza contextual y relación                                                |
-| ----------- | --------------- | ------------------------------ | --------------------------------------------------------------------------- |
-| **(נחלה)**  | _najalah_       | herencia, posesión             | La ruina profana lo que pertenece a Elohim; relación textual directa.       |
-| **(טמא)**   | _tame_          | impurificar, hacer impuro      | Describe la profanación del santuario, no sólo una derrota militar.         |
-| **(חסיד)**  | _jasid_         | piadoso, benevolente, fiel     | «Benevolentes» es aproximación; no significa impecables.                    |
-| **(קנאה)**  | _qinah_         | celo, ardor, celo protector    | El fuego expresa intensidad santa; no licencia para violencia humana.       |
-| **(רחמים)** | _rajamim_       | compasiones, misericordias     | La clase dice amor maternal; es analogía pedagógica, no equivalencia total. |
-| **(כפר)**   | _kafar_         | cubrir, expiar, reconciliar    | «Cubrir pecados» apunta a reconciliación; no a ocultar delitos.             |
-| **(נקם)**   | _naqam_         | vengar, retribuir              | La comunidad entrega la justicia a Elohim; no es mandato privado.           |
-| **(ידה)**   | _yadah_         | confesar, reconocer, agradecer | En el v. 13 une identidad confesada y alabanza generacional.                |
+| Forma            | Transliteración | Sentido normal                   | Fuerza en el pasaje                                                                        | Equivalencia                                       |
+| ---------------- | --------------- | -------------------------------- | ------------------------------------------------------------------------------------------ | -------------------------------------------------- |
+| **(בנחלתך)**     | benajalatejá    | en tu herencia                   | La ruina profana lo que pertenece a Elohim.                                                | Exacta.                                            |
+| **(טמאו)**       | timeú           | impurificaron                    | Profanación cultual del santuario.                                                         | Exacta.                                            |
+| **(חסידיך)**     | jasidéja        | tus piadosos, tus benevolentes   | Piadosos que mueren dentro del juicio colectivo; la TTH local, «tus benevolentes».         | Aproximada; no significa impecables.               |
+| **(קנאתך)**      | qinatjá         | tu celo                          | Eric: celo que hace respetar lo correcto y quema lo que engaña.                            | Aproximada; no autoriza violencia humana.          |
+| **(רחמיך)**      | rajaméja        | tus compasiones                  | Eric: amor incondicional, casi maternal, que se adelanta.                                  | Pedagógica en «maternal».                          |
+| **(דלונו)**      | dalónu          | nos hemos debilitado, empobrecido | Eric: empobrecidos como mendigos; la TTH local, «nos hemos debilitado».                    | Aproximada.                                        |
+| **(וכפר)**       | vejaper         | y cubre, expía                   | Eric: efectuar la reconciliación sobre los pecados.                                        | Aproximada; no significa ocultar.                  |
+| **(זרועך)**      | zeroajá         | tu brazo                         | Eric lo oye también como «tu simiente».                                                    | Juego pedagógico.                                  |
+| **(שבעתים)**     | shivatáyim      | siete veces                      | Eric: todas las veces que sea necesario.                                                   | Pedagógica.                                        |
+| **(נודה)**       | nodé            | confesaremos, alabaremos         | Identidad confesada y alabanza de generación en generación.                                | Aproximada; «confesar» y «alabar» se tocan aquí.   |
 
 ## Mapa de la enseñanza de Eric
 
-| Unidad textual    | Observación concreta de la clase                                                                                                                    | Tratamiento                                                                                                                     |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| #tehilim_79_1-4   | Eric relaciona la ruina del templo con 2 Reyes 25, Jeremías 52, Babilonia y Roma, y recalca que el juicio no fue gratuito.                          | Apoyo histórico directo para Babilonia; Roma, fechas tradicionales y causas ampliadas son conexiones cualificadas o pendientes. |
-| #tehilim_79_2-4   | La exposición destaca la humillación de cadáveres sin sepultura y que piadosos sufrieron dentro del juicio colectivo.                               | Apoyo textual y clarificación de **(חסיד)**; no se atribuye culpa individual a cada muerto.                                     |
-| #tehilim_79_5-9   | Eric lee «¿hasta cuándo?» como súplica comedida, interpreta celo, compasiones y nombre desde la reconciliación, y pide confesar en vez de esconder. | Apoyo textual; amor maternal, referente interno de «naciones» y conexión con Yehoshua: relaciones aproximadas.                  |
-| #tehilim_79_10-12 | La clase presenta la burla de las naciones, el gemido del prisionero, Pablo y Silas, Daniel 3 y el siete como plenitud de retribución.              | Apoyo directo para burla y gemido; Maaseh 16, Daniel y el valor numérico son conexiones canónicas pedagógicas.                  |
-| #tehilim_79_13    | Eric entiende «pueblo y rebaño» como una identidad que sobrevive a la reprensión y debe contar la obra de generación en generación.                 | Apoyo textual; la aplicación a un programa de formación y a un templo interior es inferencia cualificada.                       |
+| Unidad textual    | Observación concreta de la clase                                                                                                                                   | Tratamiento en esta nota                                                                                                                      |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| #tehilim_79_1     | Fechas de Melajim Bet 25 y Yirmeyahu 52; el juicio no fue gratuito; **לעיים** con Tehilim 137:7 y los cimientos arrasados por Babilonia y Roma.                    | **Apoyo textual** para las fechas y la quema; la tradición sobre la fecha común y la intención de los imperios quedan **pendientes**.         |
+| #tehilim_79_2-4   | **חסידיך** murieron dentro del juicio, como en Yejezkel 21:8; el pueblo es un cuerpo; a largo plazo estaremos vivos.                                                | **Apoyo textual** para justos y culpables en Yejezkel; la lectura del bosque del Négueb y la esperanza futura son **inferencia cualificada**. |
+| #tehilim_79_5-7   | **קנאתך** como el celo de Pinjás y de Juan 2:17; el templo como falsa garantía; **הגוים** y **ממלכות** como las dos casas que no invocaron el Nombre.                | **Apoyo textual** con Yirmeyahu 7:4 y Amós 3:2; la identificación de las naciones con Israel y la frase talmúdica quedan cualificadas.       |
+| #tehilim_79_8-9   | Confesar en vez de esconder; recordar como dar prevalencia; **רחמיך** como amor maternal; **וכפר** como reconciliación por causa del Nombre.                        | **Clarificación léxica**; el amor maternal y la teología de los nombres divinos son pedagógicos.                                             |
+| #tehilim_79_10-12 | La burla aceptada en silencio; Pablo y Silas; **זרועך** como simiente; Daniel 3; el siete como todas las veces necesarias.                                          | **Apoyo textual** para burla, gemido y retribución; el juego de **זרועך** y el valor del siete son pedagógicos.                               |
+| #tehilim_79_13    | Pueblo y rebaño con carácter; la mayor alabanza es la obra del Mesías; esperar en silencio; **לדר ודר** como proceso educativo.                                     | **Apoyo textual** para identidad y transmisión; la cita de la espera es de Eijah 3:26, no de Qohelet.                                         |
 
 ## Pendiente de verificar
 
-- [ ] Precisar la fecha histórica y la tradición posterior sobre las destrucciones del primer y segundo templo; no fijarlas sólo desde la clase.
-- [ ] Cotejar las referencias talmúdicas mencionadas indirectamente en la exposición antes de citarlas como fuente externa.
-- [ ] Comparar el sentido de **(כפר)** en Tehilim 79:9 con versiones antiguas y usos cultuales del verbo.
-- [ ] Verificar si «siete veces» debe entenderse como número de plenitud, medida intensificada o fórmula de retribución en los comentaristas.
+- [ ] Precisar la tradición posterior que fecha en el mismo día la destrucción del primer y del segundo Templo.
+- [ ] Verificar la afirmación de que Babilonia y Roma arrasaron la ciudad hasta los cimientos como acto simbólico.
+- [ ] Localizar la frase talmúdica según la cual Elohim sólo conoce a Israel y sólo a él pide cuentas, que la clase basa en los profetas.
+- [ ] Comparar el sentido de **וכפר** en Tehilim 79:9 con versiones antiguas y con los usos cultuales del verbo.
+- [ ] Verificar si «siete veces» debe entenderse como número de plenitud, medida intensificada o fórmula de retribución.
 
 ## Conclusión
 
-Tehilim 79 no maquilla la ruina. Nombra la profanación, la sangre, los cadáveres sin sepultura y la burla, pero tampoco deja que el dolor borre la responsabilidad ni que el templo se convierta en talismán. La comunidad pregunta hasta cuándo, pide que las compasiones se adelanten, invoca el nombre de Elohim y entrega la justicia a su juicio. Finalmente vuelve a decir: «somos tu pueblo y el rebaño de tu pastoreo». Eric lleva esa confesión hacia la reconciliación en Yehoshua y hacia una esperanza más allá de la muerte; el salmo mismo funda primero una pedagogía de memoria, confesión y alabanza para cada generación.
+Tehilim 79 no maquilla la ruina. Nombra la profanación, la sangre, los cadáveres sin sepultura y la burla, y no deja que el dolor borre la responsabilidad ni que el templo se convierta en talismán. La comunidad pregunta hasta cuándo, pide que las compasiones se adelanten, invoca el Nombre y entrega la justicia a Elohim. Al final vuelve a decir **ואנחנו עמך וצאן מרעיתך**. Eric lleva esa confesión hacia la reconciliación en Yehoshua y hacia la vida más allá de la muerte; el salmo funda primero una pedagogía de memoria, confesión y alabanza para cada generación.
+
+## Ver también
+
+- [[tehilim_78_lectura_oracion_y_alabanza|Tehilim 78: memoria, Torah y pastoreo fiel]]
+- [[tehilim_74_lectura_oracion_y_alabanza]]
+- [[tehilim_80_lectura_oracion_y_alabanza]]
 
 ## Créditos
 
 - Expositor: **hermano Eric de Jesús Rodríguez Mendoza**.
-- «Tehilim/Himnos/Salmo Cap 79» — <https://www.youtube.com/watch?v=IdyilEbAq74> — `source_id`: `youtube:IdyilEbAq74`.
+- Video: [Tehilim/Himnos/Salmo Cap 79](https://www.youtube.com/watch?v=IdyilEbAq74) (`source_id`: `youtube:IdyilEbAq74`).
 - Esta nota organiza y contrasta la exposición; no presenta la transcripción automática como cita literal.

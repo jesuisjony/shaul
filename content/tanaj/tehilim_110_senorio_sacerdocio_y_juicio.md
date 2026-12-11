@@ -1,6 +1,6 @@
 ---
 title: "Tehilim 110: señorío, sacerdocio y juicio"
-description: "Lectura ordenada de Tehilim 110 desde una enseñanza de Eric, cotejada con el texto hebreo local y sus conexiones apostólicas."
+description: "Estudio de Tehilim 110: la declaración de יהוה a «mi señor», el cetro desde Tzión, el pueblo de voluntariedades, el sacerdote a la manera de Malqui Tzédek y el juicio entre las naciones."
 date: 2026-07-27
 tags:
   - tehilim
@@ -12,116 +12,141 @@ tags:
 references:
   - "#tehilim_110_1"
   - "#tehilim_110_2"
+  - "#tehilim_110_2-3"
   - "#tehilim_110_3"
   - "#tehilim_110_4"
   - "#tehilim_110_5"
+  - "#tehilim_110_5-7"
   - "#tehilim_110_6"
   - "#tehilim_110_7"
-  - "#mateo_22_41-46"
+  - "#bereshit_14_18"
+  - "#hebreos_4_16"
   - "#hebreos_7_1-28"
+  - "#mateo_22_41-46"
+  - "#mateo_22_44"
+  - "#mishlei_31_29"
+  - "#shemot_23_21"
+  - "#yeshayahu_61_1"
 sources:
   - "https://www.youtube.com/watch?v=qWD5PWoymf8"
   - "docs/scriptures/oe/json/psalms/110.json"
+  - "docs/scriptures/tth/json/tehilim.json"
 source_ids:
   - "youtube:qWD5PWoymf8"
-translation: "[OE]"
+translation: "[OE, TTH, Delitzsch]"
 ---
 
 # Tesis
 
-Tehilim 110 une en una secuencia breve la palabra de יהוה, el gobierno en medio de enemigos, un pueblo dispuesto, un sacerdocio jurado y un juicio que concluye levantando la cabeza. La clase del hermano Eric lo presenta como un tratado sobre la identidad y la obra del Mesías. Esta nota conserva sus observaciones concretas —incluidas sus propuestas sobre *naum*, la diestra, la libertad sacerdotal y Malqui-Tsedec—, pero deja que el texto hebreo local establezca qué se afirma y cuáles extensiones históricas, léxicas o doctrinales requieren verificación.
+Tehilim 110 reúne en siete versos la declaración de יהוה a «mi señor», el cetro enviado desde Tzión, un pueblo de voluntariedades, un sacerdocio jurado y un juicio que termina con la cabeza levantada. La clase del hermano Eric de Jesús Rodríguez Mendoza lo llama un «comprimido teológico» sobre la naturaleza del Mesías y lo abre con la pregunta de Yehoshua en #mateo_22_41-46. El texto local confirma la distinción entre יהוה y **לאדני**, el juramento sacerdotal y el juicio; las propuestas de Eric sobre los nombres divinos como atributos, los dos tronos, el sacerdote como persona libre y la identidad de Malqui Tzédek quedan como desarrollo de la clase que debe probarse.
 
 ## Alcance de la nota
 
-La fuente es la enseñanza «Tehilim/Himnos/Salmo 110» del hermano Eric de Jesús Rodríguez Mendoza. La transcripción automática permite seguir su argumento, no citar sus palabras como transcripción depurada. La hoja de comparación reproduce el corpus OE local con las barras de segmentación eliminadas. Eric inicia desde Mattityahu 22:41–46 y después recorre los siete versos; por ello esa conexión se registra como una recepción apostólica del salmo, no como si Tehilim 110 resolviera por sí solo cada formulación cristológica posterior.
+La fuente es la enseñanza «Tehilim/Himnos/Salmo 110». Eric empieza por Mattityahu 22, dedica una parte larga a los nombres divinos y a la carta a los Ivrim, y recorre los siete versos en orden. Esta nota sigue ese recorrido, conserva sus argumentos concretos y separa lo que el salmo dice de las construcciones doctrinales de la clase. La transcripción automática orienta la atribución; no se reproduce como cita literal.
 
 ## Hoja de comparación
 
-| Referencia | Texto hebreo local (OE, normalizado) | Función en la lectura |
-| --- | --- | --- |
-| #tehilim_110_1 | לדוד מזמור נאם יהוה לאדני שב לימיני עד אשית איביך הדם לרגליך | Declaración de יהוה al señor del hablante: sentarse a la diestra hasta la derrota de enemigos. |
-| #tehilim_110_2 | מטה עזך ישלח יהוה מציון רדה בקרב איביך | El cetro de poder sale de Sión y manda gobernar en medio de enemigos. |
-| #tehilim_110_3 | עמך נדבת ביום חילך בהדרי קדש מרחם משחר לך טל ילדתיך | El pueblo aparece dispuesto en el día de poder; el cierre poético es denso. |
-| #tehilim_110_4 | נשבע יהוה ולא ינחם אתה כהן לעולם על דברתי מלכי צדק | יהוה jura un sacerdocio duradero «según la palabra/manera de Malqui-Tsedec». |
-| #tehilim_110_5 | אדני על ימינך מחץ ביום אפו מלכים | El Señor a la diestra quebranta reyes en el día de su ira. |
-| #tehilim_110_6 | ידין בגוים מלא גויות מחץ ראש על ארץ רבה | El juicio entre las naciones emplea imágenes de derrota corporal y de una cabeza quebrantada. |
-| #tehilim_110_7 | מנחל בדרך ישתה על כן ירים ראש | El poema termina con beber del torrente en el camino y levantar la cabeza. |
+| Referencia     | Texto local                                                                                                                                                                                               | Función en la lectura                                         |
+| -------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------- |
+| #tehilim_110_1 | OE: **לדוד מזמור נאם יהוה לאדני שב לימיני עד אשית איביך הדם לרגליך**; TTH: «Declaración de יהוה a mi Amo: Siéntate a mi diestra, hasta que ponga a tus enemigos como estrado de tus pies.»            | **נאם** como declaración; יהוה habla a **לאדני**.             |
+| #tehilim_110_2 | OE: **מטה עזך ישלח יהוה מציון רדה בקרב איביך**; TTH: «El cetro de tu fuerza enviará יהוה desde Tzión: “Gobierna en medio de tus enemigos”.»                                                             | Autoridad desde Tzión, gobierno dentro de los enemigos.       |
+| #tehilim_110_3 | OE: **עמך נדבת ביום חילך בהדרי קדש מרחם משחר לך טל ילדתיך**; TTH: «Tu pueblo será voluntariedades en el día de tu fuerza, en los ornamentos de santidad desde el vientre del amanecer; tuyo es el rocío de tu niñez.» | Pueblo voluntario; verso poético difícil.           |
+| #tehilim_110_4 | OE: **נשבע יהוה ולא ינחם אתה כהן לעולם על דברתי מלכי צדק**; TTH: «Ha jurado יהוה, y no retrocederá: Tú eres sacerdote para siempre a la manera de Malqui Tzédek (Rey de justicia).»                     | Juramento y sacerdocio.                                       |
+| #tehilim_110_5 | OE: **אדני על ימינך מחץ ביום אפו מלכים**; TTH: «Adonai está a tu diestra, herirá en el día de su ira a reyes.»                                                                                            | **אדני** junto a la diestra en el juicio.                     |
+| #tehilim_110_6 | OE: **ידין בגוים מלא גויות מחץ ראש על ארץ רבה**; TTH: «Juzgará en las naciones, llenará de cadáveres, herirá a la cabeza sobre la mucha tierra.»                                                         | Juicio entre las naciones y la cabeza herida.                 |
+| #tehilim_110_7 | OE: **מנחל בדרך ישתה על כן ירים ראש**; TTH: «Del arroyo en el camino beberá; por lo tanto, alzará la cabeza.»                                                                                            | Cierre con la cabeza alzada.                                  |
+| #mateo_22_44   | Delitzsch: **נאם יהוה לאדני שב לימיני**; TTH: «Como está escrito: “–Declaración de יהוה a mi Amo– siéntate a mi diestra hasta que ponga a tus enemigos como taburete de tus pies⁴⁴⁸”.»                 | La cita de Yehoshua.                                          |
+| #shemot_23_21  | OE: **השמר מפניו ושמע בקלו אל תמר בו כי לא ישא לפשעכם כי שמי בקרבו**; TTH: «Ponte en guardia delante de él y escucha su voz; no seas amargo contra él, pues no tolerará tus transgresiones, porque mi Nombre está en medio de él.» | El Nombre dentro del mensajero.                 |
+| #yeshayahu_61_1 | OE: **רוח אדני יהוה עלי יען משח יהוה אתי**; TTH: «El Rúaj³¹² de Adonai יהוה está sobre mí, porque me ha ungido»                                                                                     | Adonai y יהוה juntos, según la clase.                         |
 
-## La palabra a «mi señor»: Tehilim 110:1 #tehilim_110_1
+## Léxico clave
 
-Eric abre con la pregunta que Yehoshua plantea en #mateo_22_41-46: si David llama «mi señor» a la figura del salmo, ¿en qué sentido se la puede llamar hijo de David? La clase rechaza reducir «hijo» a filiación biológica y propone que puede expresar herencia y representación. El texto de Tehilim sí distingue **(יהוה)** de **(אדני)**, *adoni*, «mi señor», y presenta una relación de autoridad; Mattityahu realmente cita el verso en su discusión. Sin embargo, el salmo no define por sí solo la biología, la preexistencia ni una teoría completa de las naturalezas del Mesías. Esas conclusiones pertenecen a la argumentación teológica de Eric y necesitan ser examinadas en el conjunto de los textos que él invoca.
+| Forma            | Transliteración | Sentido normal                     | Fuerza en el pasaje                                                                                                                 | Equivalencia                                                                   |
+| ---------------- | --------------- | ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
+| **(נאם)**        | neúm            | declaración, dicho solemne         | En 110:1 introduce el dicho de יהוה; Eric rechaza «oráculo» y propone «declaración» o «comunicado»; la TTH dice «Declaración».     | Aproximada y bien apoyada por la TTH; «comunicado judicial» es pedagógico.     |
+| **(לאדני)**      | ladoní          | a mi señor, a mi amo               | En 110:1 distingue al destinatario de יהוה; Eric insiste en no confundirlo con **אדני** del v. 5.                                   | Exacta para «mi señor»; no decide sola una doctrina sobre su naturaleza.       |
+| **(לימיני)**     | limíni          | a mi derecha, a mi diestra         | En 110:1 Eric lo lee como _para que seas mi diestra_, el brazo que ejecuta, no un asiento al lado.                                 | Aproximada: la lectura funcional es de la clase.                               |
+| **(מטה)**        | maté            | vara, cetro                        | En 110:2 Eric lo explica como liderazgo y autoridad enviados desde Tzión.                                                           | Exacta en el campo del cetro.                                                  |
+| **(נדבת)**       | nedavot         | voluntariedades, ofrendas voluntarias | En 110:3 el pueblo, antes enemigo, se vuelve ofrenda voluntaria; la TTH dice «voluntariedades».                                  | Exacta en la forma; la transformación de enemigos es inferencia de la clase.  |
+| **(חילך)**       | jeleja          | tu fuerza, tu ejército             | En 110:3 Eric lo traduce «tu ejercicio militar» o «tu proeza», con #mishlei_31_29.                                                  | Aproximada: el campo militar es posible; la TTH dice «fuerza».                 |
+| **(טל)**         | tal             | rocío                              | En 110:3 la clase propone un sentido arameo de siervo o cordero.                                                                     | Pedagógica: la equivalencia aramea no se verifica aquí.                        |
+| **(כהן)**        | kohén           | sacerdote                          | En 110:4 Eric lo define como «persona auténticamente libre».                                                                         | Pedagógica: «libre» no es la glosa normal.                                     |
+| **(לעולם)**      | leolam          | para siempre, por tiempo duradero  | En 110:4 Eric lo explica como un tiempo cuya duración no compete al hombre saber.                                                    | Aproximada; la TTH dice «para siempre».                                        |
+| **(אדני)**       | Adonai          | Señor, título divino               | En 110:5 Eric lo entiende como el atributo del señorío que actúa como brazo; la TTH conserva «Adonai».                              | Exacta como título; «atributo» es interpretación de la clase.                  |
+| **(בגוים)**      | bagoyim         | en las naciones                    | En 110:6 Eric lo lee en sentido escatológico como poderes de tiniebla.                                                              | Pedagógica: el sentido normal es «naciones».                                   |
 
-La clase pide no traducir **(נאם)**, *naum*, con «oráculo», pues entiende que la palabra describe una declaración o pronunciamiento. En el verso funciona como fórmula solemne que introduce el dicho de יהוה. «Declaración» comunica bien ese papel discursivo; el rechazo absoluto de una traducción tradicional por sus asociaciones modernas con santuarios paganos es una valoración traductológica de la clase, no un dato que el verso establezca por sí solo.
+## La pregunta de Yehoshua y «mi señor» — 110:1 #tehilim_110_1
 
-Eric lee «siéntate a mi diestra» no como dos sillas materiales, sino como encargo de autoridad ejecutiva. El contraste es útil: la imagen corporal puede expresar poder y favor, y no exige imaginar mobiliario celestial. Aun así, la afirmación de que la diestra es específicamente un «atributo» o un tribunal celestial separado excede la semántica inmediata de **(ימין)**, *yamin*, «derecha / diestra». El final del verso, **(הדם לרגליך)**, pone a los enemigos bajo los pies: la victoria es explícita, mientras que la cronología y el modo de cumplimiento quedan abiertos.
+Eric empieza en #mateo_22_41-46. Yehoshua pregunta de quién es hijo el Mesías; los fariseos responden «de David», y Él replica con el v. 1: si David lo llama «mi señor», ¿cómo es su hijo? Para la clase la pregunta se dirige contra una lectura demasiado literal de «hijo»: en la lengua bíblica, hijo puede significar heredero o portador de los derechos de la herencia. Si David, en el Espíritu, llama señor a alguien, ese alguien no puede ser sólo su descendiente biológico, y Eric deduce una preexistencia. Lo refuerza con Elisheva, que llama a Miryam _la madre de mi señor_ cuando el niño aún está en el vientre. También cuenta una conversación con una anciana judía ortodoxa de Barranquilla: ella esperaba que el Mesías viniera del cielo y a la vez tuviera que nacer aquí, y reconoció que nunca se había preguntado cómo encajaban las dos cosas.
 
-## Cetro, gobierno y pueblo dispuesto: Tehilim 110:2–3 #tehilim_110_2-3
+El texto apoya lo esencial de la cita: el salmo distingue a יהוה de **לאדני**, y la Delitzsch de #mateo_22_44 reproduce **נאם יהוה לאדני שב לימיני**. La TTH traduce «a mi Amo». La deducción de una preexistencia y la crítica a las formulaciones de los concilios son argumentos teológicos de la clase, construidos sobre la pregunta de Yehoshua; el salmo por sí solo no define la naturaleza del Mesías.
 
-El v. 2 avanza desde la posición a la acción. **(מטה עזך)**, *matte uzekha*, es el «cetro» o «vara de tu fuerza» que יהוה envía desde Sión; **(רדה)**, *redeh*, manda ejercer dominio. Eric recalca que la autoridad procede de Sión y que gobierna «en medio» de enemigos, no solo después de que desaparezcan. La secuencia textual apoya el gobierno y la presencia de enemigos; su distinción entre enemigos sometidos desde dentro y enemigos puestos como estrado es una construcción interpretativa que combina vv. 1–2 con otros textos, no dos categorías que el salmo nombre de forma expresa.
+Eric pide no traducir **נאם** como «oráculo». Lee la definición académica de «oráculo» (respuestas de pitonisas, lugar sagrado de consulta) y concluye que es una palabra de contexto pagano; propone «declaración» o «comunicado», un pronunciamiento que no responde a una consulta. La TTH local ya traduce «Declaración de יהוה», lo que respalda su preferencia. Su rechazo absoluto de toda traducción con «oráculo» es una valoración traductológica.
 
-La clase deriva Sión de una raíz que, según propone, significaría marcar o hacer visible, y la conecta con la realidad celestial. El verso nombra **(ציון)**, *Tsiyon*, pero no ofrece una etimología ni dice «Jerusalén celestial». Conviene conservar la pregunta de Eric —¿desde dónde procede el poder?— sin convertir esa etimología ni su localización escatológica en una conclusión léxica establecida.
+## El Nombre como atributo y los dos tronos — 110:1 #tehilim_110_1
 
-En el v. 3 Eric observa que el pueblo, antes enemigo, llega a ser **(נדבת)**, *nedavot*, ofrendas o disposiciones voluntarias en el día de la fuerza del rey. El texto sí describe al pueblo con un término de voluntariedad y sitúa la escena «en esplendores de santidad». Su aplicación —que el gobierno del Mesías transforma enemigos en un pueblo voluntario— enlaza coherentemente con su lectura de gobierno en medio de enemigos, pero es una inferencia teológica, no una paráfrasis necesaria de cada palabra.
+La parte más extensa de la clase es una explicación de los nombres divinos. Eric sostiene que el Nombre de cuatro letras representa el atributo del juicio, y que «Declaración de יהוה» equivale a un comunicado del tribunal de justicia celestial; por eso no habría dos personas que conversan, sino un atributo que habla al que tiene el señorío. Lo apoya en #shemot_23_21, donde el mensajero no tolerará las transgresiones porque **כי שמי בקרבו**, «mi Nombre está en medio de él»: el Nombre sería un instrumento que faculta para el juicio, no para perdonar. Lo apoya también en #yeshayahu_61_1, **רוח אדני יהוה עלי**, donde Adonai y יהוה aparecen juntos sobre el ungido.
 
-La segunda mitad del v. 3 es difícil. Eric la relaciona con vientre, aurora, rocío, nacimiento y una manifestación de siervo; además propone una cercanía aramea entre «rocío», siervo y cordero. El OE local contiene **(מרחם משחר לך טל ילדתיך)**. Puede reconocerse el campo poético de vientre, aurora, rocío y juventud, pero el texto no nombra explícitamente siervo, cordero ni el nacimiento de Yehoshua. La sintaxis y las equivalencias arameas propuestas se mantienen pendientes de cotejo filológico.
+Desde ahí presenta los dos tronos que, según dice, menciona la literatura judía: el trono del juicio, asociado a יהוה, y el trono del amor incondicional, asociado a Elohim, al que se refiere #hebreos_4_16 como trono de la gracia. Añade que un comentarista judío del siglo XIV explica que en Bereshit 1 sólo aparece Elohim porque todo se ordenó por amor. Y aclara que, hablando con propiedad, hay un solo trono y un solo Rey, y que los dos tronos son una imagen pedagógica. Leído así, el v. 1 sería el tribunal que dice al Señor: siéntate y sé mi diestra, ejecuta lo dispuesto, hasta que ponga a tus enemigos por estrado. Los versos citados existen en el corpus y dicen lo que la clase cita; la doctrina de los nombres como atributos, los dos tronos y la identificación del Nombre con el juicio son construcción teológica de Eric y quedan pendientes.
 
-## Juramento y sacerdote: Tehilim 110:4 #tehilim_110_4
+Sobre **לימיני**, Eric rechaza la imagen de dos sillas en el cielo con un anciano y un joven a su lado: la derecha representa el brazo, el instrumento adecuado, y el verso diría _siéntate para que seas mi diestra_. El contraste es útil, porque la imagen corporal expresa autoridad sin exigir mobiliario celestial. El final del verso, **הדם לרגליך**, pone a los enemigos por estrado: la victoria es explícita, y la cronología queda abierta.
 
-El centro del poema es el juramento: **(נשבע יהוה ולא ינחם)**, «juró יהוה y no se volverá atrás». Eric subraya que el sacerdocio no aparece como una concesión casual, sino como una decisión jurada. Eso sigue la forma del verso. **(כהן)**, *kohen*, nombra al sacerdote; la clase lo explica como «persona auténticamente libre» y presenta el sacerdocio como una condición de libertad. Tal relectura es importante para su enseñanza, pero «libre» no es la traducción básica de *kohen* y debe calificarse como desarrollo pedagógico pendiente de verificación léxica e histórica.
+## Cetro desde Tzión y dos clases de enemigos — 110:2 #tehilim_110_2
 
-La expresión **(לעולם)**, *leolam*, se suele leer como «para siempre» o «por tiempo duradero». Eric insiste en que la duración última permanece reservada a יהוה. El verso afirma una permanencia fuerte; determinar si cada uso de *olam* significa eternidad sin fin, edad indefinida o duración perpetua requiere atender a su contexto, por lo que esta nota no fija la cuestión solo por una glosa.
+El v. 2 pasa de la posición a la acción: **מטה עזך ישלח יהוה מציון**. Eric explica **מטה** como liderazgo y señorío, y propone que la palabra Tzión podría venir de un verbo de marcar o señalar, de modo que Tzión sería la marca visible de lo que no se ve, la Jerusalén celestial; lo acerca a Ivrim 11. El verso nombra **מציון** sin dar etimología ni decir «celestial», de modo que esa parte queda pendiente.
 
-Eric enlaza **(על דברתי מלכי צדק)** con Bereshit 14 e Ivrim 7. La carta a los Ivrim es una recepción explícita y extensa de Tehilim 110:4; por eso resulta pertinente leer ambos juntos. Pero la clase añade que Malqui-Tsedec es un atributo divino colocado en un mensajero celestial y que su juramento equivale a un tribunal de justicia. Ni Tehilim 110 ni Bereshit 14 explicitan esa identificación. La nota conserva el enlace como propuesta concreta de Eric y no lo presenta como historia o filología ya demostrada.
+La observación más concreta es sobre **רדה בקרב איביך**. Eric dice que **בקרב** significa «en medio» o «por dentro», y distingue dos clases de enemigos: los que serán puestos por estrado bajo los pies (v. 1) y los que el Mesías gobierna desde dentro, porque «todos éramos enemigos» y Él viene a ejercer dominio en medio de nosotros. La secuencia de los vv. 1-2 permite esa lectura, pero el salmo no nombra dos categorías; es una construcción interpretativa de la clase.
 
-## Juicio, naciones y cabeza levantada: Tehilim 110:5–7 #tehilim_110_5-7
+## Voluntariedades, aurora y rocío — 110:3 #tehilim_110_3
 
-Los vv. 5–6 retoman la diestra y despliegan juicio: **(מחץ)**, *mahats*, «quebrantó / aplastó», se repite; aparecen reyes, naciones, cuerpos y una cabeza. Eric asocia los **(גוים)** con poderes espirituales y la cabeza quebrantada con Satanás, Gog y Magog, Bereshit 3 y Ezequiel. El texto local confirma un juicio entre naciones y un lenguaje de violencia real dentro de la poesía de victoria. No identifica a los *goyim* con demonios, ni a la cabeza con Satanás, ni el territorio amplio con una geografía escatológica determinada. Esas redes intertextuales deben verificarse por separado y no usarse para borrar el sentido normal de «naciones» en el verso.
+Para la clase, el v. 3 dice qué ocurre con los enemigos gobernados desde dentro: **עמך נדבת**, son tu pueblo, ahora ofrendas voluntarias. Eric lee **ביום חילך** como el día de tu despliegue militar o de tu proeza, y compara **חיל** con #mishlei_31_29, donde muchas hijas «han hecho valor». **בהדרי קדש** sería el máximo despliegue de la santidad. La TTH dice «voluntariedades en el día de tu fuerza, en los ornamentos de santidad»; la transformación de enemigos en pueblo voluntario es una inferencia coherente con su lectura del v. 2.
 
-Eric también distingue **(אדני)**, *Adonai*, del **(אדני)**, *adoni*, del v. 1, y entiende el primero como señorío que actúa como brazo o diestra. La vocalización y la forma gráfica requieren atención: el corpus OE ofrece las consonantes sin niqqud en la hoja, mientras la interpretación del valor exacto depende de la tradición vocal y del análisis gramatical. La observación básica —el v. 5 vuelve a colocar al Señor junto a la diestra en una escena de juicio— está en el texto; la teoría de atributos personales o tronos funcionales queda pendiente de verificación.
+La segunda mitad del verso es difícil, y Eric lo reconoce. Lee **מרחם משחר** como _desde el vientre, desde el despuntar de la luz_, y propone que **טל** no sería sólo rocío: en arameo la palabra significaría siervo y cordero, y algunos relacionarían esto con el «cordero de Elohim» de Yojanán. Así, «tuyo es el rocío de tu niñez» diría que desde el nacimiento se percibirá su función de siervo, y lo enlaza con el niño nacido de Yeshayahu 9. La TTH traduce «desde el vientre del amanecer; tuyo es el rocío de tu niñez». El corpus confirma vientre, aurora, rocío y niñez; la equivalencia aramea y la lectura del siervo quedan pendientes de cotejo filológico.
 
-El v. 7 cierra con una imagen sobria y difícil: beber del torrente en el camino y, por eso, levantar la cabeza. Eric lee «levantar la cabeza» como triunfo final. Esa es una explicación idiomática plausible del movimiento conclusivo, pero la escena del torrente no se explica en el salmo. No hace falta llenar ese silencio con una cronología escatológica: el texto termina con elevación después del recorrido de gobierno y juicio.
+## Juramento, persona libre y Malqui Tzédek — 110:4 #tehilim_110_4
 
-## Hoja léxica
+El centro del poema es **נשבע יהוה ולא ינחם**; la TTH traduce «Ha jurado יהוה, y no retrocederá». Eric lee el juramento como un pronunciamiento del tribunal celestial que no vuelve a un estado anterior. Luego define **כהן** como «persona auténticamente libre». Cuenta que un rabino de Barranquilla le explicó el término como «persona muy importante», y Eric responde que en ese marco la importancia implica libertad. **לעולם** sería un tiempo cuya duración no compete al hombre saber.
 
-| Término | Transliteración | Sentido en la nota | Correspondencia y cautela |
-| --- | --- | --- | --- |
-| **(נאם)** | naum | declaración solemne | Introduce un dicho de יהוה; «comunicado judicial» es una ampliación pedagógica de la clase. |
-| **(אדני)** | adoni | mi señor | Forma posesiva del v. 1; no decide sola una doctrina sobre naturaleza o preexistencia. |
-| **(ימין)** | yamin | derecha, diestra | Imagen de autoridad o posición favorecida; «atributo ejecutor» es interpretación, no equivalencia exacta. |
-| **(מטה)** | matte | vara, cetro | Señal de poder en v. 2; no demuestra por sí misma un código celestial. |
-| **(נדבת)** | nedavot | voluntariedades, ofrendas voluntarias | Describe al pueblo en v. 3; la transformación de enemigos es una inferencia teológica. |
-| **(כהן)** | kohen | sacerdote | Oficio sacerdotal; «persona libre» es una propuesta pedagógica que requiere apoyo externo. |
-| **(מלכי צדק)** | Malki-Tsedek | Malqui-Tsedec | Nombre/título ligado al sacerdocio del v. 4; su identificación con un mensajero o atributo divino queda pendiente. |
-| **(גוים)** | goyim | naciones | Objeto del juicio del v. 6; «demonios» no es equivalencia léxica exacta. |
+Para **על דברתי מלכי צדק** la clase observa que la Escritura nunca dice en qué consistió ese juramento, y busca la pista en #hebreos_7_1-28. Allí lee sacerdocio como estatus de libertad: los levitas eran libres por descendencia, pero morían y podían pecar; el Mesías es sacerdote, en la versión que lee la clase, _según el poder de una vida indestructible_, y por eso la Torah no queda tachada sino reformulada para que otros sean hechos libres. Eric propone además que Malqui Tzédek es un atributo de la deidad puesto en un mensajero celestial que salió al encuentro de Abraham (#bereshit_14_18), y que el «rey de justicia» que jura es el trono del juicio que declara limpio al sacerdote, como en la escena de Zejaryah 3 donde se quitan las vestiduras viles. Ivrim 7 recibe explícitamente 110:4; Bereshit 14:18 llama a Malqui Tzédek **כהן לאל עליון**. La identificación con un mensajero y un atributo, y la equivalencia de sacerdote y persona libre, son propuestas de la clase sin apoyo léxico directo y quedan pendientes.
+
+## Juicio, naciones y cabeza levantada — 110:5-7 #tehilim_110_5-7
+
+En el v. 5, **אדני על ימינך**, Eric distingue Adonai del **לאדני** del v. 1: Adonai sería un nombre propio de Elohim que no debería traducirse, el atributo del señorío, entendido no como autoritarismo sino como la facultad de disponer. Ese atributo estaría «sobre tu diestra», como brazo del Mesías, y quebranta reyes en el día de su ira. La TTH conserva «Adonai». Que el v. 5 vuelva a la diestra en una escena de juicio está en el texto; la teoría de los atributos es de la clase.
+
+En el v. 6 la clase lee **בגוים** en sentido escatológico: las naciones serían un título espiritual para las tinieblas, como Gog y Magog, y los cadáveres evocan el entierro de Gog en Yejezkel. **מחץ ראש** sería el aplastamiento de la cabeza de la serpiente prometido en Bereshit 3, y **על ארץ רבה** la tierra extensa que fue dominio de las potestades. El texto local confirma juicio entre naciones, cadáveres y una cabeza herida; no identifica a las naciones con demonios ni la cabeza con Satán. Esas redes intertextuales quedan pendientes y no borran el sentido normal de «naciones».
+
+El v. 7 cierra: **מנחל בדרך ישתה על כן ירים ראש**. Eric lee _beberá del arroyo en el camino_ como el avance mientras juzga, y «alzará la cabeza» como expresión idiomática de triunfo. La lectura idiomática es plausible; la escena del arroyo no se explica en el salmo.
 
 ## Mapa de la enseñanza de Eric
 
-| Unidad textual | Punto tomado de Eric | Versos | Cómo se evaluó |
-| --- | --- | --- | --- |
-| Declaración y señor | Mattityahu 22 usaría «mi señor» para impedir una lectura meramente biológica de «hijo de David»; *naum* sería declaración, no oráculo pagano. | #tehilim_110_1; #mateo_22_41-46 | La cita apostólica, el dicho de יהוה y *adoni* se cotejaron con el texto; las conclusiones sobre preexistencia, biología y traducción exclusiva se clasifican como inferencias o cuestiones léxicas pendientes. |
-| Diestra y gobierno | La diestra no serían dos sillas, sino autoridad delegada; el cetro desde Sión gobierna dentro de enemigos. | #tehilim_110_1-2 | Autoridad, cetro, Sión y enemigos están en OE; los dos tronos, los atributos y las dos clases de enemigos son una construcción teológica cualificada. |
-| Pueblo, aurora y rocío | El pueblo se vuelve ofrenda voluntaria; vientre, aurora y rocío anunciarían la manifestación del Siervo. | #tehilim_110_3 | Voluntariedad, santidad, vientre, aurora y rocío se verificaron localmente; siervo, cordero y relaciones arameas quedan pendientes de verificación. |
-| Juramento y Malqui-Tsedec | *Kohen* sería libertad verdadera y Malqui-Tsedec un atributo divino en un mensajero; Ivrim 7 explicaría el juramento. | #tehilim_110_4; #hebreos_7_1-28 | El juramento y sacerdocio son textuales, e Ivrim recibe el verso; las definiciones de libertad, mensajero, atributo y cambio legal son propuestas de la clase que deben cotejarse. |
-| Juicio y victoria | Reyes y *goyim* representarían poderes de tiniebla; la cabeza aplastada se relaciona con Satanás y el levantamiento final de cabeza con triunfo. | #tehilim_110_5-7 | El juicio, naciones, cabeza y elevación se apoyan en OE; las identificaciones escatológicas y demonológicas se conservan como conexiones pendientes. |
+| Unidad textual    | Observación concreta de la clase                                                                                                                                                    | Tratamiento en esta nota                                                                                                                                         |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| #tehilim_110_1    | Mattityahu 22 impide leer «hijo de David» sólo biológicamente; «mi señor» implica preexistencia; **נאם** es declaración y no oráculo; la diestra es el brazo que ejecuta.          | **Apoyo textual y clarificación léxica**: la TTH dice «Declaración» y Mattityahu cita el verso; la preexistencia y la diestra funcional son inferencias de la clase. |
+| #tehilim_110_1    | El Nombre es el atributo del juicio (Shemot 23:21, Yeshayahu 61:1); dos tronos funcionales, juicio y amor; un comentarista del siglo XIV sobre Elohim en Bereshit 1.                | **Inferencia cualificada y pendiente de verificar**: los versos existen y se citan bien; la doctrina de los atributos y la fuente judía quedan pendientes.        |
+| #tehilim_110_2-3  | Tzión como marca visible; dos clases de enemigos; el pueblo se vuelve voluntariedades; **טל** como siervo y cordero en arameo.                                                     | **Apoyo textual y pendiente de verificar**: **בקרב** y **נדבת** están en el texto; la etimología de Tzión y la equivalencia aramea quedan pendientes.            |
+| #tehilim_110_4    | **כהן** como persona libre; Ivrim 7 explica el juramento; Malqui Tzédek como atributo en un mensajero; Zejaryah 3.                                                                 | **Apoyo textual e inferencia cualificada**: Ivrim 7 recibe el verso y Bereshit 14:18 lo llama sacerdote; las definiciones de la clase quedan pendientes.         |
+| #tehilim_110_5-7  | Adonai como atributo del señorío; **בגוים** como tinieblas; la cabeza aplastada de Bereshit 3; alzar la cabeza como triunfo.                                                       | **Apoyo textual y pendiente de verificar**: juicio, naciones, cabeza y elevación están en el texto; las identificaciones escatológicas quedan como conexiones.    |
 
 ## Pendiente de verificar
 
-- [ ] Cotejar léxicos hebreos y usos bíblicos de **(נאם)** antes de descartar de forma absoluta «oráculo» en toda traducción.
-- [ ] Verificar la etimología propuesta de Sión, la lectura de la diestra como atributo y la doctrina de los dos tronos con fuentes primarias y estudios filológicos.
-- [ ] Revisar la sintaxis de Tehilim 110:3, las propuestas arameas sobre **(טל)** y las conexiones de rocío, siervo y cordero.
-- [ ] Examinar el uso de **(כהן)**, **(לעולם)** y **(על דברתי)** en el Tanaj antes de definir sacerdocio como libertad o duración como «secreta».
-- [ ] Cotejar Bereshit 14, Ivrim 7 y las fuentes judías citadas indirectamente para la identificación de Malqui-Tsedec con un mensajero o atributo divino.
-- [ ] Evaluar por separado las conexiones con Bereshit 3, Zacarías 3, Ezequiel, Gog y Magog, Apocalipsis y la identificación de **(גוים)** con seres espirituales.
+- [ ] Cotejar léxicos hebreos y usos bíblicos de **נאם** antes de descartar de forma absoluta «oráculo» en toda traducción.
+- [ ] Verificar la doctrina de los nombres divinos como atributos (יהוה como juicio, Elohim como amor) y los «dos tronos» que la clase atribuye a la literatura judía; localizar la fuente exacta.
+- [ ] Identificar al comentarista judío del siglo XIV que, según la clase, explica la ausencia del Nombre en Bereshit 1.
+- [ ] Verificar la etimología propuesta de Tzión como «marca» o «señal».
+- [ ] Revisar la sintaxis de 110:3 y la afirmación de que **טל** en arameo signifique siervo o cordero, y la relación con _el cordero de Elohim_.
+- [ ] Examinar el uso de **כהן** en el Tanaj antes de definir sacerdote como «persona libre», y localizar la explicación del rabino que menciona la clase.
+- [ ] Cotejar Bereshit 14, Ivrim 7 y fuentes judías para la identificación de Malqui Tzédek con un mensajero o atributo divino.
+- [ ] Evaluar por separado las conexiones con Bereshit 3, Zejaryah 3, Yejezkel y Gog y Magog, y la lectura de **בגוים** como seres espirituales.
 
 ## Conclusión
 
-Tehilim 110 no es una colección de lemas aislados: va de la palabra divina al cetro, del pueblo dispuesto al juramento sacerdotal, y del juicio a la cabeza levantada. Eric hace visible el alcance mesiánico que la recepción apostólica de este salmo ha considerado decisivo. La lectura responsable puede recibir esa propuesta sin transformar automáticamente sus imágenes y asociaciones en equivalencias filológicas o hechos históricos: el texto local sigue hablando primero de señorío, gobierno, sacerdocio y juicio bajo יהוה.
+Tehilim 110 va de la declaración divina al cetro, del pueblo voluntario al juramento sacerdotal, y del juicio a la cabeza levantada. Eric lo lee como un tratado sobre la naturaleza del Mesías, y el texto le da una base concreta: יהוה habla a «mi señor», Yehoshua usa ese verso para desarmar una lectura sólo biológica de «hijo de David», y la carta a los Ivrim recibe el juramento sacerdotal. Sus construcciones sobre atributos, tronos y libertad quedan identificadas como lecturas de la clase; el salmo sigue hablando primero de señorío, gobierno, sacerdocio y juicio bajo יהוה.
 
 ## Ver también
 
 - [[nombre_salvacion_sacerdocio_mesias|Nombre, salvación y sacerdocio del Mesías]]
 - [[hebreos_7_melquisedec_sacerdocio_y_perfeccion|Ivrim 7: Melqui-Tsedec, sacerdocio y perfección]]
-- [[tehilim_124_auxilio_ante_aguas_y_trampa|Tehilim 124: auxilio ante aguas y trampa]]
+- [[tehilim_109_amor_oracion_y_juicio_del_adversario|Tehilim 109: amor, oración y juicio del adversario]]
 
 ## Créditos
 

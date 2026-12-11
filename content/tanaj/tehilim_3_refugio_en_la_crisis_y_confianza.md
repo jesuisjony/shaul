@@ -10,92 +10,134 @@ tags:
   - oracion
   - salvacion
 references:
-  - "#tehilim_3_1-3"
-  - "#tehilim_3_4-6"
-  - "#tehilim_3_7-9"
-  - "#shemuel_bet_15"
+  - "#tehilim_3_1"
+  - "#tehilim_3_2"
+  - "#tehilim_3_3"
+  - "#tehilim_3_4"
+  - "#tehilim_3_5"
+  - "#tehilim_3_6"
+  - "#tehilim_3_7"
+  - "#tehilim_3_8"
+  - "#tehilim_3_9"
+  - "#shemuel_bet_15_6"
+  - "#shemuel_bet_15_7"
+  - "#shemuel_bet_15_14"
+  - "#shemuel_bet_15_25"
+  - "#shemuel_bet_16_7"
+  - "#shemuel_bet_16_10"
+  - "#shemuel_bet_17_14"
   - "#shemuel_bet_17_23"
-  - "#shemuel_bet_18_1-18"
+  - "#shemuel_bet_18_8"
+  - "#bereshit_15_1"
 sources:
   - "https://www.youtube.com/watch?v=lmFl_zxaEFw"
   - "docs/scriptures/oe/json/psalms/3.json"
   - "docs/scriptures/tth/json/tehilim.json"
 source_ids:
   - "youtube:lmFl_zxaEFw"
+translation: "[OE, TTH]"
 ---
 
 # Tesis
 
-Tehilim 3 ora desde una crisis concreta: David huye ante la rebelión de Abshalom, oye que no hay salvación para él y, sin embargo, confiesa a יהוה como su escudo, su gloria y quien levanta su cabeza. El salmo no oculta el peligro; muestra una confianza que clama, duerme y deja la salvación en manos de יהוה.
+Tehilim 3 ora desde una crisis concreta: David huye ante la rebelión de Abshalom, oye que no hay salvación para él y, sin embargo, confiesa a יהוה como su escudo, su honra y quien levanta su cabeza. La clase del hermano Eric de Jesús Rodríguez Mendoza insiste en leer primero la historia que el encabezado señala, de 2 Shemuel 13 a 18, y después el salmo. Desde esa historia, Eric extrae una pedagogía de la crisis: David no compite con el usurpador, devuelve el arca, soporta la deshonra, clama y duerme, y deja que יהוה frustre el consejo enemigo. El salmo no oculta el peligro; muestra una confianza que clama, descansa y entrega la salvación a יהוה.
 
 ## Alcance de la nota
 
-Esta nota organiza la clase del hermano Eric de Jesús Rodríguez Mendoza sobre Tehilim 3. La exposición lee el encabezado del salmo junto con la huida de David narrada en 2 Shemuel 15–18. Las identificaciones tipológicas de David, Abshalom, Ajitofel o el adversario espiritual son propuestas de la clase y se conservan como aplicaciones teológicas, no como el sentido único que el salmo establezca por sí solo. La transcripción es automática y puede contener imprecisiones, especialmente en nombres y términos hebreos.
-
-## Contexto de lectura
-
-El encabezado local sitúa el poema «cuando [David] huía ante Abshalom su hijo» (#tehilim_3_1). La narración de 2 Shemuel describe una conspiración, la salida de David de Yerushalayim y el conflicto que sigue (#shemuel_bet_15; #shemuel_bet_18_1-18). Ese marco evita leer la multitud de adversarios como una imagen abstracta: la oración nace en una situación de amenaza, pérdida de apoyo público y vulnerabilidad real.
+La clase abre una subsección de los himnos dedicados **לדוד** y deja Tehilim 1 y 2 para el grupo de salmos sin título. Eric recomienda que, siempre que un salmo tenga encabezado histórico, se lea completo el relato al que remite. Por eso la mitad de la clase recorre 2 Shemuel antes del poema. Esta nota conserva esa lectura narrativa con citas del corpus local y registra como propuestas de la clase las tipologías que hacen de David figura del Mesías y de Abshalom figura del adversario. El hebreo procede del OE local, que numera el encabezado como v. 1; la TTH local no tiene encabezado y numera cada verso uno menos (TTH 3:1 = OE 3:2). La transcripción automática no se cita como texto literal.
 
 ## Hoja de comparación
 
-| Referencia     | Texto local                                                                                 | Observación                                                                                     |
-| -------------- | ------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
-| #tehilim_3_1   | מזמור לדוד בברחו מפני אבשלום בנו                                                            | El encabezado vincula el salmo con la huida de David ante Abshalom.                             |
-| #tehilim_3_2-3 | יהוה מה רבו צרי רבים קמים עלי; רבים אמרים לנפשי אין ישועתה לו באלהים סלה                    | La aflicción incluye opositores numerosos y una palabra de desesperanza contra David.           |
-| #tehilim_3_4-5 | ואתה יהוה מגן בעדי כבודי ומרים ראשי; קולי אל יהוה אקרא ויענני מהר קדשו סלה                  | Al discurso de los adversarios responde la confesión: יהוה protege, honra y escucha.            |
-| #tehilim_3_6-7 | אני שכבתי ואישנה הקיצותי כי יהוה יסמכני; לא אירא מרבבות עם אשר סביב שתו עלי                 | El descanso y el despertar se atribuyen al sostén de יהוה, incluso frente a una multitud.       |
-| #tehilim_3_8-9 | קומה יהוה הושיעני אלהי כי הכית את כל איבי לחי שני רשעים שברת; ליהוה הישועה על עמך ברכתך סלה | El ruego pide salvación y termina declarando que la salvación y la bendición pertenecen a יהוה. |
+| Referencia   | Texto local                                                                                                                                                   | Función en la lectura                                                                                  |
+| ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| #tehilim_3_1 | OE: **מזמור לדוד בברחו מפני אבשלום בנו**; la TTH local no incluye el encabezado.                                                                              | El encabezado remite a la huida de David ante Abshalom; Eric pide leer esa historia antes del salmo.  |
+| #tehilim_3_2 | OE: **יהוה מה רבו צרי רבים קמים עלי**; TTH 3:1: «¡יהוה, cómo se aumentaron mis opresores! Muchos se levantan sobre mí.»                                        | Los adversarios son muchos; Abshalom es solo la cara visible.                                         |
+| #tehilim_3_3 | OE: **רבים אמרים לנפשי אין ישועתה לו באלהים סלה**; TTH 3:2: «Muchos dicen a mi ser: No hay salvación para él en Elohim.»                                      | La voz que niega la salvación; la clase la relaciona con Shimei.                                      |
+| #tehilim_3_4 | OE: **ואתה יהוה מגן בעדי כבודי ומרים ראשי**; TTH 3:3: «Y Tú, יהוה, eres escudo a favor de mí, mi honra, y el que levanta mi cabeza.»                          | Escudo, honra y cabeza levantada responden a la multitud.                                             |
+| #tehilim_3_5 | OE: **קולי אל יהוה אקרא ויענני מהר קדשו סלה**; TTH 3:4: «Con mi voz a יהוה llamé, y me respondió desde el monte de su santidad.»                              | El clamor espera respuesta desde el monte santo, adonde David hizo volver el arca.                    |
+| #tehilim_3_6 | OE: **אני שכבתי ואישנה הקיצותי כי יהוה יסמכני**; TTH 3:5: «Yo me acosté y dormí, desperté, porque יהוה me sostiene.»                                          | Dormir y despertar se atribuyen al sostén de יהוה.                                                    |
+| #tehilim_3_7 | OE: **לא אירא מרבבות עם אשר סביב שתו עלי**; TTH 3:6: «No tendré temor de diez millares de gente que en derredor se han puesto sobre mí.»                       | La multitud que rodea no produce temor.                                                               |
+| #tehilim_3_8 | OE: **קומה יהוה הושיעני אלהי כי הכית את כל איבי לחי שני רשעים שברת**; TTH 3:7: «¡Levántate, יהוה! ¡Sálvame, Elohim mío! Porque has golpeado a todos mis enemigos en la mejilla» | El ruego pide salvación; el golpe en la mejilla es acción de יהוה, no del salmista.                   |
+| #tehilim_3_9 | OE: **ליהוה הישועה על עמך ברכתך סלה**; TTH 3:8: «¡De יהוה es la salvación! ¡Sobre tu pueblo sea tu bendición!»                                                | La salvación pertenece a יהוה y la bendición alcanza al pueblo.                                       |
 
-## Muchas voces contra una confesión
+## Léxico clave
 
-El poema contrasta dos voces. Muchos dicen que no hay salvación para David en Elohim (#tehilim_3_3); David, en cambio, dice «tú, יהוה» (#tehilim_3_4). El giro no niega la cantidad de sus adversarios: establece que el veredicto decisivo no es el de la multitud, sino el de יהוה.
+| Forma        | Transliteración | Sentido normal                    | Fuerza en el pasaje                                                                                                                                     | Equivalencia                                                                                             |
+| ------------ | --------------- | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| **(בברחו)**  | bevorjó         | cuando huía                       | Eric subraya que David no huye por cobardía: evita medir fuerzas con su hijo y deja la causa en manos de יהוה.                                         | Exacta; la valoración de la huida es lectura de la clase apoyada en #shemuel_bet_15_14 y #shemuel_bet_15_25. |
+| **(מפני)**   | mipnei          | ante, de delante de               | La clase nota que literalmente dice «del rostro de» Abshalom.                                                                                           | Exacta como análisis; «ante» es la traducción idiomática.                                                |
+| **(ישועתה)** | yeshuatá        | salvación, liberación             | La voz enemiga niega que haya salvación para David en Elohim; el cierre responde **ליהוה הישועה**.                                                      | Exacta; la forma con sufijo enfático se traduce «salvación».                                             |
+| **(סלה)**    | selá            | término litúrgico de sentido discutido | Eric lo traduce «de continuo», sin pausa: la burla no cesa y la respuesta de יהוה tampoco falta.                                                    | Pedagógica: el sentido de **סלה** no está establecido; la lectura de continuidad es propuesta de la clase. |
+| **(מגן)**    | maguén          | escudo                            | La clase remite a #bereshit_15_1, **אנכי מגן לך**, y a la bendición «escudo de Abraham» de la oración diaria; el escudo es de יהוה, no una fuerza propia. | Exacta para «escudo»; la conexión con la oración diaria es contextual.                                   |
+| **(כבודי)**  | kevodí          | mi honra, mi gloria               | Eric explica **כבוד** como peso: si David tiene algún peso, es יהוה quien se lo da.                                                                     | Aproximada: «peso» es el sentido de raíz; «honra» es el uso del verso.                                   |
+| **(יסמכני)** | yismejeni       | me sostiene, me apoya             | Dormir y despertar cada día dependen de que יהוה sostiene la vida.                                                                                      | Exacta.                                                                                                  |
+| **(רבבות)**  | rivevot         | decenas de miles                  | La clase nota el plural: «diez miles» de pueblo, los que se aliaron con Abshalom.                                                                       | Exacta; la TTH local traduce «diez millares».                                                            |
 
-La clase relaciona los adversarios con Abshalom, Ajitofel y quienes se unieron a la rebelión. Esa conexión corresponde al marco histórico del encabezado y de 2 Shemuel. Conviene no extender automáticamente cada figura histórica a una identificación espiritual definitiva sin un argumento textual adicional.
+## La historia detrás del encabezado
 
-## Escudo, gloria y cabeza levantada
+Eric empieza en 2 Shemuel 13: la violación de Tamar, hermana de Abshalom, y la falta de una respuesta conforme a la Torah por parte de David. Su argumento es que cuando no se aplica el debido proceso, las personas pierden confianza en la autoridad e intentan hacer justicia por su cuenta. Así interpreta el asesinato de Amnón y el exilio de Abshalom. Luego señala una reconciliación superficial: el rey besa a Abshalom, pero el problema de fondo nunca se trata con franqueza. Estas valoraciones morales sobre David son de la clase; el relato sí muestra la secuencia de agravio, venganza, exilio y retorno.
 
-David nombra a יהוה «escudo», «mi gloria» y «el que levanta mi cabeza» (#tehilim_3_4). En vez de sostener su dignidad por fuerza propia, deposita su seguridad y su honra en יהוה. La clase vincula la imagen del escudo con la confianza; el texto permite afirmar con claridad que la protección de David procede de יהוה, no de una capacidad autónoma.
+Desde 2 Shemuel 15 la clase describe la estrategia de Abshalom como populismo: se sienta junto a la puerta, se ofrece como juez y, cuando alguien se inclina, lo levanta y lo besa. El relato lo resume así: **ויגנב אבשלום את לב אנשי ישראל**, «robó Abshalom el corazón de los hombres de Israel» (#shemuel_bet_15_6). Eric advierte contra mezclar el juicio con gestos afectivos y recuerda que el juicio procede de Elohim, no de la simpatía del juez. En #shemuel_bet_15_7 el OE dice **מקץ ארבעים שנה**; Eric señala que otras versiones leen «cuatro años» y lo usa para mostrar una planificación a largo plazo, disfrazada de voto en Jebrón. La variante textual queda pendiente.
 
-Desde esa confesión David llama con su voz y espera respuesta desde el monte santo (#tehilim_3_5). La oración no es una técnica para controlar el desenlace: es un clamor dirigido a יהוה en medio de la incertidumbre.
+La respuesta de David es el centro pedagógico de la clase. David no sale a medir fuerzas: dice **קומו ונברחה**, «levántense y huyamos» (#shemuel_bet_15_14), y manda devolver el arca a la ciudad: si halla favor ante יהוה, Él lo hará volver (#shemuel_bet_15_25). Eric insiste en que retroceder no siempre es debilidad y que callar no siempre concede la razón. Cuando Shimei lo maldice, **צא צא איש הדמים** (#shemuel_bet_16_7), David impide que lo maten y dice que quizá יהוה le mandó maldecir (#shemuel_bet_16_10). La clase lo explica por la conciencia que David tenía de la sentencia de Natán tras el pecado con Bat Sheva.
 
-## Dormir sostenido en medio de la amenaza
+Eric presenta a Ajitofel como la mente detrás de la rebelión y propone que era abuelo de Bat Sheva, por lo que su resentimiento se habría vuelto venganza. Esa genealogía es una inferencia que debe verificarse. El texto sí afirma que **ויהוה צוה להפר את עצת אחיתפל הטובה** (#shemuel_bet_17_14) y que Ajitofel, al ver que no se siguió su consejo, se ahorcó (#shemuel_bet_17_23); Eric lo compara con Yehudá. En la batalla, **וירב היער לאכל בעם מאשר אכלה החרב** (#shemuel_bet_18_8): el bosque devoró más que la espada. La clase menciona que el Targum lo interpreta como fieras del bosque; esa lectura queda pendiente.
 
-«Me acosté, dormí y desperté» (#tehilim_3_6) es una declaración breve y profunda. La continuidad de la vida no se da por sentada: David atribuye el despertar a que יהוה lo sostiene. Por ello puede afirmar que no temerá a los diez millares apostados alrededor (#tehilim_3_7).
+Sobre este marco, Eric propone una tipología: David prefigura al Mesías, que parece retirado mientras el usurpador gobierna, y Abshalom prefigura al adversario, cuya envidia no se sacia con el trono y quiere destruir al legítimo. Es una lectura teológica de la clase; el salmo, en sentido inmediato, es la oración de un rey que huye.
 
-La clase aplica este movimiento a la ansiedad producida por amenazas y noticias constantes. La aplicación es prudente si no se convierte en una promesa de ausencia de peligro: el propio salmo reconoce el asedio, pero forma una respuesta de confianza, oración y perseverancia.
+## Muchos contra mí y la voz que niega la salvación
+
+El salmo empieza con **יהוה מה רבו צרי**. Eric observa que Abshalom es solo la cara visible: detrás hay muchos que, con aparente celo por la justicia, usan el defecto ajeno para destruir una imagen e imponer lo que ya querían antes. Lo llama un «caballo de Troya». El texto confirma la multitud de adversarios y su levantamiento, **רבים קמים עלי**.
+
+La clase asocia #tehilim_3_3 con Shimei y con todos los que celebraban la caída de David: «no hay salvación para él en Elohim». Eric subraya lo doloroso de que alguien use contra uno un juicio que Elohim ya ha pronunciado. Lee **סלה** como «de continuo»: la burla no tiene pausa. El sentido de **סלה** es discutido; la lectura de continuidad es propuesta de la clase.
+
+## Escudo, honra y respuesta desde el monte santo
+
+El giro llega con **ואתה יהוה**. Para **מגן**, Eric remite a #bereshit_15_1, donde יהוה dice a Abram **אנכי מגן לך**, y a la bendición diaria que llama a יהוה escudo de Abraham. Añade que el escudo de la _emunah_ no es una fuerza que sale de uno mismo: toda la armadura es de יהוה. Para **כבודי** explica que si David tiene algún peso, es יהוה quien se lo da; por sí mismo habría enterrado la cabeza, pero יהוה es **מרים ראשי**.
+
+En #tehilim_3_5, **ויענני מהר קדשו**, Eric conecta el monte santo con el arca que David devolvió a Yerushaláim y con sus palabras: si es voluntad de יהוה, volverá a verla. De ahí una enseñanza concreta: hay que clamar siempre, pero también estar dispuesto a oír una respuesta que no siempre será favorable. La clase añade que someterse a la justicia divina es en sí guerra espiritual, porque el adversario no puede hacerlo. La relación entre el monte santo y el arca devuelta es inferencia narrativa coherente; la aplicación espiritual es de la clase.
+
+## Dormir, despertar y no temer a diez millares
+
+**אני שכבתי ואישנה הקיצותי כי יהוה יסמכני**. Eric lo llama un milagro cotidiano: acostarse, dormir y despertar dependen de que יהוה sostiene la vida, aunque el incrédulo lo vea como simple rutina. En #tehilim_3_7 nota el plural **רבבות**, «diez miles», y lo refiere a quienes se aliaron con Abshalom y siguieron el consejo de Ajitofel, que planeaba una emboscada. La clase recuerda que la decisión de Abshalom de preferir el consejo de Jushai, aparentemente menor, fue obra de יהוה.
 
 ## Salvación que pertenece a יהוה
 
-El último ruego pide que יהוה se levante y salve (#tehilim_3_8). Su lenguaje de juicio es intenso; no autoriza al lector a tomar venganza privada. La resolución del salmo está precisamente en que David entrega la salvación a יהוה: «De יהוה es la salvación» (#tehilim_3_9).
+El último ruego, **קומה יהוה הושיעני**, pide que יהוה se levante. **כי הכית את כל איבי לחי**: Eric lo traduce como una bofetada al adversario y la aplica a doblar las rodillas y someterse bajo la mano de יהוה. El golpe en el salmo es acción de יהוה; no autoriza venganza privada, y la propia historia muestra a David impidiendo que mataran a Shimei.
 
-La confesión final se amplía hacia el pueblo: «sobre tu pueblo [sea] tu bendición». La oración personal no se encierra en la autopreservación; termina pidiendo el bien del pueblo de יהוה.
+El cierre, **ליהוה הישועה**, es la respuesta directa a la voz de #tehilim_3_3. Eric lo aplica a la saturación de noticias de miedo y conspiración: quien pide refugio a יהוה no tiene por qué vivir con miedo, y la salvación no depende de la carne. La bendición termina sobre el pueblo, **על עמך ברכתך**: la oración personal no se encierra en la propia supervivencia. La clase termina cantando el salmo.
 
 ## Mapa de la enseñanza de Eric
 
-| Unidad         | Observación concreta de la clase                                                                                                                                 | Prueba y límite en el texto                                                                                                                          |
-| -------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| #tehilim_3_1-3 | Eric mantiene el encabezado histórico: David huye de Abshalom, mientras la multitud convierte la crisis en un veredicto de que no hay salvación.                 | El encabezado y la voz de los adversarios lo sostienen; las identificaciones tipológicas posteriores no deben confundirse con el contexto inmediato. |
-| #tehilim_3_4-5 | La clase contrapone la palabra de la multitud con la confesión «tú, יהוה»: escudo, gloria y quien levanta la cabeza, seguido por un clamor que espera respuesta. | El paralelismo local confirma protección, honra y respuesta desde el monte santo; no presenta la oración como técnica para controlar el desenlace.   |
-| #tehilim_3_6-7 | Eric aplica el dormir y despertar al creyente que atraviesa ansiedad y noticias amenazantes sin negar que el asedio es real.                                     | El salmista atribuye su descanso al sostén de יהוה y no teme a la multitud; la aplicación pastoral no promete ausencia de peligro.                   |
-| #tehilim_3_8-9 | La exposición termina devolviendo la salvación a יהוה y ampliando la petición desde la causa de David hacia la bendición del pueblo.                             | El cierre dice explícitamente que la salvación pertenece a יהוה y que la bendición es sobre su pueblo; no autoriza venganza privada.                 |
+| Unidad textual | Observación concreta de la clase                                                                                                                                                                 | Tratamiento en esta nota                                                                                                                                                         |
+| -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| #tehilim_3_1   | Leer completa la historia del encabezado: justicia no aplicada, reconciliación superficial, populismo de Abshalom, huida de David, el arca devuelta, Shimei, Ajitofel y el bosque que devoró.    | **Apoyo textual e inferencia cualificada**: los hechos se citan del corpus de 2 Shemuel; las valoraciones morales, la genealogía de Ajitofel y la tipología se marcan como de la clase. |
+| #tehilim_3_2-3 | Abshalom es la cara visible de muchos que usan un defecto ajeno como caballo de Troya; la voz que niega la salvación se asocia con Shimei; **סלה** como «de continuo».                          | **Apoyo textual y clarificación léxica**: la multitud y su veredicto están en el texto; la identificación con Shimei es narrativa; **סלה** queda pendiente.                      |
+| #tehilim_3_4-5 | El escudo de Abram y de la oración diaria; la honra como peso dado por יהוה; el monte santo y el arca devuelta; disposición a oír una respuesta desfavorable.                                    | **Apoyo textual**: escudo, honra y respuesta están en el verso; la relación con el arca es inferencia narrativa coherente con #shemuel_bet_15_25.                                |
+| #tehilim_3_6-9 | Dormir y despertar como milagro sostenido; la multitud de los aliados de Abshalom; la bofetada al adversario como sumisión a la justicia divina; no vivir saturado de miedo.                   | **Apoyo textual y aplicación cualificada**: sostén, ausencia de temor y salvación de יהוה son explícitos; la aplicación a la guerra espiritual y a las noticias es de la clase.  |
 
 ## Pendiente de verificar
 
-- [ ] Cotejar la numeración del encabezado y los versículos entre las ediciones hebreas y las traducciones empleadas en la clase.
-- [ ] Examinar con fuentes rastreables la alusión de la clase a comentaristas judíos sobre Ajitofel y otros salmos de David.
+- [ ] Cotejar la variante «cuatro años» frente a **ארבעים שנה** en #shemuel_bet_15_7 en testigos antiguos y ediciones críticas.
+- [ ] Verificar la genealogía que hace de Ajitofel abuelo de Bat Sheva antes de usarla para explicar su motivación.
+- [ ] Localizar a los comentaristas judíos que atribuyen a Ajitofel el salmo del amigo que comía el pan de David.
+- [ ] Verificar la lectura targúmica de 2 Shemuel 18:8 sobre fieras del bosque; la clase menciona un targum arameo sin precisar cuál.
+- [ ] Localizar la tradición sobre el número máximo de discípulos de un rabino que la clase menciona.
+- [ ] Revisar en léxicos el sentido de **סלה** antes de traducirlo como «de continuo».
 - [ ] Evaluar por separado las lecturas tipológicas que conectan a David y Abshalom con Yehoshua y el adversario espiritual.
 
 ## Conclusión
 
-Tehilim 3 enseña a hablar con honestidad cuando se multiplican los adversarios y a responderles con una confesión más honda: יהוה es escudo, sostén y salvación. David clama, descansa y encomienda tanto su causa como la bendición del pueblo a יהוה.
+Tehilim 3 enseña a hablar con honestidad cuando se multiplican los adversarios y a responderles con una confesión más honda: יהוה es escudo, honra y sostén. La clase de Eric muestra que esa confesión tiene una historia detrás: David no compitió con el usurpador, devolvió el arca, soportó la deshonra y vio cómo יהוה frustraba el consejo enemigo. El salmo termina donde la historia lo confirma: la salvación es de יהוה, y su bendición está sobre su pueblo.
 
 ## Ver también
 
 - [[tehilim_2_naciones_rey_ungido_y_refugio|Tehilim 2: naciones, rey ungido y refugio]]
+- [[tehilim_4_oracion_justicia_y_shalom|Tehilim 4: oración, justicia y shalom]]
 - [[tehilim_16_refugio_porcion_y_sendero_de_vida|Tehilim 16: refugio, porción y sendero de vida]]
 
 ## Créditos
 
 - Expositor: **hermano Eric de Jesús Rodríguez Mendoza**.
-- Video: «Tehillim/Psalms/Psalm Ch. 3» — <https://www.youtube.com/watch?v=lmFl_zxaEFw> — `source_id`: `youtube:lmFl_zxaEFw`.
-- Esta nota organiza y contrasta una transcripción automática; no presenta la transcripción automática como cita literal.
+- Video: [Tehillim/Psalms/Psalm Ch. 3](https://www.youtube.com/watch?v=lmFl_zxaEFw) (`source_id`: `youtube:lmFl_zxaEFw`).
+- Esta nota organiza y contrasta la exposición; no presenta la transcripción automática como cita literal.
