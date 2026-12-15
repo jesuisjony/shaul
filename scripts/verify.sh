@@ -7,6 +7,7 @@ node --test scripts/source-ownership.test.mjs
 npm run verse-index:test
 npm run scriptures:check
 npm run scriptures:lookup:test
+python3 scripts/test_source_audit.py
 python3 scripts/test_normalize_verse_tags.py
 python3 scripts/test_check_verse_tag_conventions.py
 npm run verse-tags:check
