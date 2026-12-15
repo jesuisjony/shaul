@@ -7,3 +7,16 @@ At 8a570a2 there are 930 linked videos out of 958. Of 28 gaps, 21 have non-expos
 The gate checks 683 notes. All 66 failing notes lack the required traceability map, 57 fall below 300 words, 55 lack thematic development and 8 rely on an initial reading. These 186 failures remain open without exceptions. Do not fill them with generated prose. Verify each map against the public lesson and keep quotations distinct from interpretation.
 
 New VTT imports retain cue starts at the index's whole-second precision. Each cue stays separate, including repeated text in rolling subtitles. Check overlaps against audio before quoting. Provider metadata describes retrieval only.
+
+## Public checks
+
+The separate `public_checks` section reads the eight observations in
+`data/eric-caption-observations.json`. Times are provider observations in Unix
+milliseconds. A private response has no track measurement. Four public
+recordings listed no captions, including two uploaded by other channels.
+Playlist membership alone cannot establish the speaker. Both Romans recordings
+have Spanish automatic caption counts matching the batch logs. The final cue
+also reaches the end of the 1,363-second Haftarah introduction. That is
+consistent with a complete introduction, without establishing whether a
+longer lesson exists. These observations grant no publication rights and
+change neither the note counts nor the original recovery history.

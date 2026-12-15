@@ -1,12 +1,25 @@
+import json
 import tempfile
 import unittest
 from pathlib import Path
 
+from source_audit import INVENTORY, observations
 from fetch_transcript import parse_vtt, write_output
 from source_index_db import normalize_source_record
 
 
 class CaptionTests(unittest.TestCase):
+    def test_public_evidence_is_distinct_from_coverage(self):
+        checks = observations({v["id"] for v in json.loads(INVENTORY.read_text())["videos"]})
+        self.assertEqual(checks["Sdnjwi67bxY"]["availability"], "private")
+        self.assertEqual(checks["DgWLnsUmDcM"]["availability"], "no_captions_observed")
+        for key in ("mjo6EdF3RPs", "hXBq_VelTJc", "p7Tu9dJAgN0"):
+            row = checks[key]["observation"]
+            self.assertEqual(row["kind"], "asr")
+            self.assertLess(abs(row["length_seconds"] * 1000 - row["final_cue_end_ms"]), 2000)
+        with self.assertRaises(ValueError):
+            observations(set())
+
     def test_cue_alignment(self):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "source.vtt"

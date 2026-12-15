@@ -8,6 +8,23 @@ from collections import Counter, defaultdict
 from report_authoring_coverage import CONTENT, ID_RE, INVENTORY, ROOT
 
 
+def observations(ids):
+    path = ROOT / "data/eric-caption-observations.json"
+    result = {}
+    for row in json.loads(path.read_text())["recordings"]:
+        key = row["video_id"]
+        if key not in ids or key in result or row["url"] != f"https://www.youtube.com/watch?v={key}":
+            raise ValueError(f"Invalid observation identity: {key}")
+        if row.get("status") == "private":
+            state = "private"
+        elif row["has_transcript"]:
+            state = "captions_observed"
+        else:
+            state = "no_captions_observed"
+        result[key] = {"availability": state, "observation": row}
+    return result
+
+
 def report():
     videos = json.loads(INVENTORY.read_text())["videos"]
     ids = {v["id"] for v in videos}
@@ -47,6 +64,7 @@ def report():
         path, reason = row.split(".md: ", 1)
         failures[path + ".md"].append(reason)
     return {
+        "public_checks": observations(ids),
         "eric_registered": len(ids),
         "eric_linked": len(ids & notes.keys()),
         "eric_pending": pending,
