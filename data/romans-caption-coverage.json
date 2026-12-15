@@ -1,0 +1,43 @@
+[
+  {
+    "video_id": "hXBq_VelTJc",
+    "language": "es",
+    "kind": "asr",
+    "observations_ms": [
+      1797361305341,
+      1797361311412,
+      1797361312979
+    ],
+    "total": 1452,
+    "covered_ms": 4316732,
+    "last_end_ms": 4602850,
+    "overlapping_cues": 1326,
+    "uncovered_ms": 286118,
+    "longest_gap_ms": [
+      1316110,
+      1329370
+    ],
+    "timing_sha256": "1c4a3367779e30d6b62fb3139cfaf4276d638ed3371b0e0f30a14a90e5baeb08"
+  },
+  {
+    "video_id": "mjo6EdF3RPs",
+    "language": "es",
+    "kind": "asr",
+    "observations_ms": [
+      1797361314273,
+      1797361316118,
+      1797361317367,
+      1797361319087
+    ],
+    "total": 1821,
+    "covered_ms": 5012178,
+    "last_end_ms": 5169040,
+    "overlapping_cues": 1732,
+    "uncovered_ms": 156862,
+    "longest_gap_ms": [
+      4326539,
+      4337020
+    ],
+    "timing_sha256": "87ff895e72cbabf10c310b50456c39ca27d9426b87e66a2f6e065ad876ff9002"
+  }
+]
