@@ -1,0 +1,65 @@
+"""Read public Eric inventory and run the unchanged repository-wide note gate."""
+import json
+import re
+import subprocess
+import sys
+from collections import Counter, defaultdict
+
+from report_authoring_coverage import CONTENT, ID_RE, INVENTORY, ROOT
+
+
+def report():
+    videos = json.loads(INVENTORY.read_text())["videos"]
+    ids = {v["id"] for v in videos}
+    notes = defaultdict(list)
+    for path in sorted(CONTENT.rglob("*.md")):
+        for key in sorted(set(ID_RE.findall(path.read_text()))):
+            notes[key].append(str(path.relative_to(ROOT)))
+    evidence = defaultdict(list)
+    for name in ("missing-transcripts", "non-expository-sources"):
+        for entry in json.loads((ROOT / f"data/{name}.json").read_text())["entries"]:
+            key = entry.get("video_id") or entry["source_id"].removeprefix("youtube:")
+            evidence[key].append(entry.get("status") or entry["classification"])
+    attempts = defaultdict(list)
+    for file in sorted((ROOT / "data/status").glob("ericdejes.*.jsonl")):
+        for line in file.read_text().splitlines():
+            entry = json.loads(line)
+            key = entry.get("video_id")
+            if key in ids and key not in notes:
+                attempts[key].append({"log": file.name, **{
+                    field: entry[field] for field in ("status", "segments", "language", "started_at")
+                    if field in entry
+                }})
+    pending = {
+        key: {"url": f"https://www.youtube.com/watch?v={key}", "ledger": sorted(set(evidence.get(key, []))),
+              "attempts": attempts.get(key, [])}
+        for key in sorted(ids - notes.keys())
+    }
+    check = subprocess.run(
+        [sys.executable, str(ROOT / "scripts/check_transcript_note_quality.py")],
+        text=True, stdout=subprocess.PIPE
+    )
+    checked, count, *rows = check.stdout.splitlines()
+    if count != f"quality_failures={len(rows)}" or check.returncode != int(bool(rows)):
+        raise RuntimeError("Unexpected quality gate output")
+    failures = defaultdict(list)
+    for row in rows:
+        path, reason = row.split(".md: ", 1)
+        failures[path + ".md"].append(reason)
+    return {
+        "eric_registered": len(ids),
+        "eric_linked": len(ids & notes.keys()),
+        "eric_pending": pending,
+        "linked_with_ledger_history": {k: evidence[k] for k in sorted(notes.keys() & evidence.keys())},
+        "multiple_note_references": {k: v for k, v in notes.items() if len(v) > 1},
+        "checked_notes": int(checked.split("=")[1]),
+        "failing_notes": len(failures),
+        "quality_failures": len(rows),
+        "reasons": Counter(re.sub(r"only \d+ ", "only N ", reason)
+                           for reasons in failures.values() for reason in reasons),
+        "failures": failures,
+    }
+
+
+if __name__ == "__main__":
+    print(json.dumps(report(), indent=2, ensure_ascii=False, sort_keys=True))

@@ -9,6 +9,7 @@ Strategy:
 from __future__ import annotations
 
 import argparse
+import html
 import json
 import re
 import subprocess
@@ -149,28 +150,30 @@ def fetch_video_meta(url: str) -> dict:
 
 
 def parse_vtt(vtt_path: Path) -> list[str]:
-    lines: list[str] = []
-    for raw in vtt_path.read_text(encoding="utf-8", errors="ignore").splitlines():
-        line = raw.strip()
-        if not line:
+    lines = []
+    stamp = r"(?:(\d{2,}):)?([0-5]\d):([0-5]\d)\.(\d{3})"
+    timing = re.compile(stamp + r"\s+-->\s+" + stamp + r"(?:\s+.*)?")
+
+    def millis(parts):
+        h, m, s, ms = parts
+        return ((int(h or 0) * 60 + int(m)) * 60 + int(s)) * 1000 + int(ms)
+
+    for block in re.split(r"\n[ \t]*\n+", vtt_path.read_text(encoding="utf-8-sig").strip()):
+        rows = block.splitlines()
+        if not rows or re.match(r"^(WEBVTT|NOTE|STYLE|REGION)(?:\s|$)", rows[0]):
             continue
-        if line.startswith("WEBVTT"):
+        if "-->" not in rows[0]:
+            rows.pop(0)
+        match = timing.fullmatch(rows[0].strip()) if rows else None
+        if not match:
             continue
-        if "-->" in line:
+        start = millis(match.groups()[:4])
+        if millis(match.groups()[4:]) <= start:
             continue
-        if line.isdigit():
-            continue
-        line = re.sub(r"<[^>]+>", "", line)
-        line = re.sub(r"&nbsp;", " ", line)
-        if line:
-            lines.append(line)
-    deduped: list[str] = []
-    prev = ""
-    for line in lines:
-        if line != prev:
-            deduped.append(line)
-        prev = line
-    return deduped
+        text = html.unescape(re.sub(r"<[^>]+>", "", " ".join(rows[1:]))).strip()
+        if text:
+            lines.append(f"[{sec_to_ts(start // 1000)}] {text}")
+    return lines
 
 
 def try_ytdlp_fallback(url: str, out_dir: Path, video_id: str) -> list[str] | None:
@@ -220,6 +223,7 @@ def write_output(out_file: Path, lines: list[str], meta: dict) -> None:
         f"video_id: {meta.get('id', '')}",
         f"title: {json.dumps(meta.get('title', ''), ensure_ascii=False)}",
         f"channel: {json.dumps(meta.get('channel', ''), ensure_ascii=False)}",
+        f"transcript_provider: {meta.get('transcript_provider', 'unknown')}",
         f"fetched_at: {datetime.now(UTC).isoformat()}",
         "---",
         "",
@@ -269,7 +273,9 @@ def main() -> int:
     meta.setdefault("webpage_url", args.url)
 
     lines = try_transcript_api(video_id, preferred)
+    meta["transcript_provider"] = "youtube-transcript-api"
     if lines is None:
+        meta["transcript_provider"] = "yt-dlp-vtt"
         lines = try_ytdlp_fallback(args.url, out_dir, video_id)
 
     if not lines:
