@@ -3,6 +3,7 @@ set -euo pipefail
 cd "$(git rev-parse --show-toplevel)"
 npm ci
 npm run check
+node --test scripts/source-ownership.test.mjs
 npm run verse-index:test
 npm run scriptures:check
 npm run scriptures:lookup:test
