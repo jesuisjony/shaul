@@ -477,3 +477,5 @@
 - Añadí `scripts/verse_tag_conventions.py`, `scripts/normalize_verse_tags.py`, `scripts/check_verse_tag_conventions.py` y pruebas de regresión; el reparador de notas de YouTube usa la misma convención y el gate `npm run verse-tags:check` quedó integrado en los pipelines.
 - Normalicé en el texto visible los nombres con yod inicial (`Iaakov` → `Yaakov`, `Ieshaiahu` → `Yeshayahu`, `Iojanán` → `Yojanán`) y mantuve intactos los bloques de fuente cercados y el corpus local.
 - Validación: 20.289 etiquetas canónicas, 0 fallos de convención, 679 notas de YouTube válidas, pruebas de normalización/lookup/índice/frontmatter y `git diff --check` pasan. El build completo del índice conserva el bloqueo preexistente por `content/.obsidian/plugins/README.md` sin frontmatter.
+
+- Romans 15–16, parts 33–34: retained separate public source IDs and timestamp maps. Distinguished teaching about authority from claims directly supported by the recommendation of Phoebe.
