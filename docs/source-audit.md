@@ -20,3 +20,19 @@ also reaches the end of the 1,363-second Haftarah introduction. That is
 consistent with a complete introduction, without establishing whether a
 longer lesson exists. These observations grant no publication rights and
 change neither the note counts nor the original recovery history.
+
+## Remediation inventory
+
+Run `python3 scripts/remediation_inventory.py` to check the snapshot in
+`data/transcript-note-remediation.json` against the current quality findings.
+After a reviewed batch, run the command with `--write` and inspect the diff.
+The date changes only when a rebuild changes the inventory. An unknown finding
+stops the rebuild before any data is written.
+
+A matching snapshot means each finding is recorded. The separate command
+`python3 scripts/check_transcript_note_quality.py` still fails for unresolved
+notes. An absent map needs the lesson argument and its treatment in the note.
+A heading alone cannot establish that link. Word deficits and missing thematic
+development also require editorial work. Leave those findings open during the
+review pause. Preserve public credits and confirm the teacher before attributing
+lessons outside the registered inventory.

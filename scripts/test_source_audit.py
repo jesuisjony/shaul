@@ -4,8 +4,47 @@ import unittest
 from pathlib import Path
 
 from source_audit import INVENTORY, observations
+from remediation_inventory import snapshot, update
 from fetch_transcript import parse_vtt, write_output
 from source_index_db import normalize_source_record
+
+
+class InventoryTests(unittest.TestCase):
+    def test_drift_and_repeatable_rebuild(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            target = root / "inventory.json"
+            target.write_text(json.dumps(snapshot({}, "2026-01-01", root)))
+            (root / "sample.md").write_text("## Lectura inicial\nUno dos tres\n## Tema\nCuatro\n")
+            findings = {"sample.md": [
+                "only 4 substantive prose words (minimum 300)",
+                "needs a Mapa de la enseñanza de Eric traceability section",
+            ]}
+            with self.assertRaisesRegex(SystemExit, "Stale"):
+                update(findings, False, target, root)
+            update(findings, True, target, root)
+            rebuilt = target.read_bytes()
+            self.assertEqual(json.loads(rebuilt)["notes"], [{
+                "path": "sample.md",
+                "substantive_words": 4,
+                "thematic_sections": ["tema"],
+                "issues": ["under_300_substantive_words", "missing_eric_map"],
+            }])
+            update(findings, False, target, root)
+            update(findings, True, target, root)
+            self.assertEqual(target.read_bytes(), rebuilt)
+            with self.assertRaisesRegex(ValueError, "Unrecognized"):
+                update({"sample.md": ["unknown"]}, True, target, root)
+            self.assertEqual(target.read_bytes(), rebuilt)
+            update({}, True, target, root)
+            self.assertEqual(json.loads(target.read_bytes())["notes"], [])
+
+    def test_private_heading_is_not_published(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "sample.md").write_text("## private/transcripts/example")
+            with self.assertRaisesRegex(ValueError, "private"):
+                snapshot({"sample.md": ["exposes a private transcript path"]}, "2026-01-01", root)
 
 
 class CaptionTests(unittest.TestCase):
