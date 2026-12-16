@@ -20,6 +20,18 @@ class CaptionTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             observations(set())
 
+    def test_review_queue_preserves_findings_and_distinguishes_shared_ids(self):
+        from source_audit import review_queue
+
+        rows = review_queue({"b": ["short"], "a": ["map", "length"]},
+                            {"shared": ["a", "other"], "outside": ["a", "a"]}, {"shared"})
+        self.assertEqual(rows, [
+            {"note": "a", "findings": ["length", "map"], "registered_ids": ["shared"],
+             "other_ids": ["outside"], "shared_ids": ["shared"]},
+            {"note": "b", "findings": ["short"], "registered_ids": [],
+             "other_ids": [], "shared_ids": []},
+        ])
+
     def test_cue_alignment(self):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "source.vtt"

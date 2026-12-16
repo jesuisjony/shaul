@@ -25,6 +25,25 @@ def observations(ids):
     return result
 
 
+def review_queue(failures, notes, registered):
+    """Separate shared citations and missing source IDs from editorial findings."""
+    references = defaultdict(set)
+    for key, paths in notes.items():
+        for path in paths:
+            references[path].add(key)
+    queue = []
+    for path, reasons in sorted(failures.items()):
+        keys = references[path]
+        queue.append({
+            "note": path,
+            "findings": sorted(reasons),
+            "registered_ids": sorted(keys & registered),
+            "other_ids": sorted(keys - registered),
+            "shared_ids": sorted(key for key in keys if len(set(notes[key])) > 1),
+        })
+    return queue
+
+
 def report():
     videos = json.loads(INVENTORY.read_text())["videos"]
     ids = {v["id"] for v in videos}
@@ -76,6 +95,7 @@ def report():
         "reasons": Counter(re.sub(r"only \d+ ", "only N ", reason)
                            for reasons in failures.values() for reason in reasons),
         "failures": failures,
+        "review_queue": review_queue(failures, notes, ids),
     }
 
 
